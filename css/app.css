@@ -207,3 +207,5 @@ mark.dim{opacity:.35}
 .tester .badge{margin-left:0}
 .mail-sheet .priv-store{margin:0 0 10px;font-size:14px;font-weight:600;color:#fbbf6a}
 .fbq[open] > summary .qc-t b{display:block;-webkit-line-clamp:unset;overflow:visible}
+.fb-top>.ring{flex:none}
+.rec-note{display:block}.rec-note .ic{margin-right:4px}

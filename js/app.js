@@ -1,12 +1,12 @@
 // Boot, router, service worker registration.
-import { h, icon, closeSheets } from './ui.js?v=v2-202611270047';
-import { initLang, t } from './i18n.js?v=v2-202611270047';
-import { load, ST } from './store.js?v=v2-202611270047';
-import { loadContent } from './content.js?v=v2-202611270047';
-import { loadConfig } from './grading.js?v=v2-202611270047';
-import * as S from './screens.js?v=v2-202611270047';
-import { renderInterview, renderFeedback, hasLiveSession } from './interview.js?v=v2-202611270047';
-import { stopSpeaking } from './voice.js?v=v2-202611270047';
+import { h, icon, closeSheets } from './ui.js?v=v2-202611270059';
+import { initLang, t } from './i18n.js?v=v2-202611270059';
+import { load, ST } from './store.js?v=v2-202611270059';
+import { loadContent } from './content.js?v=v2-202611270059';
+import { loadConfig } from './grading.js?v=v2-202611270059';
+import * as S from './screens.js?v=v2-202611270059';
+import { renderInterview, renderFeedback, hasLiveSession } from './interview.js?v=v2-202611270059';
+import { stopSpeaking } from './voice.js?v=v2-202611270059';
 
 // Optional children are written as `cond ? node : null`; never render them as the text 'null'.
 { const rc = Element.prototype.replaceChildren; Element.prototype.replaceChildren = function (...k) { return rc.apply(this, k.filter((x) => x != null && x !== false)); }; }

@@ -4,25 +4,25 @@
  * HTML, JS, CSS and JSON: network-first with cache fallback (offline works). Icons: cache-first.
  * This worker only touches Cache Storage entries named with PREFIX. It never touches localStorage or
  * IndexedDB, where practice records, stories and recordings live. */
-const BUILD = 'v2-202611270047';
+const BUILD = 'v2-202611270059';
 const PREFIX = 'interview-coach-';
 const CACHE = `${PREFIX}${BUILD}`;
 const ASSETS = [
   "./",
   "./index.html",
-  "./manifest.json?v=v2-202611270047",
-  "./css/app.css?v=v2-202611270047",
-  "./js/app.js?v=v2-202611270047",
-  "./js/content.js?v=v2-202611270047",
-  "./js/engine.js?v=v2-202611270047",
-  "./js/grading.js?v=v2-202611270047",
-  "./js/guide.js?v=v2-202611270047",
-  "./js/i18n.js?v=v2-202611270047",
-  "./js/interview.js?v=v2-202611270047",
-  "./js/screens.js?v=v2-202611270047",
-  "./js/store.js?v=v2-202611270047",
-  "./js/ui.js?v=v2-202611270047",
-  "./js/voice.js?v=v2-202611270047",
+  "./manifest.json?v=v2-202611270059",
+  "./css/app.css?v=v2-202611270059",
+  "./js/app.js?v=v2-202611270059",
+  "./js/content.js?v=v2-202611270059",
+  "./js/engine.js?v=v2-202611270059",
+  "./js/grading.js?v=v2-202611270059",
+  "./js/guide.js?v=v2-202611270059",
+  "./js/i18n.js?v=v2-202611270059",
+  "./js/interview.js?v=v2-202611270059",
+  "./js/screens.js?v=v2-202611270059",
+  "./js/store.js?v=v2-202611270059",
+  "./js/ui.js?v=v2-202611270059",
+  "./js/voice.js?v=v2-202611270059",
   "./icons/apple-touch-icon.png",
   "./icons/favicon-32.png",
   "./icons/icon-192.png",

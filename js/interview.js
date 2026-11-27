@@ -1,12 +1,12 @@
 // Mock interview (rule-based follow-ups) and feedback.
-import { h, icon, btn, ring, bar, reveal, toast, sheet, closeSheets, fmtTime } from './ui.js?v=v2-202611270047';
-import { t, lang } from './i18n.js?v=v2-202611270047';
-import { C } from './content.js?v=v2-202611270047';
-import { ST, save, review, markDay, audioPut, audioGet, dueIds, deleteRecording } from './store.js?v=v2-202611270047';
-import * as GR from './grading.js?v=v2-202611270047';
-import { caps, speak, stopSpeaking, createRecognizer, startRecorder, unlockTTS } from './voice.js?v=v2-202611270047';
-import * as E from './engine.js?v=v2-202611270047';
-import { header, statusBadge, sourcesList, rubricView, modelAnswerView, SECTOR_ICON, go } from './screens.js?v=v2-202611270047';
+import { h, icon, btn, ring, bar, reveal, toast, sheet, closeSheets, fmtTime } from './ui.js?v=v2-202611270059';
+import { t, lang } from './i18n.js?v=v2-202611270059';
+import { C } from './content.js?v=v2-202611270059';
+import { ST, save, review, markDay, audioPut, audioGet, dueIds, deleteRecording } from './store.js?v=v2-202611270059';
+import * as GR from './grading.js?v=v2-202611270059';
+import { caps, speak, stopSpeaking, createRecognizer, startRecorder, unlockTTS } from './voice.js?v=v2-202611270059';
+import * as E from './engine.js?v=v2-202611270059';
+import { header, statusBadge, sourcesList, rubricView, modelAnswerView, SECTOR_ICON, go } from './screens.js?v=v2-202611270059';
 
 const L = (zh, en) => (lang() === 'zh' ? zh : en);
 let S = null; // live session
