@@ -1,0 +1,3112 @@
+{
+  "updated": "2026-11-27",
+  "topics": [
+    {
+      "id": "ht-001",
+      "title": "Premium financing resurgence and the third IA-HKMA joint inspection",
+      "summary": "IA says premium financing rose from about 12% of new business premiums (2024) to 36% (1H 2026); 20 Aug 2026 circular reminds insurers of GL16 product review and GL21 ERM/ORSA duties; third joint inspection with the HKMA under way.",
+      "date": "2026-11-05",
+      "sector": "both",
+      "tags": [
+        "premium-financing",
+        "product-governance",
+        "ORSA",
+        "lapse-risk",
+        "joint-inspection",
+        "IA",
+        "HKMA"
+      ],
+      "scenario_ids": [
+        "jpm-dir-ia",
+        "aia-insurer-ia",
+        "hk-generic-vp"
+      ],
+      "dept": "IA",
+      "level": [
+        "Director",
+        "MD"
+      ],
+      "category": "Hot topics",
+      "subcategory": "Premium financing resurgence",
+      "regulator_tags": [
+        "IA",
+        "HKMA"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "type": "technical",
+      "scenario": "The IA reports that premium financing rose from around 12% of new business premiums in 2024 to 36% in the first half of 2026, and it is conducting its third joint inspection on premium financing with the HKMA.",
+      "question": "With premium financing back at this level and a joint IA-HKMA inspection under way, how would you adjust your audit plan and what would your audit test, whether you sit at the insurer or at the bank that distributes the policy and lends?",
+      "keyPoints": [
+        {
+          "id": "kp1",
+          "point": "Uses the facts: about 12% (2024) to 36% (1H 2026) of new business premiums; third IA-HKMA joint inspection; regulator attention means it belongs in the risk-based plan now, not next year",
+          "keywords": [
+            "36%",
+            "12%",
+            "joint inspection",
+            "audit plan",
+            "risk-based"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp2",
+          "point": "Product governance (GL16 para 5.3): post-launch review of products where PF is a large share - product design, lapse assumptions, fairness of non-guaranteed benefits, sales and disclosure controls; reviews documented for IA inspection",
+          "keywords": [
+            "GL16",
+            "product review",
+            "lapse assumptions",
+            "non-guaranteed",
+            "documented"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp3",
+          "point": "ERM/ORSA (GL21): conduct, concentration, lapse and liquidity risk of PF business assessed in the ORSA, with lapse and economic stress testing",
+          "keywords": [
+            "GL21",
+            "ORSA",
+            "concentration",
+            "liquidity",
+            "stress testing"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp4",
+          "point": "Sales materials and training: balanced, not over-emphasising leverage; downside scenarios prominent (IA cited materials suggesting up to 9x policy leverage for 10% of premium)",
+          "keywords": [
+            "sales materials",
+            "9 times",
+            "leverage",
+            "downside",
+            "training"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp5",
+          "point": "Affordability: since 2023 insurers must verify customers can repay the loan without surrendering the policy; test this on a sample, including retail/middle-class customers and foreign-currency (e.g. Swiss franc) loans",
+          "keywords": [
+            "affordability",
+            "without surrendering",
+            "retail",
+            "foreign currency",
+            "Swiss franc"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp6",
+          "point": "Bank side: lender credit/LTV monitoring and the bank as intermediary; coordinate scope across bank and insurer and report themes to the Audit Committee",
+          "keywords": [
+            "loan-to-value",
+            "LTV",
+            "intermediary",
+            "Audit Committee",
+            "lender"
+          ],
+          "weight": 1
+        }
+      ],
+      "followUps": [
+        {
+          "id": "fu1",
+          "question": "The insurer's view is that higher lapses will simply be absorbed by cutting non-guaranteed benefits. What is your audit view?",
+          "trigger": {
+            "missingKeyPoint": "kp2"
+          }
+        },
+        {
+          "id": "fu2",
+          "question": "How would you test the ORSA treatment of premium financing if you are not an actuary?",
+          "trigger": {
+            "missingKeyPoint": "kp3"
+          }
+        },
+        {
+          "id": "fu3",
+          "question": "What would you tell the Audit Committee before the joint inspection reaches your firm?",
+          "trigger": {
+            "always": true
+          }
+        }
+      ],
+      "redFlags": [
+        "Treats premium financing as only a sales-conduct issue and ignores lapse, liquidity and ORSA",
+        "Waits for the inspection outcome before doing any audit work",
+        "Quotes figures not in the IA publications"
+      ],
+      "rubric": {
+        "1": "Generic PF answer with no link to the 2026 developments.",
+        "3": "Covers sales and affordability, thin on product governance/ORSA or bank-insurer coordination.",
+        "5": "Uses the IA figures accurately and covers plan change, GL16, GL21/ORSA, materials, affordability and bank side, with AC reporting."
+      },
+      "sources": [
+        {
+          "title": "IA circular 20 Aug 2026: Observations on insurance business carried on with the use of premium financing facilities",
+          "url": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Circular_20082026.pdf",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "IA article 5 Nov 2026: Premium financing on the rise - examining the risks behind 'Small Leverage for Big Gains'",
+          "url": "https://www.ia.org.hk/en/infocenter/speeches_articles/20261105.html",
+          "accessed": "2026-11-27"
+        }
+      ],
+      "status": "verified",
+      "unverified_reason": "",
+      "modelAnswer": "The facts change the risk ranking. The Insurance Authority says premium financing rose from about 12 per cent of new business premiums in 2024 to 36 per cent in the first half of 2026, and it is running its third joint inspection with the HKMA, the Hong Kong Monetary Authority. With that level of regulator attention, premium financing belongs in this year's risk-based audit plan, not next year's. If I sit at the insurer, my audit tests four things. First, product governance. Under GL16, the Insurance Authority's product guideline, there should be post-launch reviews of products where premium financing is a large share. I test whether they look at product design, lapse assumptions, the fairness of non-guaranteed benefits, and sales and disclosure controls, and whether the reviews are documented for an inspection. Second, enterprise risk management. Under GL21, the guideline on enterprise risk management, the ORSA, the Own Risk and Solvency Assessment, should assess conduct, concentration, lapse and liquidity risk for this business, with lapse and economic stress testing. Third, sales materials and training. Materials must be balanced and not over-emphasise leverage, with downside scenarios prominent. The regulator has cited materials suggesting up to nine times policy leverage for 10 per cent of the premium, so I would look for anything similar. Fourth, affordability. Since 2023 insurers must verify customers can repay the loan without surrendering the policy. I test that on a sample, including retail and middle-class customers and foreign-currency loans, such as Swiss franc loans. If I sit at the bank, I add the lender view, meaning credit and loan-to-value monitoring, plus the bank's role as the intermediary. Either way, I coordinate scope across the bank and the insurer where possible, and report themes to the Audit Committee before the inspection reaches us.",
+      "modelAnswerKeyPoints": [
+        {
+          "keyPointId": "kp1",
+          "excerpt": "The facts change the risk ranking. The Insurance Authority says premium financing rose from about 12 per cent of new business premiums in 2024 to 36 per cent in the first half of 2026, and it is running its third joint inspection with the HKMA, the Hong Kong Monetary Authority. With that level of regulator attention, premium financing belongs in this year's risk-based audit plan, not next year's."
+        },
+        {
+          "keyPointId": "kp2",
+          "excerpt": "First, product governance. Under GL16, the Insurance Authority's product guideline, there should be post-launch reviews of products where premium financing is a large share. I test whether they look at product design, lapse assumptions, the fairness of non-guaranteed benefits, and sales and disclosure controls, and whether the reviews are documented for an inspection."
+        },
+        {
+          "keyPointId": "kp3",
+          "excerpt": "Second, enterprise risk management. Under GL21, the guideline on enterprise risk management, the ORSA, the Own Risk and Solvency Assessment, should assess conduct, concentration, lapse and liquidity risk for this business, with lapse and economic stress testing."
+        },
+        {
+          "keyPointId": "kp4",
+          "excerpt": "Third, sales materials and training. Materials must be balanced and not over-emphasise leverage, with downside scenarios prominent. The regulator has cited materials suggesting up to nine times policy leverage for 10 per cent of the premium, so I would look for anything similar."
+        },
+        {
+          "keyPointId": "kp5",
+          "excerpt": "Fourth, affordability. Since 2023 insurers must verify customers can repay the loan without surrendering the policy. I test that on a sample, including retail and middle-class customers and foreign-currency loans, such as Swiss franc loans."
+        },
+        {
+          "keyPointId": "kp6",
+          "excerpt": "If I sit at the bank, I add the lender view, meaning credit and loan-to-value monitoring, plus the bank's role as the intermediary. Either way, I coordinate scope across the bank and the insurer where possible, and report themes to the Audit Committee before the inspection reaches us."
+        }
+      ],
+      "feedbackGuide": {
+        "strengthSignals": [
+          "joint inspection",
+          "audit plan",
+          "post-launch reviews",
+          "lapse assumptions",
+          "stress testing",
+          "balanced",
+          "without surrendering",
+          "foreign-currency",
+          "loan-to-value"
+        ],
+        "commonGaps": [
+          {
+            "keyPointId": "kp1",
+            "gap": "Does not use the new facts or adjust the plan.",
+            "improveTip": "Quote the shift from about 12 to 36 per cent and the joint inspection, and move the audit into this year's plan."
+          },
+          {
+            "keyPointId": "kp2",
+            "gap": "No product governance test.",
+            "improveTip": "Test GL16 post-launch reviews: design, lapse assumptions, fairness and documentation."
+          },
+          {
+            "keyPointId": "kp3",
+            "gap": "No ORSA link.",
+            "improveTip": "Check the ORSA covers premium financing lapse and economic stress testing."
+          },
+          {
+            "keyPointId": "kp4",
+            "gap": "Misses sales materials.",
+            "improveTip": "Test materials are balanced, with downside scenarios prominent."
+          },
+          {
+            "keyPointId": "kp5",
+            "gap": "No affordability test.",
+            "improveTip": "Test that customers can repay without surrendering, including foreign-currency loans."
+          }
+        ],
+        "rewriteExamples": [
+          {
+            "weak": "We'll look at premium financing next year.",
+            "improved": "With financing at 36 per cent of new business and a joint inspection under way, I'd bring the audit into this year's plan.",
+            "why": "Uses the facts to justify urgency."
+          },
+          {
+            "weak": "We'd check sales were OK.",
+            "improved": "I'd test product reviews, ORSA stress testing, sales materials and affordability on a sample.",
+            "why": "Covers prudential and conduct risk."
+          }
+        ],
+        "graderInstructions": "You are grading a spoken interview answer for a Director or MD-level internal audit role at a Hong Kong bank or insurer. Question: With premium financing back at this level and a joint IA-HKMA inspection under way, how would you adjust your audit plan and what would your audit test, whether you sit at the insurer or at the bank that distributes the policy and lends? Step 1: Quote the candidate's own sentences, word for word, whenever you comment on them. Step 2: Say what was good, and link each strength to a key point by id. Key points: kp1: Uses the facts: about 12% (2024) to 36% (1H 2026) of new business premiums; third IA-HKMA joint inspection; regulator attention means it belongs in the risk-based plan now, not next year; kp2: Product governance (GL16 para 5.3): post-launch review of products where PF is a large share - product design, lapse assumptions, fairness of non-guaranteed benefits, sales and disclosure controls; reviews documented for IA inspection; kp3: ERM/ORSA (GL21): conduct, concentration, lapse and liquidity risk of PF business assessed in the ORSA, with lapse and economic stress testing; kp4: Sales materials and training: balanced, not over-emphasising leverage; downside scenarios prominent (IA cited materials suggesting up to 9x policy leverage for 10% of premium); kp5: Affordability: since 2023 insurers must verify customers can repay the loan without surrendering the policy; test this on a sample, including retail/middle-class customers and foreign-currency (e.g. Swiss franc) loans; kp6: Bank side: lender credit/LTV monitoring and the bank as intermediary; coordinate scope across bank and insurer and report themes to the Audit Committee. Step 3: List the key points that were missed or only touched on, and say in one line what a Director-level answer would add for each. Step 4: Pick up to three weak sentences from the candidate, rewrite each in concise Director-level language, and explain in one line why the rewrite is stronger. Step 5: Check accuracy. Only credit regulatory facts, figures and dates that match the key points or the question's sources; flag anything invented or wrong, and do not penalise a correct fact stated in different words. Focus: Figures must match the IA publications in the key points; flag invented figures. Step 6: Map the answer to the rubric. 1: Generic PF answer with no link to the 2026 developments. 3: Covers sales and affordability, thin on product governance/ORSA or bank-insurer coordination. 5: Uses the IA figures accurately and covers plan change, GL16, GL21/ORSA, materials, affordability and bank side, with AC reporting. Give a whole-number score from 1 to 5, using 2 and 4 for answers between the anchors, and end with the one change that would lift the score by one level."
+      }
+    },
+    {
+      "id": "ht-002",
+      "title": "Bancassurance telemarketing: pressure selling and altered underwriting data",
+      "summary": "Joint IA-HKMA action (11 Nov 2026): a former technical representative of an authorized institution banned for nine months for pressuring eight clients into medical cover by telemarketing and, twice, inducing clients to alter height and weight to meet underwriting requirements.",
+      "date": "2026-11-11",
+      "sector": "both",
+      "tags": [
+        "bancassurance",
+        "telemarketing",
+        "conduct",
+        "underwriting",
+        "TCF",
+        "IA",
+        "HKMA"
+      ],
+      "scenario_ids": [
+        "jpm-dir-ia",
+        "aia-insurer-ia",
+        "hk-generic-vp"
+      ],
+      "dept": "IA",
+      "level": [
+        "VP",
+        "Director"
+      ],
+      "category": "Hot topics",
+      "subcategory": "Bancassurance telemarketing conduct",
+      "regulator_tags": [
+        "IA",
+        "HKMA"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "type": "case",
+      "scenario": "In a joint enforcement action, the IA banned a former technical representative of an authorized institution for nine months. The HKMA's investigation found he pressured eight clients into medical insurance via telemarketing despite their requests for time to consider and, on two occasions, induced clients to alter their heights and weights to meet underwriting requirements.",
+      "question": "If this had happened in your organisation's telemarketing channel, what would your audit of bancassurance sales quality and underwriting data integrity look like, and what would you report to the Audit Committee?",
+      "keyPoints": [
+        {
+          "id": "kp1",
+          "point": "Root cause, not just the individual: incentives and sales targets, supervision, culture of the telemarketing team",
+          "keywords": [
+            "incentives",
+            "targets",
+            "supervision",
+            "culture",
+            "root cause"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp2",
+          "point": "Call-recording review: risk-based and analytics-driven sampling for pressure selling, ignoring requests for time to consider, scripted disclosures",
+          "keywords": [
+            "call recording",
+            "sampling",
+            "pressure",
+            "time to consider",
+            "script"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp3",
+          "point": "Underwriting data integrity: detect changed health data (height/weight) between call and application, data analytics on amendments, insurer-side checks",
+          "keywords": [
+            "height",
+            "weight",
+            "underwriting",
+            "data integrity",
+            "amendments"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp4",
+          "point": "First- and second-line monitoring: QA call checks, complaints and cancellations MI, compliance testing; whether they would have caught this",
+          "keywords": [
+            "quality assurance",
+            "complaints",
+            "compliance testing",
+            "monitoring",
+            "second line"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp5",
+          "point": "Escalation and regulator handling across two regulators (HKMA for the bank, IA for intermediary licensing); look-back on the individual's other sales",
+          "keywords": [
+            "HKMA",
+            "IA",
+            "look-back",
+            "escalation",
+            "regulator"
+          ],
+          "weight": 1
+        }
+      ],
+      "followUps": [
+        {
+          "id": "fu1",
+          "question": "How would you design an analytic to spot altered height and weight data?",
+          "trigger": {
+            "missingKeyPoint": "kp3"
+          }
+        },
+        {
+          "id": "fu2",
+          "question": "Your insurer partner says it is the bank's problem. How do you respond as the insurer's auditor?",
+          "trigger": {
+            "anyKeyword": [
+              "insurer",
+              "partner",
+              "bank"
+            ]
+          }
+        },
+        {
+          "id": "fu3",
+          "question": "What rating would you give and why?",
+          "trigger": {
+            "always": true
+          }
+        }
+      ],
+      "redFlags": [
+        "Says it was one rogue agent and stops there",
+        "No data analytics or call-recording testing",
+        "Names the bank (the official releases do not)"
+      ],
+      "rubric": {
+        "1": "Discusses the individual only.",
+        "3": "Tests sales calls and monitoring but misses underwriting data integrity or incentives.",
+        "5": "Root cause, call testing, data analytics on underwriting changes, line-1/2 effectiveness, two-regulator escalation and look-back."
+      },
+      "sources": [
+        {
+          "title": "IA press release 11 Nov 2026: IA bans Lim Ka Kit for nine months in a joint enforcement action with the HKMA",
+          "url": "https://www.ia.org.hk/en/infocenter/press_releases/20261111.html",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "HKMA press release 11 Nov 2026 (joint IA-HKMA enforcement, Lim Ka Kit)",
+          "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261111-3/",
+          "accessed": "2026-11-27"
+        }
+      ],
+      "status": "verified",
+      "unverified_reason": "",
+      "modelAnswer": "First, I would not treat this as one bad individual. My audit would look for root cause in incentives and sales targets, in the quality of supervision, and in the culture of the telemarketing team. If targets reward volume and supervisors do not listen to calls, this could happen again. Second, call-recording review. I would design risk-based and analytics-driven sampling, for example focusing on staff with high sales or high cancellation rates, and on calls where customers asked for time. I would listen for pressure selling, ignored requests for time to consider, and whether scripted disclosures were actually read. Third, underwriting data integrity. In this case, clients were induced to change their height and weight to meet underwriting requirements. So I would compare health data captured on the call with the final application, run analytics on amendments made close to submission, and check what the insurer does to detect them. Fourth, the first and second lines. I would test quality assurance call checks, complaints and cancellations management information, and compliance testing, and ask a direct question. Would those controls have caught this? If not, why not? Fifth, escalation and regulators. A bank's telemarketing channel sits under two regulators. The HKMA, the Hong Kong Monetary Authority, supervises the bank, and the Insurance Authority licenses the intermediaries. I would check incidents are escalated and reported properly, and that there is a look-back on the individual's other sales. To the Audit Committee, I would report whether the issue is isolated or systemic, the customer impact, and the actions on incentives and supervision, not just on the individual. I would also suggest management reviews how quickly the issue was detected, because in this case it came out through a regulator investigation.",
+      "modelAnswerKeyPoints": [
+        {
+          "keyPointId": "kp1",
+          "excerpt": "First, I would not treat this as one bad individual. My audit would look for root cause in incentives and sales targets, in the quality of supervision, and in the culture of the telemarketing team. If targets reward volume and supervisors do not listen to calls, this could happen again."
+        },
+        {
+          "keyPointId": "kp2",
+          "excerpt": "Second, call-recording review. I would design risk-based and analytics-driven sampling, for example focusing on staff with high sales or high cancellation rates, and on calls where customers asked for time. I would listen for pressure selling, ignored requests for time to consider, and whether scripted disclosures were actually read."
+        },
+        {
+          "keyPointId": "kp3",
+          "excerpt": "Third, underwriting data integrity. In this case, clients were induced to change their height and weight to meet underwriting requirements. So I would compare health data captured on the call with the final application, run analytics on amendments made close to submission, and check what the insurer does to detect them."
+        },
+        {
+          "keyPointId": "kp4",
+          "excerpt": "Fourth, the first and second lines. I would test quality assurance call checks, complaints and cancellations management information, and compliance testing, and ask a direct question. Would those controls have caught this? If not, why not?"
+        },
+        {
+          "keyPointId": "kp5",
+          "excerpt": "Fifth, escalation and regulators. A bank's telemarketing channel sits under two regulators. The HKMA, the Hong Kong Monetary Authority, supervises the bank, and the Insurance Authority licenses the intermediaries. I would check incidents are escalated and reported properly, and that there is a look-back on the individual's other sales."
+        }
+      ],
+      "feedbackGuide": {
+        "strengthSignals": [
+          "root cause",
+          "incentives",
+          "supervision",
+          "call-recording",
+          "time to consider",
+          "height and weight",
+          "amendments",
+          "complaints",
+          "look-back"
+        ],
+        "commonGaps": [
+          {
+            "keyPointId": "kp1",
+            "gap": "Blames the individual only.",
+            "improveTip": "Look at incentives, targets, supervision and culture."
+          },
+          {
+            "keyPointId": "kp2",
+            "gap": "Random call sampling.",
+            "improveTip": "Use risk-based, analytics-driven sampling focused on pressure and requests for time."
+          },
+          {
+            "keyPointId": "kp3",
+            "gap": "Misses data integrity.",
+            "improveTip": "Compare call data with the application and analyse amendments."
+          },
+          {
+            "keyPointId": "kp4",
+            "gap": "Does not test whether controls would have caught it.",
+            "improveTip": "Test quality assurance, complaints data and compliance testing."
+          }
+        ],
+        "rewriteExamples": [
+          {
+            "weak": "One bad apple was punished.",
+            "improved": "I'd test whether incentives and supervision allowed this, and look back at the individual's other sales.",
+            "why": "Systemic view."
+          },
+          {
+            "weak": "We'd listen to some calls.",
+            "improved": "I'd target calls where customers asked for time, and staff with outlier sales, then compare call data with the application.",
+            "why": "Risk-based and specific."
+          }
+        ],
+        "graderInstructions": "You are grading a spoken interview answer for a VP or Director-level internal audit role at a Hong Kong bank or insurer. Question: If this had happened in your organisation's telemarketing channel, what would your audit of bancassurance sales quality and underwriting data integrity look like, and what would you report to the Audit Committee? Step 1: Quote the candidate's own sentences, word for word, whenever you comment on them. Step 2: Say what was good, and link each strength to a key point by id. Key points: kp1: Root cause, not just the individual: incentives and sales targets, supervision, culture of the telemarketing team; kp2: Call-recording review: risk-based and analytics-driven sampling for pressure selling, ignoring requests for time to consider, scripted disclosures; kp3: Underwriting data integrity: detect changed health data (height/weight) between call and application, data analytics on amendments, insurer-side checks; kp4: First- and second-line monitoring: QA call checks, complaints and cancellations MI, compliance testing; whether they would have caught this; kp5: Escalation and regulator handling across two regulators (HKMA for the bank, IA for intermediary licensing); look-back on the individual's other sales. Step 3: List the key points that were missed or only touched on, and say in one line what a Director-level answer would add for each. Step 4: Pick up to three weak sentences from the candidate, rewrite each in concise Director-level language, and explain in one line why the rewrite is stronger. Step 5: Check accuracy. Only credit regulatory facts, figures and dates that match the key points or the question's sources; flag anything invented or wrong, and do not penalise a correct fact stated in different words. Focus: Facts must match the joint IA and HKMA announcement in the key points; do not credit invented penalties. Step 6: Map the answer to the rubric. 1: Discusses the individual only. 3: Tests sales calls and monitoring but misses underwriting data integrity or incentives. 5: Root cause, call testing, data analytics on underwriting changes, line-1/2 effectiveness, two-regulator escalation and look-back. Give a whole-number score from 1 to 5, using 2 and 4 for answers between the anchors, and end with the one change that would lift the score by one level."
+      }
+    },
+    {
+      "id": "ht-003",
+      "title": "FWD Life fined HK$19.5 million for AMLO control failures",
+      "summary": "IA (24 Sep 2026) ordered FWD Life Insurance Company (Bermuda) Limited to pay HK$19.5m after an on-site inspection found shortcomings in payor identification on third-party payments, suspicious transaction monitoring including split cash payments, PEP data and screening, and CDD, plus compliance function and senior management oversight failures.",
+      "date": "2026-09-24",
+      "sector": "insurance",
+      "tags": [
+        "AML",
+        "AMLO",
+        "PEP",
+        "transaction-monitoring",
+        "third-party-payments",
+        "insurer",
+        "IA"
+      ],
+      "scenario_ids": [
+        "aia-insurer-ia",
+        "hk-generic-vp"
+      ],
+      "dept": "IA",
+      "level": [
+        "Director",
+        "MD"
+      ],
+      "category": "Hot topics",
+      "subcategory": "Insurer AML programme failures",
+      "regulator_tags": [
+        "IA"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "type": "technical",
+      "scenario": "The IA fined FWD Life HK$19.5 million under the AMLO. Its statement found, among other things, that bank-draft payor identity relied on self-declaration forms (68 of 126 sampled drafts were not bought by the policy holder, insured or settlor), split cash payments were not followed up, an improperly designed monitoring system failed to generate over a hundred alerts, and 58 PEPs were missed.",
+      "question": "As Head of Audit at a Hong Kong life insurer, how would you use this case to audit your own AML programme and the compliance function's oversight of it?",
+      "keyPoints": [
+        {
+          "id": "kp1",
+          "point": "Third-party payment controls: test that payor identity is verified with documents above a risk-based threshold, not self-declaration; sample bank drafts against evidence",
+          "keywords": [
+            "third-party payment",
+            "payor",
+            "bank draft",
+            "self-declaration",
+            "threshold"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp2",
+          "point": "Transaction monitoring: test system design and scenario coverage (e.g. split cash payments), alert generation end to end, data feeds, and alert handling",
+          "keywords": [
+            "transaction monitoring",
+            "split cash",
+            "alerts",
+            "system design",
+            "scenario"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp3",
+          "point": "PEP and beneficial owner screening: data completeness for trusts/legal entities, screening at onboarding and ongoing, EDD and senior management approval",
+          "keywords": [
+            "PEP",
+            "beneficial owner",
+            "trust",
+            "screening",
+            "senior management approval"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp4",
+          "point": "Second line: competence and effectiveness of the compliance function/MLRO, AML risk assessment, monitoring and testing; senior management oversight",
+          "keywords": [
+            "compliance function",
+            "MLRO",
+            "oversight",
+            "competence",
+            "risk assessment"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp5",
+          "point": "Reporting: systemic issues rated accordingly; look-back where controls failed; IA notes most contraventions were found by the regulator - why did audit not find them?",
+          "keywords": [
+            "look-back",
+            "systemic",
+            "Audit Committee",
+            "regulator found"
+          ],
+          "weight": 1
+        }
+      ],
+      "followUps": [
+        {
+          "id": "fu1",
+          "question": "How do you test that a monitoring system is generating the alerts it should?",
+          "trigger": {
+            "missingKeyPoint": "kp2"
+          }
+        },
+        {
+          "id": "fu2",
+          "question": "The regulator, not internal audit, found most of these issues. How would you prevent that in your function?",
+          "trigger": {
+            "always": true
+          }
+        }
+      ],
+      "redFlags": [
+        "Only checks that AML policies exist",
+        "Relies on compliance's own testing without re-performance",
+        "Misstates the fine or facts"
+      ],
+      "rubric": {
+        "1": "Generic AML audit.",
+        "3": "Covers screening and monitoring but not system design testing or second-line oversight.",
+        "5": "Uses the case facts to design tests across payments, monitoring design, PEP data, compliance oversight and look-back."
+      },
+      "sources": [
+        {
+          "title": "IA press release 24 Sep 2026: inspection results in enhancement to AML controls and fine (FWD Life, HK$19.5m)",
+          "url": "https://www.ia.org.hk/en/infocenter/press_releases/20260924.html",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "IA Statement of Disciplinary Action 24 Sep 2026 (FWD Life Insurance Company (Bermuda) Limited)",
+          "url": "https://www.ia.org.hk/en/infocenter/press_releases/files/Statement_Of_Disciplinary_Action_20260924.pdf",
+          "accessed": "2026-11-27"
+        }
+      ],
+      "status": "verified",
+      "unverified_reason": "",
+      "modelAnswer": "I would use the FWD Life case as a checklist against our own programme. The Insurance Authority fined the insurer 19.5 million Hong Kong dollars, and several of its findings are tests I can run directly. First, third-party payments. In that case, payor identity for bank drafts relied on self-declaration forms, and 68 of 126 sampled drafts were not bought by the policyholder, the insured or the settlor. I would test that we verify payor identity with documents above a risk-based threshold, and sample bank drafts against evidence. Second, transaction monitoring. Split cash payments were not followed up, and a poorly designed system failed to generate over a hundred alerts. I would test system design and scenario coverage, including split payments, trace alert generation end to end, check data feeds, and review alert handling. Third, screening. Fifty-eight PEPs, meaning politically exposed persons, were missed. I would test data completeness for trusts and legal entities, screening of beneficial owners at onboarding and on an ongoing basis, and enhanced due diligence with senior management approval. Fourth, the second line. I would assess the competence and effectiveness of the compliance function and the Money Laundering Reporting Officer, the quality of the anti-money laundering risk assessment, the monitoring and testing plan, and how senior management oversees all of it. Fifth, reporting. Where controls failed, I would rate systemic issues accordingly and expect a look-back. And I would ask the uncomfortable question for my own function. The regulator found most of these contraventions. Why did audit not find them, and would we have found them here? I would report to the Audit Committee on each test with clear results, and use it to refresh our anti-money laundering audit methodology.",
+      "modelAnswerKeyPoints": [
+        {
+          "keyPointId": "kp1",
+          "excerpt": "First, third-party payments. In that case, payor identity for bank drafts relied on self-declaration forms, and 68 of 126 sampled drafts were not bought by the policyholder, the insured or the settlor. I would test that we verify payor identity with documents above a risk-based threshold, and sample bank drafts against evidence."
+        },
+        {
+          "keyPointId": "kp2",
+          "excerpt": "Second, transaction monitoring. Split cash payments were not followed up, and a poorly designed system failed to generate over a hundred alerts. I would test system design and scenario coverage, including split payments, trace alert generation end to end, check data feeds, and review alert handling."
+        },
+        {
+          "keyPointId": "kp3",
+          "excerpt": "Third, screening. Fifty-eight PEPs, meaning politically exposed persons, were missed. I would test data completeness for trusts and legal entities, screening of beneficial owners at onboarding and on an ongoing basis, and enhanced due diligence with senior management approval."
+        },
+        {
+          "keyPointId": "kp4",
+          "excerpt": "Fourth, the second line. I would assess the competence and effectiveness of the compliance function and the Money Laundering Reporting Officer, the quality of the anti-money laundering risk assessment, the monitoring and testing plan, and how senior management oversees all of it."
+        },
+        {
+          "keyPointId": "kp5",
+          "excerpt": "Fifth, reporting. Where controls failed, I would rate systemic issues accordingly and expect a look-back. And I would ask the uncomfortable question for my own function. The regulator found most of these contraventions. Why did audit not find them, and would we have found them here?"
+        }
+      ],
+      "feedbackGuide": {
+        "strengthSignals": [
+          "third-party payments",
+          "self-declaration",
+          "bank drafts",
+          "split cash payments",
+          "alerts",
+          "beneficial owners",
+          "senior management approval",
+          "compliance function",
+          "look-back"
+        ],
+        "commonGaps": [
+          {
+            "keyPointId": "kp1",
+            "gap": "No test of third-party payments.",
+            "improveTip": "Test payor verification with documents above a risk-based threshold."
+          },
+          {
+            "keyPointId": "kp2",
+            "gap": "No test of the monitoring system design.",
+            "improveTip": "Test scenarios, alert generation end to end and data feeds."
+          },
+          {
+            "keyPointId": "kp3",
+            "gap": "Misses screening.",
+            "improveTip": "Test PEP and beneficial owner screening for trusts and legal entities."
+          },
+          {
+            "keyPointId": "kp4",
+            "gap": "Ignores the second line.",
+            "improveTip": "Assess compliance and the Money Laundering Reporting Officer."
+          }
+        ],
+        "rewriteExamples": [
+          {
+            "weak": "We'd check our AML is good.",
+            "improved": "I'd test payor verification for bank drafts, alert generation end to end and beneficial owner screening, using the case as a checklist.",
+            "why": "Concrete tests from the case."
+          },
+          {
+            "weak": "It was their problem.",
+            "improved": "The regulator found most of those issues, so I'd ask whether our own audits would have found them here.",
+            "why": "Self-critical and senior."
+          }
+        ],
+        "graderInstructions": "You are grading a spoken interview answer for a Director or MD-level internal audit role at a Hong Kong insurer. Question: As Head of Audit at a Hong Kong life insurer, how would you use this case to audit your own AML programme and the compliance function's oversight of it? Step 1: Quote the candidate's own sentences, word for word, whenever you comment on them. Step 2: Say what was good, and link each strength to a key point by id. Key points: kp1: Third-party payment controls: test that payor identity is verified with documents above a risk-based threshold, not self-declaration; sample bank drafts against evidence; kp2: Transaction monitoring: test system design and scenario coverage (e.g. split cash payments), alert generation end to end, data feeds, and alert handling; kp3: PEP and beneficial owner screening: data completeness for trusts/legal entities, screening at onboarding and ongoing, EDD and senior management approval; kp4: Second line: competence and effectiveness of the compliance function/MLRO, AML risk assessment, monitoring and testing; senior management oversight; kp5: Reporting: systemic issues rated accordingly; look-back where controls failed; IA notes most contraventions were found by the regulator - why did audit not find them?. Step 3: List the key points that were missed or only touched on, and say in one line what a Director-level answer would add for each. Step 4: Pick up to three weak sentences from the candidate, rewrite each in concise Director-level language, and explain in one line why the rewrite is stronger. Step 5: Check accuracy. Only credit regulatory facts, figures and dates that match the key points or the question's sources; flag anything invented or wrong, and do not penalise a correct fact stated in different words. Focus: Case facts must match the IA statement in the key points. Step 6: Map the answer to the rubric. 1: Generic AML audit. 3: Covers screening and monitoring but not system design testing or second-line oversight. 5: Uses the case facts to design tests across payments, monitoring design, PEP data, compliance oversight and look-back. Give a whole-number score from 1 to 5, using 2 and 4 for answers between the anchors, and end with the one change that would lift the score by one level."
+      }
+    },
+    {
+      "id": "ht-004",
+      "title": "Intermediaries disciplined for false bank-draft premium declarations",
+      "summary": "IA (14 Oct 2026) banned or suspended six intermediaries for 6-13 months for helping customers falsely declare they had bought bank drafts (some HK$7.3m) to pay premiums, while buying them on the customers' behalf, contravening their insurers' internal controls.",
+      "date": "2026-10-14",
+      "sector": "insurance",
+      "tags": [
+        "AML",
+        "intermediaries",
+        "bank-draft",
+        "agency",
+        "consequence-management",
+        "IA"
+      ],
+      "scenario_ids": [
+        "aia-insurer-ia",
+        "hk-generic-vp"
+      ],
+      "dept": "IA",
+      "level": [
+        "VP",
+        "Director"
+      ],
+      "category": "Hot topics",
+      "subcategory": "Agent override of AML payment controls",
+      "regulator_tags": [
+        "IA"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "type": "case",
+      "scenario": "The IA disciplined six insurance intermediaries, with bans or suspensions of six to 13 months. They contravened their appointing insurers' internal controls by helping customers falsely declare that they had purchased bank drafts involving some HK$7.3 million to pay premiums, while buying the drafts on the customers' behalf.",
+      "question": "How would you audit whether agents in your insurer's distribution force can get around premium-payment controls like this, and how would you judge the insurer's response?",
+      "keyPoints": [
+        {
+          "id": "kp1",
+          "point": "Control design: does payor verification rely on a declaration the agent can influence? Need independent evidence (e.g. draft application) for higher-risk payments",
+          "keywords": [
+            "declaration",
+            "payor verification",
+            "evidence",
+            "control design",
+            "override"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp2",
+          "point": "Detection analytics: agents with unusual concentration of bank-draft or third-party payments, same purchaser across customers, timing patterns",
+          "keywords": [
+            "analytics",
+            "concentration",
+            "agent",
+            "pattern",
+            "red flags"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp3",
+          "point": "Intermediary management: training, monitoring, key person in control function for intermediary management, agent-level KRIs",
+          "keywords": [
+            "intermediary management",
+            "training",
+            "KRI",
+            "key person",
+            "monitoring"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp4",
+          "point": "Consequence management and culture: disciplinary actions consistent, reported to the IA where needed, incentives reviewed",
+          "keywords": [
+            "consequence management",
+            "discipline",
+            "culture",
+            "incentives"
+          ],
+          "weight": 1
+        },
+        {
+          "id": "kp5",
+          "point": "Link to AML programme: suspicious transaction reporting where relevant; read across to the FWD case themes",
+          "keywords": [
+            "suspicious transaction",
+            "STR",
+            "AML",
+            "read across"
+          ],
+          "weight": 1
+        }
+      ],
+      "followUps": [
+        {
+          "id": "fu1",
+          "question": "What analytics would you run first?",
+          "trigger": {
+            "missingKeyPoint": "kp2"
+          }
+        },
+        {
+          "id": "fu2",
+          "question": "Agency leaders say tighter controls will hurt sales. How do you handle it?",
+          "trigger": {
+            "always": true
+          }
+        }
+      ],
+      "redFlags": [
+        "Blames individual agents only",
+        "No test of whether the control can be overridden in practice"
+      ],
+      "rubric": {
+        "1": "Policy-level answer.",
+        "3": "Tests controls and agents but no analytics or consequence management.",
+        "5": "Design-vs-practice testing, agent analytics, intermediary oversight, consequence management and AML linkage."
+      },
+      "sources": [
+        {
+          "title": "IA press release 14 Oct 2026: Insurance intermediaries disciplined for breaching AML/CFT controls (bank drafts)",
+          "url": "https://www.ia.org.hk/en/infocenter/press_releases/20261014_1.html",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "IA press release 24 Sep 2026: inspection results in enhancement to AML controls and fine (FWD Life, HK$19.5m)",
+          "url": "https://www.ia.org.hk/en/infocenter/press_releases/20260924.html",
+          "accessed": "2026-11-27"
+        }
+      ],
+      "status": "verified",
+      "unverified_reason": "",
+      "modelAnswer": "I would start with control design. In this case, intermediaries helped customers falsely declare that they had bought bank drafts, while buying the drafts for them. So the question is whether our payor verification relies on a declaration the agent can influence. For higher-risk payments, I would expect independent evidence, such as the draft application, not just a form. Then detection analytics. I would look for agents with an unusual concentration of bank-draft or third-party payments, the same purchaser appearing across different customers, and timing patterns, such as several drafts bought together. Those red flags can be run across the whole book. Third, intermediary management. I would test agent training, ongoing monitoring of agents, the role of the key person in the control function for intermediary management, and whether there are agent-level key risk indicators, meaning metrics that flag risky behaviour early. Fourth, consequence management and culture. When agents break controls, are disciplinary actions consistent, are cases reported to the Insurance Authority where needed, and are incentives reviewed so agents are not rewarded for volume at any cost? Fifth, the link to the anti-money laundering programme. Are these cases considered for suspicious transaction reporting? And I would read across to the FWD Life case themes, which also involved bank drafts and self-declaration. To judge the insurer's response, I would look at three things. Did management fix the control design, not just discipline individuals? Did it look back at past payments? And did the board and Audit Committee get a clear account? I would report to the Audit Committee whether our controls would stop this, with evidence from the analytics, and agree actions with clear owners.",
+      "modelAnswerKeyPoints": [
+        {
+          "keyPointId": "kp1",
+          "excerpt": "I would start with control design. In this case, intermediaries helped customers falsely declare that they had bought bank drafts, while buying the drafts for them. So the question is whether our payor verification relies on a declaration the agent can influence. For higher-risk payments, I would expect independent evidence, such as the draft application, not just a form."
+        },
+        {
+          "keyPointId": "kp2",
+          "excerpt": "Then detection analytics. I would look for agents with an unusual concentration of bank-draft or third-party payments, the same purchaser appearing across different customers, and timing patterns, such as several drafts bought together. Those red flags can be run across the whole book."
+        },
+        {
+          "keyPointId": "kp3",
+          "excerpt": "Third, intermediary management. I would test agent training, ongoing monitoring of agents, the role of the key person in the control function for intermediary management, and whether there are agent-level key risk indicators, meaning metrics that flag risky behaviour early."
+        },
+        {
+          "keyPointId": "kp4",
+          "excerpt": "Fourth, consequence management and culture. When agents break controls, are disciplinary actions consistent, are cases reported to the Insurance Authority where needed, and are incentives reviewed so agents are not rewarded for volume at any cost?"
+        },
+        {
+          "keyPointId": "kp5",
+          "excerpt": "Fifth, the link to the anti-money laundering programme. Are these cases considered for suspicious transaction reporting? And I would read across to the FWD Life case themes, which also involved bank drafts and self-declaration."
+        }
+      ],
+      "feedbackGuide": {
+        "strengthSignals": [
+          "control design",
+          "independent evidence",
+          "analytics",
+          "concentration",
+          "same purchaser",
+          "intermediary management",
+          "consequence management",
+          "incentives",
+          "suspicious transaction"
+        ],
+        "commonGaps": [
+          {
+            "keyPointId": "kp1",
+            "gap": "Does not question the control design.",
+            "improveTip": "Ask whether verification relies on a declaration the agent can influence."
+          },
+          {
+            "keyPointId": "kp2",
+            "gap": "No detection analytics.",
+            "improveTip": "Look for agents with concentrated bank-draft payments and repeated purchasers."
+          },
+          {
+            "keyPointId": "kp3",
+            "gap": "Ignores intermediary management.",
+            "improveTip": "Test training, monitoring, the key person and agent-level indicators."
+          }
+        ],
+        "rewriteExamples": [
+          {
+            "weak": "We'd remind agents of the rules.",
+            "improved": "I'd test whether verification relies on a declaration the agent controls, and require independent evidence for higher-risk payments.",
+            "why": "Fixes the design, not just behaviour."
+          },
+          {
+            "weak": "We'd check some files.",
+            "improved": "I'd run analytics across the book for agents with concentrated bank-draft payments and the same purchaser across customers.",
+            "why": "Risk-based detection."
+          }
+        ],
+        "graderInstructions": "You are grading a spoken interview answer for a VP or Director-level internal audit role at a Hong Kong insurer. Question: How would you audit whether agents in your insurer's distribution force can get around premium-payment controls like this, and how would you judge the insurer's response? Step 1: Quote the candidate's own sentences, word for word, whenever you comment on them. Step 2: Say what was good, and link each strength to a key point by id. Key points: kp1: Control design: does payor verification rely on a declaration the agent can influence? Need independent evidence (e.g. draft application) for higher-risk payments; kp2: Detection analytics: agents with unusual concentration of bank-draft or third-party payments, same purchaser across customers, timing patterns; kp3: Intermediary management: training, monitoring, key person in control function for intermediary management, agent-level KRIs; kp4: Consequence management and culture: disciplinary actions consistent, reported to the IA where needed, incentives reviewed; kp5: Link to AML programme: suspicious transaction reporting where relevant; read across to the FWD case themes. Step 3: List the key points that were missed or only touched on, and say in one line what a Director-level answer would add for each. Step 4: Pick up to three weak sentences from the candidate, rewrite each in concise Director-level language, and explain in one line why the rewrite is stronger. Step 5: Check accuracy. Only credit regulatory facts, figures and dates that match the key points or the question's sources; flag anything invented or wrong, and do not penalise a correct fact stated in different words. Focus: Facts should match the IA announcement; reward judging the control design and the response. Step 6: Map the answer to the rubric. 1: Policy-level answer. 3: Tests controls and agents but no analytics or consequence management. 5: Design-vs-practice testing, agent analytics, intermediary oversight, consequence management and AML linkage. Give a whole-number score from 1 to 5, using 2 and 4 for answers between the anchors, and end with the one change that would lift the score by one level."
+      }
+    },
+    {
+      "id": "ht-005",
+      "title": "HKMA 'ART' supervisory guidance on responsible A.I. adoption",
+      "summary": "HKMA (Oct 2026) issued Supervisory Guidance for Responsible Adoption of A.I., superseding the 2019 High-level Principles, built on Accountability, Resilience and Trust; banks should uplift policies, procedures and controls in a timely manner. HKMA also flagged an upcoming discussion paper on agentic A.I. governance.",
+      "date": "2026-10-15",
+      "sector": "bank",
+      "tags": [
+        "AI",
+        "GenAI",
+        "agentic-AI",
+        "model-risk",
+        "governance",
+        "HKMA"
+      ],
+      "scenario_ids": [
+        "jpm-dir-ia",
+        "hk-generic-vp"
+      ],
+      "dept": "IA",
+      "level": [
+        "Director",
+        "MD"
+      ],
+      "category": "Hot topics",
+      "subcategory": "Auditing A.I. governance",
+      "regulator_tags": [
+        "HKMA"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "type": "technical",
+      "scenario": "The HKMA's new Supervisory Guidance for Responsible Adoption of Artificial Intelligence replaces its 2019 principles. It is anchored on 'ART' - Accountability, Resilience and Trust - and expects banks to uplift policies, procedures and controls in a timely manner.",
+      "question": "How would you build an internal audit approach to the bank's use of A.I. under the new HKMA guidance, including where internal audit itself sits in the three lines?",
+      "keyPoints": [
+        {
+          "id": "kp1",
+          "point": "Knows the guidance: supersedes the 1 Nov 2019 High-level Principles; three pillars Accountability, Resilience, Trust; apply proportionately; uplift in a timely manner",
+          "keywords": [
+            "ART",
+            "Accountability",
+            "Resilience",
+            "Trust",
+            "2019"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp2",
+          "point": "Governance: board-approved A.I. strategy and risk appetite; roles across the three lines for approving use cases before deployment and monitoring after",
+          "keywords": [
+            "board",
+            "strategy",
+            "risk appetite",
+            "three lines",
+            "use case approval"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp3",
+          "point": "Inventory: up-to-date inventory of approved A.I. use cases incl. third-party and embedded A.I.; restrict use outside the inventory - test completeness",
+          "keywords": [
+            "inventory",
+            "third-party",
+            "embedded",
+            "shadow AI",
+            "completeness"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp4",
+          "point": "Use-case owners and human oversight (human-in-the-loop / on-the-loop / in-command) with competence and authority to override; assurance on oversight effectiveness",
+          "keywords": [
+            "owner",
+            "human-in-the-loop",
+            "human oversight",
+            "override",
+            "assurance"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp5",
+          "point": "Trust and resilience tests: fairness, transparency, explainability, privacy; secure, robust, fail-safe operation; emerging agentic A.I. risks",
+          "keywords": [
+            "fairness",
+            "explainability",
+            "privacy",
+            "fail safely",
+            "agentic"
+          ],
+          "weight": 1
+        },
+        {
+          "id": "kp6",
+          "point": "IA's own role: independent assurance, audit plan coverage, skills/co-sourcing, and controls if IA uses A.I. in its own work",
+          "keywords": [
+            "independent assurance",
+            "audit plan",
+            "skills",
+            "co-source"
+          ],
+          "weight": 1
+        }
+      ],
+      "followUps": [
+        {
+          "id": "fu1",
+          "question": "How would you test the completeness of the A.I. inventory?",
+          "trigger": {
+            "missingKeyPoint": "kp3"
+          }
+        },
+        {
+          "id": "fu2",
+          "question": "What does effective human oversight look like in evidence terms?",
+          "trigger": {
+            "missingKeyPoint": "kp4"
+          }
+        },
+        {
+          "id": "fu3",
+          "question": "How would you audit an agentic A.I. pilot?",
+          "trigger": {
+            "anyKeyword": [
+              "agentic"
+            ]
+          }
+        }
+      ],
+      "redFlags": [
+        "Treats A.I. as a pure IT/model-validation topic",
+        "Cites the 2019 principles as current",
+        "Ignores third-party and embedded A.I."
+      ],
+      "rubric": {
+        "1": "Generic AI risks.",
+        "3": "Knows ART, partial audit approach.",
+        "5": "Accurate on the guidance and a full audit approach: governance, inventory, ownership and oversight, trust/resilience, IA's role."
+      },
+      "sources": [
+        {
+          "title": "HKMA press release 15 Oct 2026: 'ART' framework and A.I. initiatives under Fintech 2030",
+          "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/10/20261015-3/",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "HKMA Supervisory Guidance for Responsible Adoption of Artificial Intelligence (Annex A, Oct 2026)",
+          "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20261015-2-EN/20261015-2-EN.pdf",
+          "accessed": "2026-11-27"
+        }
+      ],
+      "status": "verified",
+      "unverified_reason": "",
+      "modelAnswer": "The new Supervisory Guidance from the HKMA, the Hong Kong Monetary Authority, supersedes its high-level principles of 1 November 2019. It is anchored on ART, meaning Accountability, Resilience and Trust. It applies proportionately, and banks are expected to uplift policies, procedures and controls in a timely manner. I would build my audit approach around those pillars. Accountability. Is there a board-approved artificial intelligence strategy and risk appetite? Are the roles of the three lines clear for approving use cases before deployment and monitoring them afterwards? Inventory. The bank should keep an up-to-date inventory of approved use cases, including third-party and embedded tools, and restrict use outside it. I would test completeness, for example by checking procurement records and software in use for tools that are not on the list. Human oversight. Each use case needs an owner, and human oversight that fits the risk, whether a human in the loop, on the loop or in command, with the competence and authority to override. I would test whether that oversight actually works on a sample. Trust and resilience. For high-risk cases, I would test fairness, transparency, explainability and privacy, and whether systems are secure, robust and fail safely. I would also look at emerging agentic risks, where systems take actions on their own. Finally, internal audit's own role. We are the third line, giving independent assurance. I would put artificial intelligence into the audit plan, build skills or co-source, and apply the same controls if internal audit itself uses these tools. To the Audit Committee, I would report whether the bank's uplift is on track and where the biggest gaps are.",
+      "modelAnswerKeyPoints": [
+        {
+          "keyPointId": "kp1",
+          "excerpt": "The new Supervisory Guidance from the HKMA, the Hong Kong Monetary Authority, supersedes its high-level principles of 1 November 2019. It is anchored on ART, meaning Accountability, Resilience and Trust. It applies proportionately, and banks are expected to uplift policies, procedures and controls in a timely manner."
+        },
+        {
+          "keyPointId": "kp2",
+          "excerpt": "Accountability. Is there a board-approved artificial intelligence strategy and risk appetite? Are the roles of the three lines clear for approving use cases before deployment and monitoring them afterwards?"
+        },
+        {
+          "keyPointId": "kp3",
+          "excerpt": "Inventory. The bank should keep an up-to-date inventory of approved use cases, including third-party and embedded tools, and restrict use outside it. I would test completeness, for example by checking procurement records and software in use for tools that are not on the list."
+        },
+        {
+          "keyPointId": "kp4",
+          "excerpt": "Human oversight. Each use case needs an owner, and human oversight that fits the risk, whether a human in the loop, on the loop or in command, with the competence and authority to override. I would test whether that oversight actually works on a sample."
+        },
+        {
+          "keyPointId": "kp5",
+          "excerpt": "Trust and resilience. For high-risk cases, I would test fairness, transparency, explainability and privacy, and whether systems are secure, robust and fail safely. I would also look at emerging agentic risks, where systems take actions on their own."
+        },
+        {
+          "keyPointId": "kp6",
+          "excerpt": "Finally, internal audit's own role. We are the third line, giving independent assurance. I would put artificial intelligence into the audit plan, build skills or co-source, and apply the same controls if internal audit itself uses these tools."
+        }
+      ],
+      "feedbackGuide": {
+        "strengthSignals": [
+          "Accountability, Resilience and Trust",
+          "proportionately",
+          "risk appetite",
+          "three lines",
+          "inventory",
+          "embedded",
+          "human in the loop",
+          "override",
+          "fail safely",
+          "independent assurance"
+        ],
+        "commonGaps": [
+          {
+            "keyPointId": "kp1",
+            "gap": "Does not know the new guidance.",
+            "improveTip": "Say it supersedes the 2019 principles and is anchored on Accountability, Resilience and Trust."
+          },
+          {
+            "keyPointId": "kp2",
+            "gap": "No governance view.",
+            "improveTip": "Check strategy, risk appetite and three-lines roles for use-case approval."
+          },
+          {
+            "keyPointId": "kp3",
+            "gap": "No inventory test.",
+            "improveTip": "Test completeness of the inventory, including third-party and embedded tools."
+          },
+          {
+            "keyPointId": "kp4",
+            "gap": "Human oversight not tested.",
+            "improveTip": "Test that owners and human oversight can override, on a sample."
+          }
+        ],
+        "rewriteExamples": [
+          {
+            "weak": "We'd review the AI policy.",
+            "improved": "I'd test whether the use-case inventory is complete, including embedded and third-party tools, and whether human oversight can override.",
+            "why": "Tests practice."
+          },
+          {
+            "weak": "IT is responsible for AI.",
+            "improved": "The board sets strategy and appetite, the three lines have defined roles, and internal audit gives independent assurance.",
+            "why": "Correct governance."
+          }
+        ],
+        "graderInstructions": "You are grading a spoken interview answer for a Director or MD-level internal audit role at a Hong Kong bank. Question: How would you build an internal audit approach to the bank's use of A.I. under the new HKMA guidance, including where internal audit itself sits in the three lines? Step 1: Quote the candidate's own sentences, word for word, whenever you comment on them. Step 2: Say what was good, and link each strength to a key point by id. Key points: kp1: Knows the guidance: supersedes the 1 Nov 2019 High-level Principles; three pillars Accountability, Resilience, Trust; apply proportionately; uplift in a timely manner; kp2: Governance: board-approved A.I. strategy and risk appetite; roles across the three lines for approving use cases before deployment and monitoring after; kp3: Inventory: up-to-date inventory of approved A.I. use cases incl. third-party and embedded A.I.; restrict use outside the inventory - test completeness; kp4: Use-case owners and human oversight (human-in-the-loop / on-the-loop / in-command) with competence and authority to override; assurance on oversight effectiveness; kp5: Trust and resilience tests: fairness, transparency, explainability, privacy; secure, robust, fail-safe operation; emerging agentic A.I. risks; kp6: IA's own role: independent assurance, audit plan coverage, skills/co-sourcing, and controls if IA uses A.I. in its own work. Step 3: List the key points that were missed or only touched on, and say in one line what a Director-level answer would add for each. Step 4: Pick up to three weak sentences from the candidate, rewrite each in concise Director-level language, and explain in one line why the rewrite is stronger. Step 5: Check accuracy. Only credit regulatory facts, figures and dates that match the key points or the question's sources; flag anything invented or wrong, and do not penalise a correct fact stated in different words. Focus: Facts must match the HKMA guidance in the key points. Step 6: Map the answer to the rubric. 1: Generic AI risks. 3: Knows ART, partial audit approach. 5: Accurate on the guidance and a full audit approach: governance, inventory, ownership and oversight, trust/resilience, IA's role. Give a whole-number score from 1 to 5, using 2 and 4 for answers between the anchors, and end with the one change that would lift the score by one level."
+      }
+    },
+    {
+      "id": "ht-006",
+      "title": "Operational resilience as business-as-usual after the 31 May 2026 OR-2 deadline",
+      "summary": "HKMA circular (1 Jun 2026): all AIs achieved operational resilience by end-May 2026; banks should sustain and uplift it as BAU - tone from the top, regular review of critical operations, tolerances and scenarios, refined mapping and testing, and proactive management of new risks such as A.I.-empowered cyber risk.",
+      "date": "2026-06-01",
+      "sector": "bank",
+      "tags": [
+        "operational-resilience",
+        "OR-2",
+        "BAU",
+        "scenario-testing",
+        "HKMA"
+      ],
+      "scenario_ids": [
+        "jpm-dir-ia",
+        "hk-generic-vp"
+      ],
+      "dept": "IA",
+      "level": [
+        "Director",
+        "MD"
+      ],
+      "category": "Hot topics",
+      "subcategory": "Operational resilience after the deadline",
+      "regulator_tags": [
+        "HKMA"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "type": "technical",
+      "scenario": "The HKMA says all authorized institutions achieved operational resilience by end-May 2026 under SPM OR-2, and now expects it to be sustained and uplifted as business as usual.",
+      "question": "The implementation project has closed. What would your next operational resilience audit focus on, and how is it different from auditing the project?",
+      "keyPoints": [
+        {
+          "id": "kp1",
+          "point": "Transition from project to BAU: ownership embedded in the business, training, governance after the project team disbands",
+          "keywords": [
+            "business as usual",
+            "project",
+            "ownership",
+            "transition",
+            "tone from the top"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp2",
+          "point": "Board review at least annually (or on major change) of critical-operation criteria, list of critical operations and tolerances for disruption; scenarios reviewed regularly",
+          "keywords": [
+            "board",
+            "annually",
+            "critical operations",
+            "tolerances",
+            "severe but plausible"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp3",
+          "point": "Mapping and scenario testing: depth/granularity, increasing severity, automation so new services and third parties refresh mapping",
+          "keywords": [
+            "mapping",
+            "scenario testing",
+            "granularity",
+            "automation",
+            "third party"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp4",
+          "point": "New risks and remediation: vulnerabilities prioritised and tracked; A.I.-empowered cyber risk and third-party exposure",
+          "keywords": [
+            "vulnerabilities",
+            "remediation",
+            "AI",
+            "cyber",
+            "third-party"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp5",
+          "point": "Evidence-based conclusion to the AC: whether resilience is being maintained, not just that a framework exists",
+          "keywords": [
+            "evidence",
+            "Audit Committee",
+            "conclusion",
+            "maintained"
+          ],
+          "weight": 1
+        }
+      ],
+      "followUps": [
+        {
+          "id": "fu1",
+          "question": "Management wants to widen a tolerance for disruption. What would you check?",
+          "trigger": {
+            "missingKeyPoint": "kp2"
+          }
+        },
+        {
+          "id": "fu2",
+          "question": "How would a real outage at a peer change your audit?",
+          "trigger": {
+            "always": true
+          }
+        }
+      ],
+      "redFlags": [
+        "Re-audits the project deliverables only",
+        "Does not know the 31 May 2026 deadline or BAU expectation"
+      ],
+      "rubric": {
+        "1": "Framework description.",
+        "3": "BAU idea but limited testing detail.",
+        "5": "Clear shift to BAU assurance across governance, parameters, mapping/testing, new risks, with evidence-based AC conclusion."
+      },
+      "sources": [
+        {
+          "title": "HKMA circular 1 Jun 2026: Operational Resilience - Sustaining and Uplifting",
+          "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20260529-5-EN/20260529-5-EN.pdf",
+          "accessed": "2026-11-27"
+        }
+      ],
+      "status": "verified",
+      "unverified_reason": "",
+      "modelAnswer": "The first difference is ownership. The HKMA, the Hong Kong Monetary Authority, says all banks achieved operational resilience by end-May 2026 and now expects it to be sustained and uplifted as business as usual. So the question is no longer whether the project delivered, but whether ownership has moved into the business after the project team disbanded. I would test roles, training, governance and tone from the top. Second, board review. The board should review at least annually, or on major change, the criteria for critical operations, the list itself and the tolerances for disruption, and scenarios should be reviewed regularly, including severe but plausible ones. I would check the review happened and was more than a formality. Third, mapping and scenario testing. I would test the depth and granularity of mapping, whether scenarios increase in severity over time, and whether mapping is automated or refreshed when new services or third parties are added. Fourth, new risks and remediation. Are vulnerabilities found in testing prioritised and tracked to closure? Are newer risks, such as cyber attacks empowered by artificial intelligence and third-party exposure, reflected in the scenarios? Finally, the conclusion. Auditing the project, I gave a view on whether the framework existed and the deadline was met. Now I give the Audit Committee an evidence-based conclusion on whether resilience is being maintained. That means testing a sample of critical operations end to end, not just reviewing documents. So the audit moves from design to operation, and from one point in time to sustainability. I would also watch for decay after a project ends, for example mapping that is no longer updated, or test results that nobody follows up, because that is when resilience quietly weakens.",
+      "modelAnswerKeyPoints": [
+        {
+          "keyPointId": "kp1",
+          "excerpt": "The first difference is ownership. The HKMA, the Hong Kong Monetary Authority, says all banks achieved operational resilience by end-May 2026 and now expects it to be sustained and uplifted as business as usual. So the question is no longer whether the project delivered, but whether ownership has moved into the business after the project team disbanded. I would test roles, training, governance and tone from the top."
+        },
+        {
+          "keyPointId": "kp2",
+          "excerpt": "Second, board review. The board should review at least annually, or on major change, the criteria for critical operations, the list itself and the tolerances for disruption, and scenarios should be reviewed regularly, including severe but plausible ones. I would check the review happened and was more than a formality."
+        },
+        {
+          "keyPointId": "kp3",
+          "excerpt": "Third, mapping and scenario testing. I would test the depth and granularity of mapping, whether scenarios increase in severity over time, and whether mapping is automated or refreshed when new services or third parties are added."
+        },
+        {
+          "keyPointId": "kp4",
+          "excerpt": "Fourth, new risks and remediation. Are vulnerabilities found in testing prioritised and tracked to closure? Are newer risks, such as cyber attacks empowered by artificial intelligence and third-party exposure, reflected in the scenarios?"
+        },
+        {
+          "keyPointId": "kp5",
+          "excerpt": "Finally, the conclusion. Auditing the project, I gave a view on whether the framework existed and the deadline was met. Now I give the Audit Committee an evidence-based conclusion on whether resilience is being maintained. That means testing a sample of critical operations end to end, not just reviewing documents."
+        }
+      ],
+      "feedbackGuide": {
+        "strengthSignals": [
+          "business as usual",
+          "ownership",
+          "tone from the top",
+          "at least annually",
+          "tolerances for disruption",
+          "severe but plausible",
+          "granularity",
+          "vulnerabilities",
+          "evidence-based conclusion"
+        ],
+        "commonGaps": [
+          {
+            "keyPointId": "kp1",
+            "gap": "Treats it as a project audit.",
+            "improveTip": "Focus on transition to business as usual and ownership after the project."
+          },
+          {
+            "keyPointId": "kp2",
+            "gap": "No board review test.",
+            "improveTip": "Check the annual board review of critical operations and tolerances."
+          },
+          {
+            "keyPointId": "kp3",
+            "gap": "Mapping and testing ignored.",
+            "improveTip": "Test granularity, increasing severity and refresh of mapping."
+          },
+          {
+            "keyPointId": "kp4",
+            "gap": "No view on remediation and new risks.",
+            "improveTip": "Test that vulnerabilities are prioritised and new risks reflected."
+          }
+        ],
+        "rewriteExamples": [
+          {
+            "weak": "The project hit the deadline.",
+            "improved": "The question now is whether resilience is sustained in business as usual, so I'd test ownership after the project closed.",
+            "why": "Right audit question."
+          },
+          {
+            "weak": "We'd review the framework documents.",
+            "improved": "I'd test a sample of critical operations end to end and give an evidence-based conclusion.",
+            "why": "Evidence over documents."
+          }
+        ],
+        "graderInstructions": "You are grading a spoken interview answer for a Director or MD-level internal audit role at a Hong Kong bank. Question: The implementation project has closed. What would your next operational resilience audit focus on, and how is it different from auditing the project? Step 1: Quote the candidate's own sentences, word for word, whenever you comment on them. Step 2: Say what was good, and link each strength to a key point by id. Key points: kp1: Transition from project to BAU: ownership embedded in the business, training, governance after the project team disbands; kp2: Board review at least annually (or on major change) of critical-operation criteria, list of critical operations and tolerances for disruption; scenarios reviewed regularly; kp3: Mapping and scenario testing: depth/granularity, increasing severity, automation so new services and third parties refresh mapping; kp4: New risks and remediation: vulnerabilities prioritised and tracked; A.I.-empowered cyber risk and third-party exposure; kp5: Evidence-based conclusion to the AC: whether resilience is being maintained, not just that a framework exists. Step 3: List the key points that were missed or only touched on, and say in one line what a Director-level answer would add for each. Step 4: Pick up to three weak sentences from the candidate, rewrite each in concise Director-level language, and explain in one line why the rewrite is stronger. Step 5: Check accuracy. Only credit regulatory facts, figures and dates that match the key points or the question's sources; flag anything invented or wrong, and do not penalise a correct fact stated in different words. Focus: Facts must match the June 2026 HKMA circular in the key points. Step 6: Map the answer to the rubric. 1: Framework description. 3: BAU idea but limited testing detail. 5: Clear shift to BAU assurance across governance, parameters, mapping/testing, new risks, with evidence-based AC conclusion. Give a whole-number score from 1 to 5, using 2 and 4 for answers between the anchors, and end with the one change that would lift the score by one level."
+      }
+    },
+    {
+      "id": "ht-007",
+      "title": "Cyber resilience against A.I.-empowered threats and the PCICSO Sectoral Code",
+      "summary": "HKMA circular (2 Jun 2026): reassess cyber defences and third-party resilience against frontier-A.I.-enabled attacks, uplift incident response and recovery, review Secure Tertiary Data Backup; Cyber Resilience Testing Framework initial test run targeted for late 2026; HKMA Sectoral Code of Practice under the PCICSO came into operation on 2 June 2026.",
+      "date": "2026-06-02",
+      "sector": "bank",
+      "tags": [
+        "cyber",
+        "AI",
+        "third-party",
+        "incident-response",
+        "PCICSO",
+        "STDB",
+        "HKMA"
+      ],
+      "scenario_ids": [
+        "jpm-dir-ia",
+        "hk-generic-vp"
+      ],
+      "dept": "IA",
+      "level": [
+        "Director",
+        "MD"
+      ],
+      "category": "Hot topics",
+      "subcategory": "Cyber resilience and PCICSO",
+      "regulator_tags": [
+        "HKMA"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "type": "technical",
+      "scenario": "The HKMA has told banks to assume cyber attacks will become faster and more frequent with frontier A.I., to review defences, third-party resilience, incident response and Secure Tertiary Data Backup, and noted that its Sectoral Code of Practice under the Protection of Critical Infrastructures (Computer Systems) Ordinance came into operation on 2 June 2026.",
+      "question": "How would you change your cyber audit coverage in response, and how would you give the Audit Committee assurance that the bank could recover from a destructive attack?",
+      "keyPoints": [
+        {
+          "id": "kp1",
+          "point": "Defence sufficiency: re-assess layered controls (defence-in-depth, zero trust, patching) against faster attacks; test, not just review policies",
+          "keywords": [
+            "defence-in-depth",
+            "zero trust",
+            "patching",
+            "fit for purpose"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp2",
+          "point": "Third-party/supply-chain: cyber resilience of critical service providers, including those needed during response and recovery",
+          "keywords": [
+            "third-party",
+            "supply chain",
+            "service provider",
+            "recovery"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp3",
+          "point": "Incident response and recovery: playbooks, scenario tests including breach scenarios within operational resilience testing",
+          "keywords": [
+            "incident response",
+            "playbook",
+            "scenario test",
+            "breach",
+            "recovery"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp4",
+          "point": "Data resilience: Secure Tertiary Data Backup implemented or decision revisited; restore testing",
+          "keywords": [
+            "Secure Tertiary Data Backup",
+            "STDB",
+            "backup",
+            "restore"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp5",
+          "point": "Regulatory baseline: PCICSO obligations for designated AIs and HKMA Sectoral CoP (in operation 2 Jun 2026); C-RAF; upcoming Cyber Resilience Testing Framework",
+          "keywords": [
+            "PCICSO",
+            "Sectoral Code",
+            "C-RAF",
+            "Cyber Resilience Testing Framework",
+            "critical infrastructure"
+          ],
+          "weight": 1
+        },
+        {
+          "id": "kp6",
+          "point": "IIA Cybersecurity Topical Requirement applied to the engagement",
+          "keywords": [
+            "Topical Requirement",
+            "cybersecurity",
+            "IIA"
+          ],
+          "weight": 1
+        }
+      ],
+      "followUps": [
+        {
+          "id": "fu1",
+          "question": "What evidence would show you that a restore from tertiary backup actually works?",
+          "trigger": {
+            "missingKeyPoint": "kp4"
+          }
+        },
+        {
+          "id": "fu2",
+          "question": "Is the bank a designated CI operator, and how does that change your scope?",
+          "trigger": {
+            "missingKeyPoint": "kp5"
+          }
+        }
+      ],
+      "redFlags": [
+        "Treats cyber as an annual IT general controls audit",
+        "No recovery/restore testing",
+        "Claims PCICSO applies to every bank without checking designation"
+      ],
+      "rubric": {
+        "1": "Generic IT audit.",
+        "3": "Covers defences and incident response, light on third parties, backup or regulatory baseline.",
+        "5": "Risk-based uplift across defences, third parties, response/recovery, STDB, PCICSO/CoP and IIA requirement, with clear AC assurance."
+      },
+      "sources": [
+        {
+          "title": "HKMA circular 2 Jun 2026: Strengthening Cyber Resilience amid Artificial Intelligence-Empowered Cyber Threats",
+          "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20260529-8-EN/20260529-8-EN.pdf",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "IIA Cybersecurity Topical Requirement (issued 5 Feb 2025, effective 5 Feb 2026)",
+          "url": "https://www.theiia.org/en/standards/2024-standards/topical-requirements/cybersecurity/",
+          "accessed": "2026-11-27"
+        }
+      ],
+      "status": "verified",
+      "unverified_reason": "",
+      "modelAnswer": "I would change coverage in five areas, and design the testing to give the Audit Committee evidence of recovery, not just policies. First, defence sufficiency. The HKMA, the Hong Kong Monetary Authority, has told banks to assume attacks will become faster and more frequent with frontier artificial intelligence. So I would re-assess layered controls, defence-in-depth, zero trust and patching speed, and test that they are fit for purpose, for example through technical testing, not just policy review. Second, third parties. I would assess the cyber resilience of critical service providers, including the ones we would need during response and recovery, such as backup and incident response providers. Third, incident response and recovery. I would review playbooks and whether scenario tests, including breach scenarios, are part of operational resilience testing. Fourth, data resilience. The HKMA asked banks to review their Secure Tertiary Data Backup position. I would check whether it is implemented, or whether the decision has been revisited, and I would test restores, because a backup that has never been restored is not evidence. Fifth, the regulatory baseline. For designated banks, the Protection of Critical Infrastructures Computer Systems Ordinance applies, and the HKMA Sectoral Code of Practice came into operation on 2 June 2026. I would also align with the C-RAF, the Cyber Resilience Assessment Framework, and plan for the upcoming Cyber Resilience Testing Framework. And because this is cybersecurity assurance, I would apply the Cybersecurity Topical Requirement from the IIA, the Institute of Internal Auditors, and document how each requirement is covered. To answer the committee's question on a destructive attack, I would show results of an actual recovery exercise, the time taken against tolerances, and the gaps found.",
+      "modelAnswerKeyPoints": [
+        {
+          "keyPointId": "kp1",
+          "excerpt": "First, defence sufficiency. The HKMA, the Hong Kong Monetary Authority, has told banks to assume attacks will become faster and more frequent with frontier artificial intelligence. So I would re-assess layered controls, defence-in-depth, zero trust and patching speed, and test that they are fit for purpose, for example through technical testing, not just policy review."
+        },
+        {
+          "keyPointId": "kp2",
+          "excerpt": "Second, third parties. I would assess the cyber resilience of critical service providers, including the ones we would need during response and recovery, such as backup and incident response providers."
+        },
+        {
+          "keyPointId": "kp3",
+          "excerpt": "Third, incident response and recovery. I would review playbooks and whether scenario tests, including breach scenarios, are part of operational resilience testing."
+        },
+        {
+          "keyPointId": "kp4",
+          "excerpt": "Fourth, data resilience. The HKMA asked banks to review their Secure Tertiary Data Backup position. I would check whether it is implemented, or whether the decision has been revisited, and I would test restores, because a backup that has never been restored is not evidence."
+        },
+        {
+          "keyPointId": "kp5",
+          "excerpt": "Fifth, the regulatory baseline. For designated banks, the Protection of Critical Infrastructures Computer Systems Ordinance applies, and the HKMA Sectoral Code of Practice came into operation on 2 June 2026. I would also align with the C-RAF, the Cyber Resilience Assessment Framework, and plan for the upcoming Cyber Resilience Testing Framework."
+        },
+        {
+          "keyPointId": "kp6",
+          "excerpt": "And because this is cybersecurity assurance, I would apply the Cybersecurity Topical Requirement from the IIA, the Institute of Internal Auditors, and document how each requirement is covered."
+        }
+      ],
+      "feedbackGuide": {
+        "strengthSignals": [
+          "defence-in-depth",
+          "zero trust",
+          "patching",
+          "critical service providers",
+          "playbooks",
+          "breach scenarios",
+          "Secure Tertiary Data Backup",
+          "restores",
+          "Sectoral Code of Practice",
+          "Topical Requirement"
+        ],
+        "commonGaps": [
+          {
+            "keyPointId": "kp1",
+            "gap": "Reviews policies only.",
+            "improveTip": "Test layered controls against faster attacks."
+          },
+          {
+            "keyPointId": "kp2",
+            "gap": "Ignores third parties.",
+            "improveTip": "Assess cyber resilience of critical providers, including those needed for recovery."
+          },
+          {
+            "keyPointId": "kp3",
+            "gap": "No incident response testing.",
+            "improveTip": "Review playbooks and breach scenarios in resilience testing."
+          },
+          {
+            "keyPointId": "kp4",
+            "gap": "No backup or restore testing.",
+            "improveTip": "Check Secure Tertiary Data Backup and test restores."
+          }
+        ],
+        "rewriteExamples": [
+          {
+            "weak": "We have a cyber audit every year.",
+            "improved": "I'd re-assess defence-in-depth, patching and zero trust against faster attacks, and test recovery from a destructive scenario.",
+            "why": "Responds to the new threat."
+          },
+          {
+            "weak": "Backups are in place.",
+            "improved": "I'd test a restore, because a backup that has never been restored is not evidence.",
+            "why": "Evidence-based assurance."
+          }
+        ],
+        "graderInstructions": "You are grading a spoken interview answer for a Director or MD-level internal audit role at a Hong Kong bank. Question: How would you change your cyber audit coverage in response, and how would you give the Audit Committee assurance that the bank could recover from a destructive attack? Step 1: Quote the candidate's own sentences, word for word, whenever you comment on them. Step 2: Say what was good, and link each strength to a key point by id. Key points: kp1: Defence sufficiency: re-assess layered controls (defence-in-depth, zero trust, patching) against faster attacks; test, not just review policies; kp2: Third-party/supply-chain: cyber resilience of critical service providers, including those needed during response and recovery; kp3: Incident response and recovery: playbooks, scenario tests including breach scenarios within operational resilience testing; kp4: Data resilience: Secure Tertiary Data Backup implemented or decision revisited; restore testing; kp5: Regulatory baseline: PCICSO obligations for designated AIs and HKMA Sectoral CoP (in operation 2 Jun 2026); C-RAF; upcoming Cyber Resilience Testing Framework; kp6: IIA Cybersecurity Topical Requirement applied to the engagement. Step 3: List the key points that were missed or only touched on, and say in one line what a Director-level answer would add for each. Step 4: Pick up to three weak sentences from the candidate, rewrite each in concise Director-level language, and explain in one line why the rewrite is stronger. Step 5: Check accuracy. Only credit regulatory facts, figures and dates that match the key points or the question's sources; flag anything invented or wrong, and do not penalise a correct fact stated in different words. Focus: Facts must match the June 2026 HKMA circular and the IIA requirement in the key points. Step 6: Map the answer to the rubric. 1: Generic IT audit. 3: Covers defences and incident response, light on third parties, backup or regulatory baseline. 5: Risk-based uplift across defences, third parties, response/recovery, STDB, PCICSO/CoP and IIA requirement, with clear AC assurance. Give a whole-number score from 1 to 5, using 2 and 4 for answers between the anchors, and end with the one change that would lift the score by one level."
+      }
+    },
+    {
+      "id": "ht-008",
+      "title": "IIA Topical Requirements now in force",
+      "summary": "IIA Topical Requirements: Cybersecurity effective 5 Feb 2026, Third-Party 15 Sep 2026, Organizational Behavior 15 Dec 2026; Organizational Resilience (30 Apr 2027) and Anti-Corruption (23 Nov 2027) issued. Applicability to each requirement must be documented; exclusions need a documented rationale; quality assessments check conformance.",
+      "date": "2026-09-15",
+      "sector": "both",
+      "tags": [
+        "IIA",
+        "topical-requirements",
+        "cybersecurity",
+        "third-party",
+        "organizational-behavior",
+        "QA"
+      ],
+      "scenario_ids": [
+        "jpm-dir-ia",
+        "aia-insurer-ia",
+        "hk-generic-vp"
+      ],
+      "dept": "IA",
+      "level": [
+        "Director",
+        "MD"
+      ],
+      "category": "Hot topics",
+      "subcategory": "IIA Topical Requirements in practice",
+      "regulator_tags": [
+        "other"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "type": "technical",
+      "scenario": "Two IIA Topical Requirements - Cybersecurity and Third-Party - are now effective, Organizational Behavior becomes effective on 15 December 2026, and Organizational Resilience and Anti-Corruption follow in 2027.",
+      "question": "What has your audit function had to change to conform with the Topical Requirements, and how would you show an external quality assessor that you conform?",
+      "keyPoints": [
+        {
+          "id": "kp1",
+          "point": "Correct dates: Cybersecurity 5 Feb 2026; Third-Party 15 Sep 2026; Organizational Behavior 15 Dec 2026; Organizational Resilience 30 Apr 2027; Anti-Corruption 23 Nov 2027",
+          "keywords": [
+            "5 February 2026",
+            "15 September 2026",
+            "15 December 2026",
+            "2027"
+          ],
+          "weight": 1
+        },
+        {
+          "id": "kp2",
+          "point": "Applicability decided through the risk-based plan and engagement scoping; evidence that each requirement was assessed must be documented and retained; exclusions need a documented rationale",
+          "keywords": [
+            "applicability",
+            "documented",
+            "exclusion",
+            "rationale",
+            "risk-based"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp3",
+          "point": "Methodology changes: audit programme templates mapped to each requirement; working papers show coverage",
+          "keywords": [
+            "methodology",
+            "template",
+            "mapping",
+            "working papers"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp4",
+          "point": "Quality: QAIP and external quality assessments after the effective date assess conformance",
+          "keywords": [
+            "quality assessment",
+            "QAIP",
+            "conformance",
+            "external"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp5",
+          "point": "Application: cyber, outsourcing/third-party and conduct/culture audits in a bank or insurer; training the team",
+          "keywords": [
+            "cyber",
+            "third-party",
+            "culture",
+            "training"
+          ],
+          "weight": 1
+        }
+      ],
+      "followUps": [
+        {
+          "id": "fu1",
+          "question": "If a cyber engagement excludes some requirements, what do you document?",
+          "trigger": {
+            "missingKeyPoint": "kp2"
+          }
+        },
+        {
+          "id": "fu2",
+          "question": "How will the Organizational Behavior requirement change your culture audits?",
+          "trigger": {
+            "always": true
+          }
+        }
+      ],
+      "redFlags": [
+        "Thinks Topical Requirements are optional guidance",
+        "Wrong effective dates"
+      ],
+      "rubric": {
+        "1": "Unaware of the requirements.",
+        "3": "Knows them, vague on documentation and QA.",
+        "5": "Accurate dates, documented applicability/exclusions, methodology and QA evidence, applied to real audits."
+      },
+      "sources": [
+        {
+          "title": "IIA Topical Requirements (issued and upcoming, effective dates)",
+          "url": "https://www.theiia.org/en/standards/2024-standards/topical-requirements/",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "IIA Cybersecurity Topical Requirement (issued 5 Feb 2025, effective 5 Feb 2026)",
+          "url": "https://www.theiia.org/en/standards/2024-standards/topical-requirements/cybersecurity/",
+          "accessed": "2026-11-27"
+        }
+      ],
+      "status": "verified",
+      "unverified_reason": "",
+      "modelAnswer": "The dates first. The Cybersecurity Topical Requirement became effective on 5 February 2026, and Third-Party on 15 September 2026. Organizational Behavior becomes effective on 15 December 2026. Organizational Resilience follows on 30 April 2027, and Anti-Corruption on 23 November 2027. What changed for us is how we decide and evidence applicability. It comes through the risk-based plan and engagement scoping. For each engagement where a topic is in scope, we document that each requirement was assessed and keep that evidence. If we exclude a requirement, we write down the rationale. Second, methodology. We updated our audit programme templates so each requirement maps to specific procedures. The working papers then show coverage requirement by requirement, which makes review straightforward. Third, quality. Our quality assurance and improvement programme now checks conformance in every in-scope file, and we expect external quality assessments after the effective dates to test this. So I would show the assessor three things. The mapping in the templates, a sample of completed files showing the assessment and any exclusions, and our internal quality review results. In practice, in a bank or an insurer, that means our cyber audits, our outsourcing and third-party audits, and our conduct and culture audits all use the mapped templates. We trained the whole team, with a short checklist per topic, so this becomes routine. The point I would make to the interviewer is that the requirements are not a separate exercise. They are built into how we plan, test and review, which is the easiest way to show conformance and the best way to make it useful. I would also brief the Audit Committee on the upcoming requirements, so the plan reflects them before they take effect.",
+      "modelAnswerKeyPoints": [
+        {
+          "keyPointId": "kp1",
+          "excerpt": "The dates first. The Cybersecurity Topical Requirement became effective on 5 February 2026, and Third-Party on 15 September 2026. Organizational Behavior becomes effective on 15 December 2026. Organizational Resilience follows on 30 April 2027, and Anti-Corruption on 23 November 2027."
+        },
+        {
+          "keyPointId": "kp2",
+          "excerpt": "What changed for us is how we decide and evidence applicability. It comes through the risk-based plan and engagement scoping. For each engagement where a topic is in scope, we document that each requirement was assessed and keep that evidence. If we exclude a requirement, we write down the rationale."
+        },
+        {
+          "keyPointId": "kp3",
+          "excerpt": "Second, methodology. We updated our audit programme templates so each requirement maps to specific procedures. The working papers then show coverage requirement by requirement, which makes review straightforward."
+        },
+        {
+          "keyPointId": "kp4",
+          "excerpt": "Third, quality. Our quality assurance and improvement programme now checks conformance in every in-scope file, and we expect external quality assessments after the effective dates to test this. So I would show the assessor three things. The mapping in the templates, a sample of completed files showing the assessment and any exclusions, and our internal quality review results."
+        },
+        {
+          "keyPointId": "kp5",
+          "excerpt": "In practice, in a bank or an insurer, that means our cyber audits, our outsourcing and third-party audits, and our conduct and culture audits all use the mapped templates. We trained the whole team, with a short checklist per topic, so this becomes routine."
+        }
+      ],
+      "feedbackGuide": {
+        "strengthSignals": [
+          "5 February 2026",
+          "15 September 2026",
+          "15 December 2026",
+          "applicability",
+          "rationale",
+          "templates",
+          "working papers",
+          "external quality assessments",
+          "trained"
+        ],
+        "commonGaps": [
+          {
+            "keyPointId": "kp2",
+            "gap": "No applicability process.",
+            "improveTip": "Explain how applicability is decided and documented, with rationale for exclusions."
+          },
+          {
+            "keyPointId": "kp3",
+            "gap": "No methodology change.",
+            "improveTip": "Map templates to each requirement so working papers show coverage."
+          },
+          {
+            "keyPointId": "kp4",
+            "gap": "Cannot evidence conformance.",
+            "improveTip": "Show templates, sample files and quality review results to the assessor."
+          }
+        ],
+        "rewriteExamples": [
+          {
+            "weak": "We follow the IIA requirements.",
+            "improved": "Our templates map each requirement to procedures, and every in-scope file documents applicability and any exclusions.",
+            "why": "Evidence of conformance."
+          },
+          {
+            "weak": "The dates are sometime this year.",
+            "improved": "Cybersecurity applied from 5 February 2026, Third-Party from 15 September 2026, and Organizational Behavior from 15 December 2026.",
+            "why": "Accurate dates."
+          }
+        ],
+        "graderInstructions": "You are grading a spoken interview answer for a Director or MD-level internal audit role at a Hong Kong bank or insurer. Question: What has your audit function had to change to conform with the Topical Requirements, and how would you show an external quality assessor that you conform? Step 1: Quote the candidate's own sentences, word for word, whenever you comment on them. Step 2: Say what was good, and link each strength to a key point by id. Key points: kp1: Correct dates: Cybersecurity 5 Feb 2026; Third-Party 15 Sep 2026; Organizational Behavior 15 Dec 2026; Organizational Resilience 30 Apr 2027; Anti-Corruption 23 Nov 2027; kp2: Applicability decided through the risk-based plan and engagement scoping; evidence that each requirement was assessed must be documented and retained; exclusions need a documented rationale; kp3: Methodology changes: audit programme templates mapped to each requirement; working papers show coverage; kp4: Quality: QAIP and external quality assessments after the effective date assess conformance; kp5: Application: cyber, outsourcing/third-party and conduct/culture audits in a bank or insurer; training the team. Step 3: List the key points that were missed or only touched on, and say in one line what a Director-level answer would add for each. Step 4: Pick up to three weak sentences from the candidate, rewrite each in concise Director-level language, and explain in one line why the rewrite is stronger. Step 5: Check accuracy. Only credit regulatory facts, figures and dates that match the key points or the question's sources; flag anything invented or wrong, and do not penalise a correct fact stated in different words. Focus: Dates must match the key points. Step 6: Map the answer to the rubric. 1: Unaware of the requirements. 3: Knows them, vague on documentation and QA. 5: Accurate dates, documented applicability/exclusions, methodology and QA evidence, applied to real audits. Give a whole-number score from 1 to 5, using 2 and 4 for answers between the anchors, and end with the one change that would lift the score by one level."
+      }
+    },
+    {
+      "id": "ht-009",
+      "title": "Customer-portal cyber incidents at Hong Kong insurers",
+      "summary": "Zurich Insurance (Hong Kong) (notice 19 Nov 2026) reported unauthorized access to its customer portal affecting a limited number of customers and took the portal offline; MSIG Hong Kong (23 Nov 2026) reported unauthorised access to its MediGo member and employer portals, confirmed some group medical customers' personal information was accessed, and reported to the IA, PCPD and Police. The IA circulars index lists a 20 Nov 2026 circular titled 'Strengthening Cyber Resilience' (content not reviewed).",
+      "date": "2026-11-23",
+      "sector": "insurance",
+      "tags": [
+        "cyber",
+        "data-breach",
+        "customer-portal",
+        "PDPO",
+        "incident-response",
+        "insurer",
+        "IA"
+      ],
+      "scenario_ids": [
+        "aia-insurer-ia",
+        "hk-generic-vp"
+      ],
+      "dept": "IA",
+      "level": [
+        "Director",
+        "MD"
+      ],
+      "category": "Hot topics",
+      "subcategory": "Peer cyber incidents at insurers",
+      "regulator_tags": [
+        "IA",
+        "other"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "type": "case",
+      "scenario": "Within a week, two Hong Kong insurers disclosed unauthorised access to customer-facing portals. Zurich Insurance (Hong Kong) took its customer portal offline; MSIG Hong Kong suspended its MediGo member and employer portals, confirmed some group medical customers' personal information was accessed, and reported to the IA, the Privacy Commissioner and the Police.",
+      "question": "Your Audit Committee chair forwards these news items and asks: 'Could this happen to us, and what is internal audit doing about it?' How do you respond, and what changes to your audit plan would you propose?",
+      "keyPoints": [
+        {
+          "id": "kp1",
+          "point": "Rapid response: short risk-based review of customer and partner/employer portals - authentication, access controls, vulnerability management, logging and monitoring",
+          "keywords": [
+            "portal",
+            "authentication",
+            "access control",
+            "vulnerability",
+            "logging"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp2",
+          "point": "Third-party: who builds and hosts the portals; vendor security and contractual incident notification",
+          "keywords": [
+            "third-party",
+            "vendor",
+            "hosting",
+            "notification"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp3",
+          "point": "Incident response and notification readiness: playbooks, decision to take systems offline, customer notification, reporting to the IA, PCPD and Police",
+          "keywords": [
+            "incident response",
+            "notification",
+            "PCPD",
+            "Police",
+            "IA"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp4",
+          "point": "Data protection: personal data inventory for portals (incl. group medical data), minimisation, PDPO obligations",
+          "keywords": [
+            "personal data",
+            "PDPO",
+            "data minimisation",
+            "group medical"
+          ],
+          "weight": 1
+        },
+        {
+          "id": "kp5",
+          "point": "Plan change approved by the AC; avoids claiming facts about peers' root causes or about the IA circular's content without reading it",
+          "keywords": [
+            "audit plan",
+            "Audit Committee",
+            "approval",
+            "facts"
+          ],
+          "weight": 1
+        }
+      ],
+      "followUps": [
+        {
+          "id": "fu1",
+          "question": "What would you check in the first two weeks, before a full audit?",
+          "trigger": {
+            "missingKeyPoint": "kp1"
+          }
+        },
+        {
+          "id": "fu2",
+          "question": "How would you test whether the business would actually take a portal offline quickly?",
+          "trigger": {
+            "missingKeyPoint": "kp3"
+          }
+        }
+      ],
+      "redFlags": [
+        "Speculates on the cause of the peer incidents",
+        "Says the IT team has it covered, no independent assurance",
+        "Describes requirements of an IA circular it has not read"
+      ],
+      "rubric": {
+        "1": "Reassures without evidence.",
+        "3": "Sensible review scope but no plan change or notification readiness.",
+        "5": "Rapid targeted review, third-party, response/notification readiness, data protection, AC-approved plan change, facts kept accurate."
+      },
+      "sources": [
+        {
+          "title": "Zurich Insurance (Hong Kong) important notice: Data security activity (19 Nov 2026)",
+          "url": "https://www.zurich.com.hk/en/important-notice/data-security-activity",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "MSIG Hong Kong important notice: Cybersecurity incident (23 Nov 2026)",
+          "url": "https://www.msig.com.hk/en/corporate-news/important-notice-cybersecurity-incident",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "IA Circulars on Regulatory Matters 2026 (index; lists 20 Nov 2026 'Strengthening Cyber Resilience')",
+          "url": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/circulars_on_regulatory_matters_2026.html",
+          "accessed": "2026-11-27"
+        }
+      ],
+      "status": "verified",
+      "unverified_reason": "",
+      "modelAnswer": "My honest answer to the chair would be that it could happen to any insurer with customer portals, and that I will give a fact-based view within a few weeks. First, a rapid, risk-based review of our customer, partner and employer portals. I would test authentication, including multi-factor login, access controls, vulnerability management and patching, and logging and monitoring, meaning whether we would detect unusual access quickly. Second, third parties. Who builds and hosts our portals? I would check vendor security assessments, and whether contracts require prompt incident notification to us. Third, incident readiness. Do we have playbooks covering who decides to take a portal offline, how customers are told, and how we report to the Insurance Authority, the Privacy Commissioner for Personal Data, known as the PCPD, and the Police? One of the insurers reported to all three, so our process should be ready for the same. Fourth, data protection. I would check there is an inventory of personal data held in or behind each portal, including group medical data, that we keep only what we need, and that our handling meets the Personal Data Privacy Ordinance. Fifth, the plan. I would propose moving a portal security review forward and adding incident readiness to an existing audit, and I would ask the Audit Committee to approve that change. I would be careful with facts. I would not speculate about the peers' root causes, which they have not disclosed in detail. The Insurance Authority's circular index also lists a November 2026 circular on cyber resilience, and I would read it before citing it. In the meantime, I would ask management for a short self-assessment on the same questions, which my team would then validate. That gives the chair a quick, honest answer now, and evidence soon after.",
+      "modelAnswerKeyPoints": [
+        {
+          "keyPointId": "kp1",
+          "excerpt": "First, a rapid, risk-based review of our customer, partner and employer portals. I would test authentication, including multi-factor login, access controls, vulnerability management and patching, and logging and monitoring, meaning whether we would detect unusual access quickly."
+        },
+        {
+          "keyPointId": "kp2",
+          "excerpt": "Second, third parties. Who builds and hosts our portals? I would check vendor security assessments, and whether contracts require prompt incident notification to us."
+        },
+        {
+          "keyPointId": "kp3",
+          "excerpt": "Third, incident readiness. Do we have playbooks covering who decides to take a portal offline, how customers are told, and how we report to the Insurance Authority, the Privacy Commissioner for Personal Data, known as the PCPD, and the Police? One of the insurers reported to all three, so our process should be ready for the same."
+        },
+        {
+          "keyPointId": "kp4",
+          "excerpt": "Fourth, data protection. I would check there is an inventory of personal data held in or behind each portal, including group medical data, that we keep only what we need, and that our handling meets the Personal Data Privacy Ordinance."
+        },
+        {
+          "keyPointId": "kp5",
+          "excerpt": "Fifth, the plan. I would propose moving a portal security review forward and adding incident readiness to an existing audit, and I would ask the Audit Committee to approve that change. I would be careful with facts. I would not speculate about the peers' root causes, which they have not disclosed in detail. The Insurance Authority's circular index also lists a November 2026 circular on cyber resilience, and I would read it before citing it."
+        }
+      ],
+      "feedbackGuide": {
+        "strengthSignals": [
+          "authentication",
+          "access controls",
+          "vulnerability management",
+          "logging and monitoring",
+          "incident notification",
+          "playbooks",
+          "Privacy Commissioner",
+          "personal data",
+          "approve"
+        ],
+        "commonGaps": [
+          {
+            "keyPointId": "kp1",
+            "gap": "No concrete review of portal security.",
+            "improveTip": "Test authentication, access, vulnerabilities and logging."
+          },
+          {
+            "keyPointId": "kp2",
+            "gap": "Ignores vendors.",
+            "improveTip": "Check who builds and hosts portals and contract notification terms."
+          },
+          {
+            "keyPointId": "kp3",
+            "gap": "No incident readiness.",
+            "improveTip": "Check playbooks for taking systems offline, customer notice and regulator reporting."
+          }
+        ],
+        "rewriteExamples": [
+          {
+            "weak": "Our IT team says we're secure.",
+            "improved": "I'll give a fact-based view after testing authentication, access controls and logging on our portals.",
+            "why": "Evidence over reassurance."
+          },
+          {
+            "weak": "They were hacked because of weak passwords.",
+            "improved": "The causes have not been disclosed, so I won't speculate; I'll test our own controls.",
+            "why": "Avoids invented facts."
+          }
+        ],
+        "graderInstructions": "You are grading a spoken interview answer for a Director or MD-level internal audit role at a Hong Kong insurer. Question: Your Audit Committee chair forwards these news items and asks: 'Could this happen to us, and what is internal audit doing about it?' How do you respond, and what changes to your audit plan would you propose? Step 1: Quote the candidate's own sentences, word for word, whenever you comment on them. Step 2: Say what was good, and link each strength to a key point by id. Key points: kp1: Rapid response: short risk-based review of customer and partner/employer portals - authentication, access controls, vulnerability management, logging and monitoring; kp2: Third-party: who builds and hosts the portals; vendor security and contractual incident notification; kp3: Incident response and notification readiness: playbooks, decision to take systems offline, customer notification, reporting to the IA, PCPD and Police; kp4: Data protection: personal data inventory for portals (incl. group medical data), minimisation, PDPO obligations; kp5: Plan change approved by the AC; avoids claiming facts about peers' root causes or about the IA circular's content without reading it. Step 3: List the key points that were missed or only touched on, and say in one line what a Director-level answer would add for each. Step 4: Pick up to three weak sentences from the candidate, rewrite each in concise Director-level language, and explain in one line why the rewrite is stronger. Step 5: Check accuracy. Only credit regulatory facts, figures and dates that match the key points or the question's sources; flag anything invented or wrong, and do not penalise a correct fact stated in different words. Focus: Reward avoiding speculation about peers' causes and about circular content not read. Step 6: Map the answer to the rubric. 1: Reassures without evidence. 3: Sensible review scope but no plan change or notification readiness. 5: Rapid targeted review, third-party, response/notification readiness, data protection, AC-approved plan change, facts kept accurate. Give a whole-number score from 1 to 5, using 2 and 4 for answers between the anchors, and end with the one change that would lift the score by one level."
+      }
+    },
+    {
+      "id": "ht-010",
+      "title": "EFG Bank AG fined HK$10.85 million for product due diligence and reporting failures",
+      "summary": "Joint HKMA-SFC case (11 Dec 2025): SFC reprimanded and fined EFG Bank AG HK$10.85m for failures in product due diligence (special features not considered for 322 bonds), policies not updated in time, insufficient complex-product information and warnings, no due-diligence records for 141 bonds, and not immediately reporting to the SFC when failures were first suspected in July 2020.",
+      "date": "2025-12-11",
+      "sector": "bank",
+      "tags": [
+        "private-banking",
+        "product-due-diligence",
+        "complex-products",
+        "record-keeping",
+        "regulatory-reporting",
+        "SFC",
+        "HKMA"
+      ],
+      "scenario_ids": [
+        "jpm-dir-ia",
+        "hk-generic-vp"
+      ],
+      "dept": "IA",
+      "level": [
+        "Director",
+        "MD"
+      ],
+      "category": "Hot topics",
+      "subcategory": "Private bank product due diligence",
+      "regulator_tags": [
+        "HKMA",
+        "SFC"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "type": "technical",
+      "scenario": "The SFC, in collaboration with the HKMA, fined EFG Bank AG HK$10.85 million. Failures covered product due diligence on 322 bonds, outdated policies, insufficient complex-product warnings, missing due-diligence records for 141 bonds, and not immediately reporting suspected failures first identified in July 2020.",
+      "question": "How would you audit product due diligence and complex-product controls in a private bank, and what does this case teach about self-identified issues and regulatory reporting?",
+      "keyPoints": [
+        {
+          "id": "kp1",
+          "point": "Product due diligence: product approval, assessment of special features (e.g. loss-absorption, call, perpetual features), risk rating, periodic review",
+          "keywords": [
+            "product due diligence",
+            "special features",
+            "risk rating",
+            "product approval",
+            "periodic review"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp2",
+          "point": "Policies kept current with regulatory changes; change-management of procedures",
+          "keywords": [
+            "policies",
+            "regulatory change",
+            "timely",
+            "procedures"
+          ],
+          "weight": 1
+        },
+        {
+          "id": "kp3",
+          "point": "Complex products: information and warning statements provided before or at the point of each transaction; test samples end to end",
+          "keywords": [
+            "complex product",
+            "warning statements",
+            "point of sale",
+            "disclosure"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp4",
+          "point": "Record keeping: due-diligence records retained and retrievable; test completeness against the product shelf",
+          "keywords": [
+            "record keeping",
+            "records",
+            "completeness",
+            "product shelf"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp5",
+          "point": "Breach reporting: when an issue is first suspected, escalation and prompt reporting to the regulator; IA should test breach log and timeliness, and report delays to the AC",
+          "keywords": [
+            "breach reporting",
+            "escalation",
+            "timely",
+            "report to regulator",
+            "Audit Committee"
+          ],
+          "weight": 2
+        }
+      ],
+      "followUps": [
+        {
+          "id": "fu1",
+          "question": "You find that the business identified a due-diligence gap a year ago but has not told the regulator. What do you do?",
+          "trigger": {
+            "missingKeyPoint": "kp5"
+          }
+        },
+        {
+          "id": "fu2",
+          "question": "How would you sample bonds for due-diligence testing?",
+          "trigger": {
+            "missingKeyPoint": "kp1"
+          }
+        }
+      ],
+      "redFlags": [
+        "Ignores late reporting as the aggravating factor",
+        "Only tests suitability, not product due diligence"
+      ],
+      "rubric": {
+        "1": "Generic suitability answer.",
+        "3": "Covers due diligence and disclosure, misses reporting/records.",
+        "5": "Full coverage: PDD, policy currency, complex-product disclosure, records, and timely breach reporting with AC escalation."
+      },
+      "sources": [
+        {
+          "title": "HKMA press release 11 Dec 2025: SFC reprimands and fines EFG Bank AG HK$10.85 million",
+          "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2025/12/20251211-4/",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "SFC enforcement news 25PR205 (EFG Bank AG)",
+          "url": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/enforcement-news/doc?refNo=25PR205",
+          "accessed": "2026-11-27"
+        }
+      ],
+      "status": "verified",
+      "unverified_reason": "",
+      "modelAnswer": "I would start with product due diligence. In the EFG Bank case, the SFC, the Securities and Futures Commission, working with the HKMA, the Hong Kong Monetary Authority, found failures in due diligence on 322 bonds. So I would test product approval, the assessment of special features such as loss-absorption, call or perpetual features, the product risk rating, and whether periodic reviews happen. Second, policies. The case found outdated policies. I would check whether procedures were updated after regulatory changes, and how the bank manages changes to its policies, with owners and dates. Third, complex products. Warnings and information should be given before or at the point of each transaction. I would test a sample of complex product trades end to end, from the product's classification to the evidence that the client received the warning. Fourth, records. The case found missing due-diligence records for 141 bonds. I would test record keeping by taking the full product shelf and checking that a complete, retrievable due-diligence file exists for each product. Fifth, breach reporting, which is the big lesson. Suspected failures were first identified in July 2020, but were not reported immediately. I would test the breach log, the escalation route from first suspicion, and the timeliness of reporting to the regulator, and I would report any delays to the Audit Committee. The lesson about self-identified issues is that finding a problem yourself is only half the job. If escalation and reporting are slow, a self-identified issue can become an enforcement case. So I would want internal audit to test not only whether problems are found, but how quickly they are escalated and reported once suspected. I would treat the published findings, including the fine of 10.85 million Hong Kong dollars, as a read-across, without assuming facts beyond them.",
+      "modelAnswerKeyPoints": [
+        {
+          "keyPointId": "kp1",
+          "excerpt": "I would start with product due diligence. In the EFG Bank case, the SFC, the Securities and Futures Commission, working with the HKMA, the Hong Kong Monetary Authority, found failures in due diligence on 322 bonds. So I would test product approval, the assessment of special features such as loss-absorption, call or perpetual features, the product risk rating, and whether periodic reviews happen."
+        },
+        {
+          "keyPointId": "kp2",
+          "excerpt": "Second, policies. The case found outdated policies. I would check whether procedures were updated after regulatory changes, and how the bank manages changes to its policies, with owners and dates."
+        },
+        {
+          "keyPointId": "kp3",
+          "excerpt": "Third, complex products. Warnings and information should be given before or at the point of each transaction. I would test a sample of complex product trades end to end, from the product's classification to the evidence that the client received the warning."
+        },
+        {
+          "keyPointId": "kp4",
+          "excerpt": "Fourth, records. The case found missing due-diligence records for 141 bonds. I would test record keeping by taking the full product shelf and checking that a complete, retrievable due-diligence file exists for each product."
+        },
+        {
+          "keyPointId": "kp5",
+          "excerpt": "Fifth, breach reporting, which is the big lesson. Suspected failures were first identified in July 2020, but were not reported immediately. I would test the breach log, the escalation route from first suspicion, and the timeliness of reporting to the regulator, and I would report any delays to the Audit Committee."
+        }
+      ],
+      "feedbackGuide": {
+        "strengthSignals": [
+          "product due diligence",
+          "special features",
+          "product risk rating",
+          "outdated policies",
+          "point of each transaction",
+          "product shelf",
+          "breach log",
+          "timeliness of reporting",
+          "Audit Committee"
+        ],
+        "commonGaps": [
+          {
+            "keyPointId": "kp1",
+            "gap": "No product due diligence test.",
+            "improveTip": "Test approval, special features, risk rating and periodic review."
+          },
+          {
+            "keyPointId": "kp3",
+            "gap": "No complex product test.",
+            "improveTip": "Test warnings given before or at each transaction."
+          },
+          {
+            "keyPointId": "kp4",
+            "gap": "Records not tested.",
+            "improveTip": "Test that due-diligence files exist for the whole shelf."
+          },
+          {
+            "keyPointId": "kp5",
+            "gap": "Misses the reporting lesson.",
+            "improveTip": "Test escalation and timely reporting from first suspicion."
+          }
+        ],
+        "rewriteExamples": [
+          {
+            "weak": "We'd check the bond approvals.",
+            "improved": "I'd test due diligence on special features for the whole product shelf and the warnings given at each complex trade.",
+            "why": "Covers the case themes."
+          },
+          {
+            "weak": "They found the issue themselves so it's fine.",
+            "improved": "Self-identified issues still need prompt escalation and reporting; delays turn them into enforcement cases.",
+            "why": "Draws the right lesson."
+          }
+        ],
+        "graderInstructions": "You are grading a spoken interview answer for a Director or MD-level internal audit role at a Hong Kong bank. Question: How would you audit product due diligence and complex-product controls in a private bank, and what does this case teach about self-identified issues and regulatory reporting? Step 1: Quote the candidate's own sentences, word for word, whenever you comment on them. Step 2: Say what was good, and link each strength to a key point by id. Key points: kp1: Product due diligence: product approval, assessment of special features (e.g. loss-absorption, call, perpetual features), risk rating, periodic review; kp2: Policies kept current with regulatory changes; change-management of procedures; kp3: Complex products: information and warning statements provided before or at the point of each transaction; test samples end to end; kp4: Record keeping: due-diligence records retained and retrievable; test completeness against the product shelf; kp5: Breach reporting: when an issue is first suspected, escalation and prompt reporting to the regulator; IA should test breach log and timeliness, and report delays to the AC. Step 3: List the key points that were missed or only touched on, and say in one line what a Director-level answer would add for each. Step 4: Pick up to three weak sentences from the candidate, rewrite each in concise Director-level language, and explain in one line why the rewrite is stronger. Step 5: Check accuracy. Only credit regulatory facts, figures and dates that match the key points or the question's sources; flag anything invented or wrong, and do not penalise a correct fact stated in different words. Focus: Figures (322, 141, July 2020, 10.85 million) must match the key points and scenario. Step 6: Map the answer to the rubric. 1: Generic suitability answer. 3: Covers due diligence and disclosure, misses reporting/records. 5: Full coverage: PDD, policy currency, complex-product disclosure, records, and timely breach reporting with AC escalation. Give a whole-number score from 1 to 5, using 2 and 4 for answers between the anchors, and end with the one change that would lift the score by one level."
+      }
+    },
+    {
+      "id": "ht-011",
+      "title": "CARF and amended CRS ordinance enacted",
+      "summary": "The Inland Revenue (Amendment) (Crypto-Asset Reporting Framework and Amended Common Reporting Standard) Ordinance 2026 was enacted on 13 Nov 2026; CARF provisions from 1 Jan 2027 and amended CRS from 1 Jan 2028.",
+      "date": "2026-11-13",
+      "sector": "both",
+      "tags": [
+        "CRS",
+        "CARF",
+        "tax-reporting",
+        "regulatory-change",
+        "IRD"
+      ],
+      "scenario_ids": [
+        "jpm-dir-ia",
+        "aia-insurer-ia",
+        "hk-generic-vp"
+      ],
+      "dept": "IA",
+      "level": [
+        "VP",
+        "Director"
+      ],
+      "category": "Hot topics",
+      "subcategory": "New tax-reporting go-live (CARF / amended CRS)",
+      "regulator_tags": [
+        "other"
+      ],
+      "difficulty": 2,
+      "minutes": 3,
+      "type": "technical",
+      "scenario": "Hong Kong enacted the ordinance implementing the Crypto-Asset Reporting Framework and the amended Common Reporting Standard on 13 November 2026. CARF applies from 1 January 2027 and amended CRS from 1 January 2028.",
+      "question": "You are not a tax specialist. How would internal audit give assurance over the organisation's readiness for these changes?",
+      "keyPoints": [
+        {
+          "id": "kp1",
+          "point": "Facts: enacted 13 Nov 2026; CARF from 1 Jan 2027; amended CRS from 1 Jan 2028",
+          "keywords": [
+            "13 November 2026",
+            "1 January 2027",
+            "1 January 2028",
+            "CARF",
+            "CRS"
+          ],
+          "weight": 1
+        },
+        {
+          "id": "kp2",
+          "point": "Applicability assessment: which entities/activities are in scope (e.g. any crypto-asset services under CARF; reporting financial institution status under CRS)",
+          "keywords": [
+            "applicability",
+            "in scope",
+            "crypto",
+            "reporting financial institution"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp3",
+          "point": "Regulatory change programme: ownership, gap analysis, systems and data changes, due-diligence procedures, timeline to go-live",
+          "keywords": [
+            "change programme",
+            "gap analysis",
+            "systems",
+            "due diligence",
+            "go-live"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp4",
+          "point": "Data quality and reporting controls: self-certification, reconciliation, testing before first filing",
+          "keywords": [
+            "data quality",
+            "self-certification",
+            "reconciliation",
+            "filing"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp5",
+          "point": "Use specialists (tax/co-source) while IA keeps ownership of scope and conclusions; keep proportionate",
+          "keywords": [
+            "specialist",
+            "co-source",
+            "proportionate"
+          ],
+          "weight": 1
+        }
+      ],
+      "followUps": [
+        {
+          "id": "fu1",
+          "question": "What would you test in a pre-implementation review six months before go-live?",
+          "trigger": {
+            "missingKeyPoint": "kp3"
+          }
+        }
+      ],
+      "redFlags": [
+        "Turns the answer into a tax technical lecture with no audit approach",
+        "Wrong effective dates"
+      ],
+      "rubric": {
+        "1": "No audit angle.",
+        "3": "Change-programme review but weak on data/reporting controls.",
+        "5": "Accurate dates, applicability, change programme, data and reporting controls, specialist use."
+      },
+      "sources": [
+        {
+          "title": "IRD: Inland Revenue (Amendment) (CARF and Amended CRS) Ordinance 2026",
+          "url": "https://www.ird.gov.hk/eng/tax/aeoi/crs_ordinance_2026.htm",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "IRD: Crypto-Asset Reporting Framework (CARF)",
+          "url": "https://www.ird.gov.hk/eng/tax/dta_carf.htm",
+          "accessed": "2026-11-27"
+        }
+      ],
+      "status": "verified",
+      "unverified_reason": "",
+      "modelAnswer": "The facts are clear. Hong Kong enacted the ordinance on 13 November 2026. The CARF, the Crypto-Asset Reporting Framework, applies from 1 January 2027, and the amended CRS, the Common Reporting Standard, from 1 January 2028. I am not a tax specialist, so my value is assurance over the change, not tax advice. First, applicability. I would check management has assessed which entities and activities are in scope. For the Crypto-Asset Reporting Framework, that means whether the organisation provides any crypto-asset services. For the Common Reporting Standard, it means confirming the reporting financial institution status of each entity. Second, the change programme. Is there a clear owner, a gap analysis against the new rules, a plan for systems and data changes, updated due-diligence procedures, and a realistic timeline to go-live? I would test progress against milestones and the governance over decisions. Third, data quality and reporting controls. I would test self-certification processes for new customers, reconciliation of reportable data to source systems, and whether there will be testing before the first filing. Data errors in reporting are the most common practical risk. For the technical tax content, I would use specialists, either the in-house tax team as a source of information or a co-source partner, while internal audit keeps ownership of the scope and conclusions. And I would keep the work proportionate. For many organisations this is a focused review, not a major audit. Timing matters. I would do a readiness review in 2027 ahead of the first Crypto-Asset Reporting Framework obligations, and a follow-up before the amended standard applies. I would report to the Audit Committee on readiness, risks to the timeline, and data quality, in plain language.",
+      "modelAnswerKeyPoints": [
+        {
+          "keyPointId": "kp1",
+          "excerpt": "The facts are clear. Hong Kong enacted the ordinance on 13 November 2026. The CARF, the Crypto-Asset Reporting Framework, applies from 1 January 2027, and the amended CRS, the Common Reporting Standard, from 1 January 2028."
+        },
+        {
+          "keyPointId": "kp2",
+          "excerpt": "First, applicability. I would check management has assessed which entities and activities are in scope. For the Crypto-Asset Reporting Framework, that means whether the organisation provides any crypto-asset services. For the Common Reporting Standard, it means confirming the reporting financial institution status of each entity."
+        },
+        {
+          "keyPointId": "kp3",
+          "excerpt": "Second, the change programme. Is there a clear owner, a gap analysis against the new rules, a plan for systems and data changes, updated due-diligence procedures, and a realistic timeline to go-live? I would test progress against milestones and the governance over decisions."
+        },
+        {
+          "keyPointId": "kp4",
+          "excerpt": "Third, data quality and reporting controls. I would test self-certification processes for new customers, reconciliation of reportable data to source systems, and whether there will be testing before the first filing. Data errors in reporting are the most common practical risk."
+        },
+        {
+          "keyPointId": "kp5",
+          "excerpt": "For the technical tax content, I would use specialists, either the in-house tax team as a source of information or a co-source partner, while internal audit keeps ownership of the scope and conclusions. And I would keep the work proportionate. For many organisations this is a focused review, not a major audit."
+        }
+      ],
+      "feedbackGuide": {
+        "strengthSignals": [
+          "13 November 2026",
+          "1 January 2027",
+          "1 January 2028",
+          "applicability",
+          "gap analysis",
+          "go-live",
+          "self-certification",
+          "reconciliation",
+          "specialists",
+          "proportionate"
+        ],
+        "commonGaps": [
+          {
+            "keyPointId": "kp2",
+            "gap": "No applicability assessment.",
+            "improveTip": "Check which entities and activities are in scope."
+          },
+          {
+            "keyPointId": "kp3",
+            "gap": "No change programme view.",
+            "improveTip": "Test ownership, gap analysis, systems changes and timeline."
+          },
+          {
+            "keyPointId": "kp4",
+            "gap": "No data quality test.",
+            "improveTip": "Test self-certification, reconciliation and pre-filing testing."
+          }
+        ],
+        "rewriteExamples": [
+          {
+            "weak": "Tax is not my area.",
+            "improved": "I'm not a tax specialist, so I'd give assurance over the change programme and data controls, using specialists for tax content.",
+            "why": "Turns a gap into a clear role."
+          },
+          {
+            "weak": "It starts sometime soon.",
+            "improved": "The Crypto-Asset Reporting Framework applies from 1 January 2027 and the amended standard from 1 January 2028.",
+            "why": "Accurate dates."
+          }
+        ],
+        "graderInstructions": "You are grading a spoken interview answer for a VP or Director-level internal audit role at a Hong Kong bank or insurer. Question: You are not a tax specialist. How would internal audit give assurance over the organisation's readiness for these changes? Step 1: Quote the candidate's own sentences, word for word, whenever you comment on them. Step 2: Say what was good, and link each strength to a key point by id. Key points: kp1: Facts: enacted 13 Nov 2026; CARF from 1 Jan 2027; amended CRS from 1 Jan 2028; kp2: Applicability assessment: which entities/activities are in scope (e.g. any crypto-asset services under CARF; reporting financial institution status under CRS); kp3: Regulatory change programme: ownership, gap analysis, systems and data changes, due-diligence procedures, timeline to go-live; kp4: Data quality and reporting controls: self-certification, reconciliation, testing before first filing; kp5: Use specialists (tax/co-source) while IA keeps ownership of scope and conclusions; keep proportionate. Step 3: List the key points that were missed or only touched on, and say in one line what a Director-level answer would add for each. Step 4: Pick up to three weak sentences from the candidate, rewrite each in concise Director-level language, and explain in one line why the rewrite is stronger. Step 5: Check accuracy. Only credit regulatory facts, figures and dates that match the key points or the question's sources; flag anything invented or wrong, and do not penalise a correct fact stated in different words. Focus: Dates must match the key points; this topic should be kept proportionate, not a tax answer. Step 6: Map the answer to the rubric. 1: No audit angle. 3: Change-programme review but weak on data/reporting controls. 5: Accurate dates, applicability, change programme, data and reporting controls, specialist use. Give a whole-number score from 1 to 5, using 2 and 4 for answers between the anchors, and end with the one change that would lift the score by one level."
+      }
+    },
+    {
+      "id": "ht-012",
+      "title": "Insurance RBC enhancements and Pillar 3 public disclosure",
+      "summary": "IA consultation conclusions (8 May 2026) and gazettal (22 May 2026) of the Insurance (Public Disclosure) Rules and amendments to the Valuation and Capital Rules: disclosure rules commence on gazettal (applying to financial years from 1 Jan 2025); RBC amendments - infrastructure investment incentives, technical refinements, matching adjustment for indexed universal life, crypto/stablecoin treatment - commence 31 Dec 2026.",
+      "date": "2026-05-22",
+      "sector": "insurance",
+      "tags": [
+        "RBC",
+        "Pillar-3",
+        "public-disclosure",
+        "capital",
+        "valuation",
+        "insurer",
+        "IA"
+      ],
+      "scenario_ids": [
+        "aia-insurer-ia",
+        "hk-generic-vp"
+      ],
+      "dept": "IA",
+      "level": [
+        "Director",
+        "MD"
+      ],
+      "category": "Hot topics",
+      "subcategory": "RBC enhancements and public disclosure",
+      "regulator_tags": [
+        "IA"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "type": "technical",
+      "scenario": "The Insurance (Public Disclosure) Rules and the Insurance (Valuation and Capital) (Amendment) Rules 2026 were gazetted on 22 May 2026. Disclosure rules commenced on gazettal; the RBC amendments, including preferential treatment for eligible infrastructure investments, a matching adjustment for indexed universal life and updated treatment of crypto assets and specified stablecoins, commence on 31 December 2026.",
+      "question": "How would internal audit give assurance over the insurer's implementation of the RBC amendments and its first Pillar 3 public disclosures?",
+      "keyPoints": [
+        {
+          "id": "kp1",
+          "point": "Facts: gazetted 22 May 2026; disclosure rules commenced on gazettal and apply to financial years commencing on or after 1 Jan 2025; RBC amendments from 31 Dec 2026",
+          "keywords": [
+            "22 May 2026",
+            "31 December 2026",
+            "public disclosure",
+            "1 January 2025"
+          ],
+          "weight": 1
+        },
+        {
+          "id": "kp2",
+          "point": "Change programme: impact assessment of each amendment (infrastructure, matching adjustment for indexed UL, crypto/stablecoins, catastrophe/reserve risk refinements), model and system changes",
+          "keywords": [
+            "infrastructure",
+            "matching adjustment",
+            "indexed universal life",
+            "stablecoin",
+            "model change"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp3",
+          "point": "Eligibility controls for preferential capital treatment (e.g. infrastructure classification) - risk of mis-classification to gain capital relief",
+          "keywords": [
+            "eligibility",
+            "classification",
+            "capital relief",
+            "infrastructure"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp4",
+          "point": "Disclosure statement integrity: governance, sign-off, reconciliation to audited financial statements and regulatory returns, website publication and archiving",
+          "keywords": [
+            "disclosure statement",
+            "reconciliation",
+            "sign-off",
+            "website",
+            "audited financial statements"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp5",
+          "point": "Coordinate with actuarial, finance, ERM/ORSA and external audit; plan timing before 31 Dec 2026",
+          "keywords": [
+            "actuarial",
+            "ORSA",
+            "external audit",
+            "timing"
+          ],
+          "weight": 1
+        }
+      ],
+      "followUps": [
+        {
+          "id": "fu1",
+          "question": "How would you audit the first disclosure statement before publication?",
+          "trigger": {
+            "missingKeyPoint": "kp4"
+          }
+        },
+        {
+          "id": "fu2",
+          "question": "What could go wrong with infrastructure eligibility classification?",
+          "trigger": {
+            "missingKeyPoint": "kp3"
+          }
+        }
+      ],
+      "redFlags": [
+        "Treats RBC as purely actuarial, no audit role",
+        "Misstates commencement dates"
+      ],
+      "rubric": {
+        "1": "Vague.",
+        "3": "Knows the changes, thin audit approach.",
+        "5": "Accurate dates and content, change programme, eligibility controls, disclosure integrity and coordination."
+      },
+      "sources": [
+        {
+          "title": "IA press release 8 May 2026: consultation conclusions on enhancements to the RBC regime",
+          "url": "https://www.ia.org.hk/en/infocenter/press_releases/20260508.html",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "HKSAR Government press release 22 May 2026: subsidiary legislation on Pillar 3 public disclosure and RBC enhancements gazetted",
+          "url": "https://www.info.gov.hk/gia/general/202605/22/P2026052200317.htm",
+          "accessed": "2026-11-27"
+        }
+      ],
+      "status": "verified",
+      "unverified_reason": "",
+      "modelAnswer": "The timeline first. The rules were gazetted on 22 May 2026. The public disclosure rules commenced on gazettal and apply to financial years commencing on or after 1 January 2025. The risk-based capital amendments commence on 31 December 2026. I would give assurance in four parts. First, the change programme. I would check management has assessed the impact of each amendment, including preferential treatment for eligible infrastructure investments, the matching adjustment for indexed universal life, updated treatment of crypto assets and specified stablecoins, and refinements to catastrophe and reserve risk, and that model and system changes are governed and tested. Second, eligibility controls. Preferential capital treatment creates an incentive to classify assets as eligible infrastructure. I would test the classification criteria, who approves the classification, and a sample of assets, because mis-classification would overstate capital relief. Third, the disclosure statement. I would test governance and sign-off, reconciliation to the audited financial statements and the regulatory returns, and the controls over publishing it on the website and archiving it. A first disclosure is a reputational risk if numbers do not agree. Fourth, coordination. I would work with actuarial, finance, risk management on the Own Risk and Solvency Assessment, and the external auditor, to avoid duplication, and time my review before 31 December 2026 so findings can still be fixed. I would report to the Audit Committee whether the insurer is ready, with any classification or reconciliation issues called out clearly, and I would follow up after the first reporting period. For deep actuarial questions, I would use specialist support, while owning the conclusions.",
+      "modelAnswerKeyPoints": [
+        {
+          "keyPointId": "kp1",
+          "excerpt": "The timeline first. The rules were gazetted on 22 May 2026. The public disclosure rules commenced on gazettal and apply to financial years commencing on or after 1 January 2025. The risk-based capital amendments commence on 31 December 2026."
+        },
+        {
+          "keyPointId": "kp2",
+          "excerpt": "First, the change programme. I would check management has assessed the impact of each amendment, including preferential treatment for eligible infrastructure investments, the matching adjustment for indexed universal life, updated treatment of crypto assets and specified stablecoins, and refinements to catastrophe and reserve risk, and that model and system changes are governed and tested."
+        },
+        {
+          "keyPointId": "kp3",
+          "excerpt": "Second, eligibility controls. Preferential capital treatment creates an incentive to classify assets as eligible infrastructure. I would test the classification criteria, who approves the classification, and a sample of assets, because mis-classification would overstate capital relief."
+        },
+        {
+          "keyPointId": "kp4",
+          "excerpt": "Third, the disclosure statement. I would test governance and sign-off, reconciliation to the audited financial statements and the regulatory returns, and the controls over publishing it on the website and archiving it. A first disclosure is a reputational risk if numbers do not agree."
+        },
+        {
+          "keyPointId": "kp5",
+          "excerpt": "Fourth, coordination. I would work with actuarial, finance, risk management on the Own Risk and Solvency Assessment, and the external auditor, to avoid duplication, and time my review before 31 December 2026 so findings can still be fixed."
+        }
+      ],
+      "feedbackGuide": {
+        "strengthSignals": [
+          "22 May 2026",
+          "31 December 2026",
+          "matching adjustment",
+          "infrastructure",
+          "classification",
+          "capital relief",
+          "disclosure statement",
+          "reconciliation",
+          "external auditor"
+        ],
+        "commonGaps": [
+          {
+            "keyPointId": "kp2",
+            "gap": "No change programme view.",
+            "improveTip": "Assess the impact of each amendment and the model and system changes."
+          },
+          {
+            "keyPointId": "kp3",
+            "gap": "Misses mis-classification risk.",
+            "improveTip": "Test eligibility and classification for preferential capital treatment."
+          },
+          {
+            "keyPointId": "kp4",
+            "gap": "Disclosure controls ignored.",
+            "improveTip": "Test sign-off and reconciliation to audited accounts and returns."
+          }
+        ],
+        "rewriteExamples": [
+          {
+            "weak": "Actuarial will handle the RBC changes.",
+            "improved": "I'd test how each amendment was assessed, and the eligibility controls for preferential infrastructure treatment.",
+            "why": "Defines audit's role."
+          },
+          {
+            "weak": "We'll check the disclosure is published.",
+            "improved": "I'd test sign-off and reconciliation of the disclosure statement to audited financial statements and returns before publication.",
+            "why": "Controls before publication."
+          }
+        ],
+        "graderInstructions": "You are grading a spoken interview answer for a Director or MD-level internal audit role at a Hong Kong insurer. Question: How would internal audit give assurance over the insurer's implementation of the RBC amendments and its first Pillar 3 public disclosures? Step 1: Quote the candidate's own sentences, word for word, whenever you comment on them. Step 2: Say what was good, and link each strength to a key point by id. Key points: kp1: Facts: gazetted 22 May 2026; disclosure rules commenced on gazettal and apply to financial years commencing on or after 1 Jan 2025; RBC amendments from 31 Dec 2026; kp2: Change programme: impact assessment of each amendment (infrastructure, matching adjustment for indexed UL, crypto/stablecoins, catastrophe/reserve risk refinements), model and system changes; kp3: Eligibility controls for preferential capital treatment (e.g. infrastructure classification) - risk of mis-classification to gain capital relief; kp4: Disclosure statement integrity: governance, sign-off, reconciliation to audited financial statements and regulatory returns, website publication and archiving; kp5: Coordinate with actuarial, finance, ERM/ORSA and external audit; plan timing before 31 Dec 2026. Step 3: List the key points that were missed or only touched on, and say in one line what a Director-level answer would add for each. Step 4: Pick up to three weak sentences from the candidate, rewrite each in concise Director-level language, and explain in one line why the rewrite is stronger. Step 5: Check accuracy. Only credit regulatory facts, figures and dates that match the key points or the question's sources; flag anything invented or wrong, and do not penalise a correct fact stated in different words. Focus: Dates and amendment content must match the key points. Step 6: Map the answer to the rubric. 1: Vague. 3: Knows the changes, thin audit approach. 5: Accurate dates and content, change programme, eligibility controls, disclosure integrity and coordination. Give a whole-number score from 1 to 5, using 2 and 4 for answers between the anchors, and end with the one change that would lift the score by one level."
+      }
+    },
+    {
+      "id": "ht-013",
+      "title": "IA common findings from onsite conduct inspections of insurers",
+      "summary": "IA circular (29 May 2026), addressed to CEs and key persons in intermediary management, shares common findings and recommended best practices from routine onsite conduct inspections under s.41B(1) of the Insurance Ordinance, which the IA describes as both backward-looking and a forward-looking assessment of whether controls will support ongoing compliance. (Detailed annex findings not used here.)",
+      "date": "2026-05-29",
+      "sector": "insurance",
+      "tags": [
+        "conduct",
+        "IA-inspection",
+        "intermediary-management",
+        "audit-plan",
+        "insurer",
+        "IA"
+      ],
+      "scenario_ids": [
+        "aia-insurer-ia",
+        "hk-generic-vp"
+      ],
+      "dept": "IA",
+      "level": [
+        "VP",
+        "Director"
+      ],
+      "category": "Hot topics",
+      "subcategory": "Using regulator inspection themes in the plan",
+      "regulator_tags": [
+        "IA"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "type": "technical",
+      "scenario": "The IA published a circular and annex sharing common findings and recommended best practices from its routine onsite conduct inspections of insurers. It describes inspections as not only checking past compliance but a forward-looking assessment of whether controls are resilient enough to ensure ongoing compliance.",
+      "question": "How would you use a regulator's thematic inspection findings like these in your annual audit plan and in your conduct audits?",
+      "keyPoints": [
+        {
+          "id": "kp1",
+          "point": "Gap analysis: map each IA finding/best practice against own controls; ask management for self-assessment, then IA validates",
+          "keywords": [
+            "gap analysis",
+            "self-assessment",
+            "validate",
+            "best practices"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp2",
+          "point": "Feed into the risk assessment and annual plan: re-rank conduct and intermediary-management risks; consider thematic audit",
+          "keywords": [
+            "risk assessment",
+            "annual plan",
+            "thematic",
+            "intermediary management"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp3",
+          "point": "Forward-looking angle: test whether controls will keep working as business practices change, not just past compliance",
+          "keywords": [
+            "forward-looking",
+            "ongoing compliance",
+            "resilient",
+            "change"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp4",
+          "point": "Stakeholders: key persons in control functions, compliance, agency leadership; report gaps and progress to the AC",
+          "keywords": [
+            "key person",
+            "compliance",
+            "Audit Committee",
+            "agency"
+          ],
+          "weight": 1
+        },
+        {
+          "id": "kp5",
+          "point": "Avoids citing specific annex findings unless read; uses the annex as the test checklist",
+          "keywords": [
+            "annex",
+            "checklist"
+          ],
+          "weight": 1
+        }
+      ],
+      "followUps": [
+        {
+          "id": "fu1",
+          "question": "Management says 'that finding was about other insurers'. How do you respond?",
+          "trigger": {
+            "always": true
+          }
+        }
+      ],
+      "redFlags": [
+        "Treats circulars as compliance's job only",
+        "Invents specific findings"
+      ],
+      "rubric": {
+        "1": "No link to plan.",
+        "3": "Gap analysis without plan/forward-looking angle.",
+        "5": "Gap analysis, risk-assessment update, forward-looking testing, stakeholder and AC reporting."
+      },
+      "sources": [
+        {
+          "title": "IA circular 29 May 2026: Common Findings from Onsite Conduct Inspections on Insurers and Recommended Best Practices",
+          "url": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Cir_dd_29.05.2026.pdf",
+          "accessed": "2026-11-27"
+        }
+      ],
+      "status": "verified",
+      "unverified_reason": "",
+      "modelAnswer": "I would start with a gap analysis. I would ask management to map each finding and best practice in the Insurance Authority's circular against our own controls, as a self-assessment. Then internal audit validates that self-assessment on a sample, because a self-assessment that finds no gaps is rarely credible. The results feed the annual risk assessment and plan. If the gap analysis shows weaknesses in conduct or intermediary management, I would re-rank those risks and consider a thematic audit across channels, rather than waiting for the normal cycle. The Insurance Authority describes its inspections as a forward-looking assessment of whether controls are resilient enough to ensure ongoing compliance, not just a check of past compliance. I would adopt the same angle. In my conduct audits, I would test whether controls will keep working as products, channels and volumes change, for example after a new product launch or a jump in sales. Stakeholders matter. I would involve the key persons in control functions, compliance and agency leadership early, so the gap analysis is owned by them. And I would report gaps and progress to the Audit Committee, with clear owners and dates. One point of discipline. I would not quote specific findings from the annex in an interview, or in a report, unless I had read them. In practice, the annex becomes my test checklist, item by item. This approach turns a regulator's publication into practical audit work. It shows the Audit Committee that we learn from the regulator's view of the market, and it gives management a chance to fix gaps before an inspection finds them. I would repeat the exercise whenever the regulator publishes similar findings.",
+      "modelAnswerKeyPoints": [
+        {
+          "keyPointId": "kp1",
+          "excerpt": "I would start with a gap analysis. I would ask management to map each finding and best practice in the Insurance Authority's circular against our own controls, as a self-assessment. Then internal audit validates that self-assessment on a sample, because a self-assessment that finds no gaps is rarely credible."
+        },
+        {
+          "keyPointId": "kp2",
+          "excerpt": "The results feed the annual risk assessment and plan. If the gap analysis shows weaknesses in conduct or intermediary management, I would re-rank those risks and consider a thematic audit across channels, rather than waiting for the normal cycle."
+        },
+        {
+          "keyPointId": "kp3",
+          "excerpt": "The Insurance Authority describes its inspections as a forward-looking assessment of whether controls are resilient enough to ensure ongoing compliance, not just a check of past compliance. I would adopt the same angle. In my conduct audits, I would test whether controls will keep working as products, channels and volumes change, for example after a new product launch or a jump in sales."
+        },
+        {
+          "keyPointId": "kp4",
+          "excerpt": "Stakeholders matter. I would involve the key persons in control functions, compliance and agency leadership early, so the gap analysis is owned by them. And I would report gaps and progress to the Audit Committee, with clear owners and dates."
+        },
+        {
+          "keyPointId": "kp5",
+          "excerpt": "One point of discipline. I would not quote specific findings from the annex in an interview, or in a report, unless I had read them. In practice, the annex becomes my test checklist, item by item."
+        }
+      ],
+      "feedbackGuide": {
+        "strengthSignals": [
+          "gap analysis",
+          "self-assessment",
+          "validates",
+          "risk assessment",
+          "thematic audit",
+          "forward-looking",
+          "ongoing compliance",
+          "key persons",
+          "checklist"
+        ],
+        "commonGaps": [
+          {
+            "keyPointId": "kp1",
+            "gap": "No gap analysis.",
+            "improveTip": "Map each finding against own controls and validate management's self-assessment."
+          },
+          {
+            "keyPointId": "kp2",
+            "gap": "Findings not linked to the plan.",
+            "improveTip": "Feed results into the risk assessment and consider a thematic audit."
+          },
+          {
+            "keyPointId": "kp3",
+            "gap": "Only looks backward.",
+            "improveTip": "Test whether controls will keep working as the business changes."
+          }
+        ],
+        "rewriteExamples": [
+          {
+            "weak": "We'd read the circular.",
+            "improved": "I'd ask management to map each finding against our controls, then validate that self-assessment on a sample.",
+            "why": "Practical and evidence-based."
+          },
+          {
+            "weak": "The circular says agents are a problem.",
+            "improved": "I'd use the annex as a checklist rather than quote findings I haven't read.",
+            "why": "Avoids invented facts."
+          }
+        ],
+        "graderInstructions": "You are grading a spoken interview answer for a VP or Director-level internal audit role at a Hong Kong insurer. Question: How would you use a regulator's thematic inspection findings like these in your annual audit plan and in your conduct audits? Step 1: Quote the candidate's own sentences, word for word, whenever you comment on them. Step 2: Say what was good, and link each strength to a key point by id. Key points: kp1: Gap analysis: map each IA finding/best practice against own controls; ask management for self-assessment, then IA validates; kp2: Feed into the risk assessment and annual plan: re-rank conduct and intermediary-management risks; consider thematic audit; kp3: Forward-looking angle: test whether controls will keep working as business practices change, not just past compliance; kp4: Stakeholders: key persons in control functions, compliance, agency leadership; report gaps and progress to the AC; kp5: Avoids citing specific annex findings unless read; uses the annex as the test checklist. Step 3: List the key points that were missed or only touched on, and say in one line what a Director-level answer would add for each. Step 4: Pick up to three weak sentences from the candidate, rewrite each in concise Director-level language, and explain in one line why the rewrite is stronger. Step 5: Check accuracy. Only credit regulatory facts, figures and dates that match the key points or the question's sources; flag anything invented or wrong, and do not penalise a correct fact stated in different words. Focus: Reward not quoting annex findings that were not read. Step 6: Map the answer to the rubric. 1: No link to plan. 3: Gap analysis without plan/forward-looking angle. 5: Gap analysis, risk-assessment update, forward-looking testing, stakeholder and AC reporting. Give a whole-number score from 1 to 5, using 2 and 4 for answers between the anchors, and end with the one change that would lift the score by one level."
+      }
+    },
+    {
+      "id": "ht-014",
+      "title": "IA Integrity Management Policy required by 1 January 2027",
+      "summary": "IA circular (31 Aug 2026): all authorized insurers must formulate or enhance an integrity management policy with reference to the IA's sample by 1 Jan 2027, covering anti-bribery, conflicts of interest, confidentiality, and enforcement/reporting of non-compliance including corruption; to be complied with by directors, controllers, key persons in control functions, staff and agents.",
+      "date": "2026-08-31",
+      "sector": "insurance",
+      "tags": [
+        "integrity",
+        "anti-bribery",
+        "conflicts-of-interest",
+        "culture",
+        "governance",
+        "insurer",
+        "IA"
+      ],
+      "scenario_ids": [
+        "aia-insurer-ia",
+        "hk-generic-vp"
+      ],
+      "dept": "IA",
+      "level": [
+        "Director",
+        "MD"
+      ],
+      "category": "Hot topics",
+      "subcategory": "Auditing integrity and anti-bribery culture",
+      "regulator_tags": [
+        "IA"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "type": "technical",
+      "scenario": "The IA requires all authorized insurers to formulate an integrity management policy, or enhance their existing one, with reference to its sample by 1 January 2027. The policy must be complied with by directors, controllers, key persons in control functions, staff and agents.",
+      "question": "How would internal audit give the board assurance that the integrity management policy is real in practice and not just a document?",
+      "keyPoints": [
+        {
+          "id": "kp1",
+          "point": "Facts: deadline 1 Jan 2027; covers anti-bribery, conflicts of interest, confidentiality, enforcement and reporting of non-compliance incl. corruption, assistance to authorities",
+          "keywords": [
+            "1 January 2027",
+            "anti-bribery",
+            "conflicts of interest",
+            "confidentiality",
+            "corruption"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp2",
+          "point": "Scope of people: directors, controllers, key persons, staff and agents (agents include anyone acting for the insurer); entity-level for HK and designated insurers, HK business for other non-HK insurers",
+          "keywords": [
+            "agents",
+            "directors",
+            "controllers",
+            "entity level",
+            "non-HK insurer"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp3",
+          "point": "Design vs operation: gap analysis against the IA sample, then test declarations of interest, gifts and advantages registers, approvals",
+          "keywords": [
+            "gap analysis",
+            "declarations",
+            "gifts",
+            "register",
+            "operating effectiveness"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp4",
+          "point": "Tone at the top and speak-up: board prioritisation, whistleblowing/reporting channels, enforcement consistency",
+          "keywords": [
+            "tone at the top",
+            "whistleblowing",
+            "speak-up",
+            "enforcement"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp5",
+          "point": "Link to IIA Anti-Corruption and Organizational Behavior Topical Requirements and culture audits",
+          "keywords": [
+            "Topical Requirement",
+            "anti-corruption",
+            "organizational behavior",
+            "culture"
+          ],
+          "weight": 1
+        }
+      ],
+      "followUps": [
+        {
+          "id": "fu1",
+          "question": "How would you test that agents, not just staff, actually comply?",
+          "trigger": {
+            "missingKeyPoint": "kp2"
+          }
+        },
+        {
+          "id": "fu2",
+          "question": "What evidence would show the policy is regularly reviewed?",
+          "trigger": {
+            "always": true
+          }
+        }
+      ],
+      "redFlags": [
+        "Checks only that a policy was approved",
+        "Ignores agents"
+      ],
+      "rubric": {
+        "1": "Document check only.",
+        "3": "Design gap analysis but limited operating tests.",
+        "5": "Accurate requirements, people scope incl. agents, design and operating tests, culture/speak-up and IIA linkage."
+      },
+      "sources": [
+        {
+          "title": "IA circular 31 Aug 2026: Integrity Management Policy",
+          "url": "https://www.ia.org.hk/en/legislative_framework/circulars/reg_matters/files/Circular_20260831_Integrity_Management_Policy.pdf",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "IIA Topical Requirements (issued and upcoming, effective dates)",
+          "url": "https://www.theiia.org/en/standards/2024-standards/topical-requirements/",
+          "accessed": "2026-11-27"
+        }
+      ],
+      "status": "verified",
+      "unverified_reason": "",
+      "modelAnswer": "The facts first. The Insurance Authority requires every authorized insurer to formulate or enhance an integrity management policy, with reference to its sample, by 1 January 2027. It covers anti-bribery, conflicts of interest, confidentiality, enforcement, reporting of non-compliance including corruption, and assistance to the authorities. Scope of people matters. The policy must be followed by directors, controllers, key persons in control functions, staff and agents, and agents include anyone acting for the insurer. It applies at entity level for Hong Kong and designated insurers, and to the Hong Kong business for other non-Hong Kong insurers. I would check our policy reflects the right scope. Then design and operation. I would do a gap analysis against the Insurance Authority's sample, then test operating effectiveness. Are declarations of interest complete and current? Does the gifts and advantages register show real entries and approvals? I would compare the register with expense claims and supplier data, to see if anything is missing. Tone at the top and speak-up. Does the board treat the policy as a priority? Are whistleblowing and reporting channels known and trusted, and are breaches enforced consistently, including for senior people and top-selling agents? I would test a sample of past cases. I would also link this to the Anti-Corruption and Organizational Behavior Topical Requirements from the IIA, the Institute of Internal Auditors, and to our culture audits, so our work conforms and the findings add up. To the board, I would report whether the policy works in practice, with evidence from registers, cases and staff awareness, not just that a document exists. Timing matters. I would plan a readiness review before the deadline, and a full operating effectiveness audit some months after it, once there is data to test.",
+      "modelAnswerKeyPoints": [
+        {
+          "keyPointId": "kp1",
+          "excerpt": "The facts first. The Insurance Authority requires every authorized insurer to formulate or enhance an integrity management policy, with reference to its sample, by 1 January 2027. It covers anti-bribery, conflicts of interest, confidentiality, enforcement, reporting of non-compliance including corruption, and assistance to the authorities."
+        },
+        {
+          "keyPointId": "kp2",
+          "excerpt": "Scope of people matters. The policy must be followed by directors, controllers, key persons in control functions, staff and agents, and agents include anyone acting for the insurer. It applies at entity level for Hong Kong and designated insurers, and to the Hong Kong business for other non-Hong Kong insurers. I would check our policy reflects the right scope."
+        },
+        {
+          "keyPointId": "kp3",
+          "excerpt": "Then design and operation. I would do a gap analysis against the Insurance Authority's sample, then test operating effectiveness. Are declarations of interest complete and current? Does the gifts and advantages register show real entries and approvals? I would compare the register with expense claims and supplier data, to see if anything is missing."
+        },
+        {
+          "keyPointId": "kp4",
+          "excerpt": "Tone at the top and speak-up. Does the board treat the policy as a priority? Are whistleblowing and reporting channels known and trusted, and are breaches enforced consistently, including for senior people and top-selling agents? I would test a sample of past cases."
+        },
+        {
+          "keyPointId": "kp5",
+          "excerpt": "I would also link this to the Anti-Corruption and Organizational Behavior Topical Requirements from the IIA, the Institute of Internal Auditors, and to our culture audits, so our work conforms and the findings add up."
+        }
+      ],
+      "feedbackGuide": {
+        "strengthSignals": [
+          "1 January 2027",
+          "anti-bribery",
+          "conflicts of interest",
+          "agents",
+          "gap analysis",
+          "declarations of interest",
+          "gifts and advantages register",
+          "tone at the top",
+          "whistleblowing",
+          "Topical Requirements"
+        ],
+        "commonGaps": [
+          {
+            "keyPointId": "kp1",
+            "gap": "Wrong deadline or content.",
+            "improveTip": "State 1 January 2027 and the main contents of the policy."
+          },
+          {
+            "keyPointId": "kp2",
+            "gap": "Ignores the scope of people.",
+            "improveTip": "Include directors, controllers, key persons, staff and agents."
+          },
+          {
+            "keyPointId": "kp3",
+            "gap": "Only reviews the document.",
+            "improveTip": "Test declarations and the gifts register against expense and supplier data."
+          },
+          {
+            "keyPointId": "kp4",
+            "gap": "No culture or speak-up test.",
+            "improveTip": "Test board priority, reporting channels and consistent enforcement."
+          }
+        ],
+        "rewriteExamples": [
+          {
+            "weak": "We'd check the policy is approved.",
+            "improved": "I'd test whether declarations and the gifts register are complete by comparing them with expense and supplier data.",
+            "why": "Tests practice, not paper."
+          },
+          {
+            "weak": "Staff sign it every year.",
+            "improved": "I'd test whether breaches are enforced consistently, including for senior staff and top agents.",
+            "why": "Tests culture."
+          }
+        ],
+        "graderInstructions": "You are grading a spoken interview answer for a Director or MD-level internal audit role at a Hong Kong insurer. Question: How would internal audit give the board assurance that the integrity management policy is real in practice and not just a document? Step 1: Quote the candidate's own sentences, word for word, whenever you comment on them. Step 2: Say what was good, and link each strength to a key point by id. Key points: kp1: Facts: deadline 1 Jan 2027; covers anti-bribery, conflicts of interest, confidentiality, enforcement and reporting of non-compliance incl. corruption, assistance to authorities; kp2: Scope of people: directors, controllers, key persons, staff and agents (agents include anyone acting for the insurer); entity-level for HK and designated insurers, HK business for other non-HK insurers; kp3: Design vs operation: gap analysis against the IA sample, then test declarations of interest, gifts and advantages registers, approvals; kp4: Tone at the top and speak-up: board prioritisation, whistleblowing/reporting channels, enforcement consistency; kp5: Link to IIA Anti-Corruption and Organizational Behavior Topical Requirements and culture audits. Step 3: List the key points that were missed or only touched on, and say in one line what a Director-level answer would add for each. Step 4: Pick up to three weak sentences from the candidate, rewrite each in concise Director-level language, and explain in one line why the rewrite is stronger. Step 5: Check accuracy. Only credit regulatory facts, figures and dates that match the key points or the question's sources; flag anything invented or wrong, and do not penalise a correct fact stated in different words. Focus: The 1 January 2027 deadline must be correct. Step 6: Map the answer to the rubric. 1: Document check only. 3: Design gap analysis but limited operating tests. 5: Accurate requirements, people scope incl. agents, design and operating tests, culture/speak-up and IIA linkage. Give a whole-number score from 1 to 5, using 2 and 4 for answers between the anchors, and end with the one change that would lift the score by one level."
+      }
+    },
+    {
+      "id": "ht-015",
+      "title": "HSBC and Hang Seng mobile-banking outage (15 June 2026)",
+      "summary": "On 15 Jun 2026 HSBC HK and Hang Seng mobile apps (and Hang Seng online banking) could not be used for part of the day; HSBC said all services were restored before 2 p.m. and Hang Seng later that afternoon; an HKMA spokesperson said the HKMA was concerned and had asked the banks to investigate the cause. Reported by HK01, HKET and RTHK; no HKMA press release located.",
+      "date": "2026-06-15",
+      "sector": "bank",
+      "tags": [
+        "operational-resilience",
+        "IT-incident",
+        "digital-channels",
+        "change-management",
+        "customer-impact",
+        "HKMA"
+      ],
+      "scenario_ids": [
+        "jpm-dir-ia",
+        "hk-generic-vp"
+      ],
+      "dept": "IA",
+      "level": [
+        "Director",
+        "MD"
+      ],
+      "category": "Hot topics",
+      "subcategory": "Peer digital-channel outage",
+      "regulator_tags": [
+        "HKMA"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "type": "case",
+      "scenario": "On 15 June 2026, customers of HSBC and Hang Seng Bank in Hong Kong could not log in to the mobile apps (and Hang Seng's online banking) for several hours. HSBC said all services were restored before 2 p.m., Hang Seng later that afternoon, and the HKMA said it had asked the banks to investigate the cause. The cause was not disclosed.",
+      "question": "A major peer has just had a half-day digital banking outage. As Head of Audit at another bank, what do you do in the following weeks, and how does it affect your audit plan?",
+      "keyPoints": [
+        {
+          "id": "kp1",
+          "point": "Do not speculate on the peer's cause (not disclosed); use it as a scenario to test own resilience",
+          "keywords": [
+            "not disclosed",
+            "scenario",
+            "speculate",
+            "lessons"
+          ],
+          "weight": 1
+        },
+        {
+          "id": "kp2",
+          "point": "Operational resilience lens: are digital channels mapped as critical operations, with tolerances for disruption and severe-but-plausible scenarios tested?",
+          "keywords": [
+            "critical operation",
+            "tolerance for disruption",
+            "scenario testing",
+            "OR-2"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp3",
+          "point": "Change and release management: review recent major changes/upgrades, testing, rollback plans, change freeze practice",
+          "keywords": [
+            "change management",
+            "release",
+            "rollback",
+            "testing",
+            "upgrade"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp4",
+          "point": "Incident management and communications: detection, escalation, customer communication, contact-centre capacity, regulator notification to the HKMA",
+          "keywords": [
+            "incident management",
+            "escalation",
+            "customer communication",
+            "HKMA notification",
+            "contact centre"
+          ],
+          "weight": 2
+        },
+        {
+          "id": "kp5",
+          "point": "Customer impact and remediation: failed or duplicated payments, complaints, compensation; plan change approved by the AC",
+          "keywords": [
+            "customer impact",
+            "payments",
+            "complaints",
+            "Audit Committee"
+          ],
+          "weight": 1
+        }
+      ],
+      "followUps": [
+        {
+          "id": "fu1",
+          "question": "What would you ask IT for in the first week?",
+          "trigger": {
+            "missingKeyPoint": "kp3"
+          }
+        },
+        {
+          "id": "fu2",
+          "question": "How would you check the digital channel's tolerance for disruption is realistic?",
+          "trigger": {
+            "missingKeyPoint": "kp2"
+          }
+        }
+      ],
+      "redFlags": [
+        "States a cause for the outage",
+        "Only reviews IT DR documentation"
+      ],
+      "rubric": {
+        "1": "Generic DR answer.",
+        "3": "Covers resilience or incident management but not change control or customer impact.",
+        "5": "Facts accurate, no speculation; resilience, change management, incident/comms, customer impact and plan change."
+      },
+      "sources": [
+        {
+          "title": "HKET 15 Jun 2026: HSBC and Hang Seng apps down; HKMA spokesperson says it has asked the banks to investigate the cause (Chinese)",
+          "url": "https://inews.hket.com/article/4146550/hsbc-hang-seng-bank-app-down-hkma-investigate",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "RTHK 15 Jun 2026: HSBC and Hang Seng say all services restored (Chinese)",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1858561-20260615.htm",
+          "accessed": "2026-11-27"
+        },
+        {
+          "title": "HK01 15 Jun 2026: HSBC and Hang Seng mobile apps down; both say all services restored in the afternoon (Chinese)",
+          "url": "https://www.hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60360279/%E6%BB%99%E8%B1%90%E5%8F%8A%E6%81%92%E7%94%9F%E6%89%8B%E6%A9%9Fapp%E9%BD%8A%E9%BD%8A-%E6%AD%BB%E6%A9%9F-%E5%85%A9%E8%A1%8C%E5%8D%88%E5%BE%8C%E7%A8%B1%E6%89%80%E6%9C%89%E6%9C%8D%E5%8B%99%E5%B7%B2%E6%81%A2%E5%BE%A9%E6%AD%A3%E5%B8%B8",
+          "accessed": "2026-11-27"
+        }
+      ],
+      "status": "verified",
+      "unverified_reason": "",
+      "modelAnswer": "First, discipline about facts. The peer's cause has not been disclosed, so I would not speculate. Instead, I would use the outage as a scenario to test our own resilience, and share the lessons with management. In the following weeks I would do four things. First, an operational resilience check. Are our digital channels mapped as critical operations, with tolerances for disruption? Have we tested severe but plausible scenarios, such as several hours with no mobile or online banking, under OR-2, the Hong Kong Monetary Authority's operational resilience module? Second, change and release management. Many outages follow changes. I would review recent major changes and upgrades to digital channels, the quality of testing, rollback plans, and our change freeze practice around peak periods. Third, incident management and communications. How fast would we detect an outage, who escalates it, how we tell customers, whether the contact centre has the capacity to cope, and how and when we notify the HKMA. In the peer case, the HKMA asked the banks to investigate the cause, so our notification process should be ready. Fourth, customer impact. I would check how we would identify and fix failed or duplicated payments, handle complaints and decide on compensation. For the audit plan, I would propose either bringing forward a digital resilience audit, or adding these points to a planned technology audit, and ask the Audit Committee to approve the change. I would give the committee a short note within weeks, saying what we checked, what we found, and what we will test further. The aim is to learn from a peer's event, not to comment on it.",
+      "modelAnswerKeyPoints": [
+        {
+          "keyPointId": "kp1",
+          "excerpt": "First, discipline about facts. The peer's cause has not been disclosed, so I would not speculate. Instead, I would use the outage as a scenario to test our own resilience, and share the lessons with management."
+        },
+        {
+          "keyPointId": "kp2",
+          "excerpt": "First, an operational resilience check. Are our digital channels mapped as critical operations, with tolerances for disruption? Have we tested severe but plausible scenarios, such as several hours with no mobile or online banking, under OR-2, the Hong Kong Monetary Authority's operational resilience module?"
+        },
+        {
+          "keyPointId": "kp3",
+          "excerpt": "Second, change and release management. Many outages follow changes. I would review recent major changes and upgrades to digital channels, the quality of testing, rollback plans, and our change freeze practice around peak periods."
+        },
+        {
+          "keyPointId": "kp4",
+          "excerpt": "Third, incident management and communications. How fast would we detect an outage, who escalates it, how we tell customers, whether the contact centre has the capacity to cope, and how and when we notify the HKMA. In the peer case, the HKMA asked the banks to investigate the cause, so our notification process should be ready."
+        },
+        {
+          "keyPointId": "kp5",
+          "excerpt": "Fourth, customer impact. I would check how we would identify and fix failed or duplicated payments, handle complaints and decide on compensation."
+        }
+      ],
+      "feedbackGuide": {
+        "strengthSignals": [
+          "not been disclosed",
+          "speculate",
+          "critical operations",
+          "tolerances for disruption",
+          "severe but plausible",
+          "rollback",
+          "change freeze",
+          "contact centre",
+          "notify the HKMA",
+          "duplicated payments"
+        ],
+        "commonGaps": [
+          {
+            "keyPointId": "kp2",
+            "gap": "No resilience lens.",
+            "improveTip": "Check digital channels are critical operations with tolerances and tested scenarios."
+          },
+          {
+            "keyPointId": "kp3",
+            "gap": "Ignores change management.",
+            "improveTip": "Review recent changes, testing, rollback and change freezes."
+          },
+          {
+            "keyPointId": "kp4",
+            "gap": "No incident or communications test.",
+            "improveTip": "Test detection, escalation, customer messages, contact centre capacity and HKMA notification."
+          }
+        ],
+        "rewriteExamples": [
+          {
+            "weak": "Their outage was probably a bad upgrade.",
+            "improved": "The cause has not been disclosed, so I'd use it as a scenario to test our own resilience.",
+            "why": "Avoids speculation."
+          },
+          {
+            "weak": "We have a DR plan.",
+            "improved": "I'd check digital channels are critical operations with tolerances, and test change management and incident communications.",
+            "why": "Uses the resilience framework."
+          }
+        ],
+        "graderInstructions": "You are grading a spoken interview answer for a Director or MD-level internal audit role at a Hong Kong bank. Question: A major peer has just had a half-day digital banking outage. As Head of Audit at another bank, what do you do in the following weeks, and how does it affect your audit plan? Step 1: Quote the candidate's own sentences, word for word, whenever you comment on them. Step 2: Say what was good, and link each strength to a key point by id. Key points: kp1: Do not speculate on the peer's cause (not disclosed); use it as a scenario to test own resilience; kp2: Operational resilience lens: are digital channels mapped as critical operations, with tolerances for disruption and severe-but-plausible scenarios tested?; kp3: Change and release management: review recent major changes/upgrades, testing, rollback plans, change freeze practice; kp4: Incident management and communications: detection, escalation, customer communication, contact-centre capacity, regulator notification to the HKMA; kp5: Customer impact and remediation: failed or duplicated payments, complaints, compensation; plan change approved by the AC. Step 3: List the key points that were missed or only touched on, and say in one line what a Director-level answer would add for each. Step 4: Pick up to three weak sentences from the candidate, rewrite each in concise Director-level language, and explain in one line why the rewrite is stronger. Step 5: Check accuracy. Only credit regulatory facts, figures and dates that match the key points or the question's sources; flag anything invented or wrong, and do not penalise a correct fact stated in different words. Focus: Reward refusing to speculate on the peer's cause. Step 6: Map the answer to the rubric. 1: Generic DR answer. 3: Covers resilience or incident management but not change control or customer impact. 5: Facts accurate, no speculation; resilience, change management, incident/comms, customer impact and plan change. Give a whole-number score from 1 to 5, using 2 and 4 for answers between the anchors, and end with the one change that would lift the score by one level."
+      }
+    }
+  ]
+}

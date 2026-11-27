@@ -1,0 +1,17 @@
+{
+  "name": "IA Interview Coach 內審面試練習",
+  "short_name": "IA Coach",
+  "description": "Internal Audit VP+ interview practice for banks and insurers.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f1a2b",
+  "theme_color": "#0f1a2b",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

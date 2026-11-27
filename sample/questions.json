@@ -1,0 +1,1612 @@
+{
+ "bank_id": "sample-demo",
+ "title": "SAMPLE ONLY - demo question bank (not the real question bank)",
+ "schema_version": 1,
+ "content_version": "sample-2026-11-27.1",
+ "updated": "2026-11-27T00:00:00-05:00",
+ "sample": true,
+ "scenarios": [
+  {
+   "id": "sample-bank-ia-dir",
+   "title": "Cross-border bank VP -> Director, Internal Audit (global bank, HK)",
+   "sector": "bank",
+   "dept": "IA",
+   "level": "Director",
+   "org_profile": "Generic global bank, Hong Kong office. No company-specific claims.",
+   "interviewer_persona": "Head of Audit, APAC. Direct; probes for evidence.",
+   "question_ids": [
+    "sample-ia-pf-audit",
+    "sample-ia-annual-plan",
+    "sample-ia-pushback"
+   ],
+   "minutes": 15
+  },
+  {
+   "id": "sample-ins-comp",
+   "title": "Insurer: Director, Internal Audit (life business)",
+   "sector": "insurance",
+   "dept": "IA",
+   "level": "Director",
+   "org_profile": "Generic regional life insurer in Hong Kong. No company-specific claims.",
+   "interviewer_persona": "Group Chief Auditor. Calm; tests regulatory precision.",
+   "question_ids": [
+    "sample-comp-ins-pf",
+    "sample-comp-annual-cra",
+    "sample-ins-rbc-hkfrs17"
+   ],
+   "minutes": 15
+  },
+  {
+   "id": "sample-bank-risk",
+   "title": "Bank: Director, Internal Audit (risk & resilience)",
+   "sector": "bank",
+   "dept": "IA",
+   "level": "Director",
+   "org_profile": "Generic large bank in Hong Kong.",
+   "interviewer_persona": "Head of Internal Audit. Fast; asks for numbers.",
+   "question_ids": [
+    "sample-risk-opres",
+    "sample-risk-credit-conc"
+   ],
+   "minutes": 15
+  },
+  {
+   "id": "sample-bank-aml",
+   "title": "Bank/insurer: VP, Internal Audit (financial crime)",
+   "sector": "both",
+   "dept": "IA",
+   "level": "VP",
+   "org_profile": "Generic bank or insurer.",
+   "interviewer_persona": "Audit Director, Financial Crime. Practical.",
+   "question_ids": [
+    "sample-aml-sanctions"
+   ],
+   "minutes": 5
+  },
+  {
+   "id": "sample-mixed-lead",
+   "title": "MD panel: audit leadership & stakeholders",
+   "sector": "both",
+   "dept": "IA",
+   "level": "MD",
+   "org_profile": "Any large institution.",
+   "interviewer_persona": "Panel of two MDs. Friendly but sharp.",
+   "question_ids": [
+    "sample-lead-why",
+    "sample-lead-crossborder",
+    "sample-ia-pushback"
+   ],
+   "minutes": 15
+  }
+ ],
+ "questions": [
+  {
+   "id": "sample-ia-pf-audit",
+   "scenarioId": "sample-bank-ia-dir",
+   "sector": "bank",
+   "dept": "IA",
+   "level": [
+    "VP",
+    "Director"
+   ],
+   "category": "Audit approach",
+   "subcategory": "Premium financing",
+   "tags": [
+    "premium-financing",
+    "suitability",
+    "disclosure",
+    "conduct"
+   ],
+   "regulator_tags": [
+    "HKMA",
+    "IA"
+   ],
+   "difficulty": 3,
+   "minutes": 4,
+   "type": "technical",
+   "scenario": "You are interviewing for Director, Internal Audit at a global bank in Hong Kong. The bank lends to private-banking clients to fund large life insurance premiums.",
+   "question": "How would you plan and scope an audit of the bank's premium financing business?",
+   "keyPoints": [
+    {
+     "id": "kp1",
+     "point": "Risk-based scope across the lifecycle: origination, suitability/affordability, disclosure, collateral and LTV monitoring, distressed customers",
+     "keywords": [
+      "lifecycle",
+      "origination",
+      "scope",
+      "end-to-end",
+      "collateral",
+      "ltv"
+     ],
+     "weight": 2
+    },
+    {
+     "id": "kp2",
+     "point": "Affordability test covers the upfront unfinanced premium, all scheduled repayments over the full tenor, and repayment if the lender demands early (IA 2022 circular)",
+     "keywords": [
+      "affordability",
+      "repay",
+      "repayment",
+      "tenor",
+      "on demand",
+      "full term"
+     ],
+     "weight": 2
+    },
+    {
+     "id": "kp3",
+     "point": "Interest-rate disclosure: all building blocks (HIBOR, Prime, cost of funds) shown with equal prominence (HKMA Oct 2023)",
+     "keywords": [
+      "cost of fund",
+      "hibor",
+      "prime",
+      "interest rate",
+      "disclosure"
+     ],
+     "weight": 2
+    },
+    {
+     "id": "kp4",
+     "point": "Financing presented as a separate payment option, not bundled with the policy; tenor matches the long-term policy (HKMA Nov 2025)",
+     "keywords": [
+      "bundl",
+      "separate",
+      "tenor",
+      "overdraft",
+      "short-term"
+     ],
+     "weight": 1
+    },
+    {
+     "id": "kp5",
+     "point": "Use data analytics on the full population, then targeted sampling and mystery-shopping/call review",
+     "keywords": [
+      "analytics",
+      "data",
+      "population",
+      "sample",
+      "sampling",
+      "mystery"
+     ],
+     "weight": 1
+    },
+    {
+     "id": "kp6",
+     "point": "Clear reporting: root cause, customer impact, remediation owner and date, escalation to Audit Committee",
+     "keywords": [
+      "root cause",
+      "audit committee",
+      "remediation",
+      "escalat",
+      "impact"
+     ],
+     "weight": 1
+    }
+   ],
+   "followUps": [
+    {
+     "id": "fu1",
+     "question": "The facility letter lets the bank switch to its cost of funds. What exactly would you test there?",
+     "trigger": {
+      "missingKeyPoint": "kp3"
+     }
+    },
+    {
+     "id": "fu2",
+     "question": "You find frontline staff pitching the loan and the policy as one package. How do you rate and report it?",
+     "trigger": {
+      "missingKeyPoint": "kp4"
+     }
+    },
+    {
+     "id": "fu3",
+     "question": "How would you size the sample, and when would you rely on full-population analytics instead?",
+     "trigger": {
+      "anyKeyword": [
+       "sample",
+       "sampling"
+      ]
+     }
+    },
+    {
+     "id": "fu4",
+     "question": "Rates went up sharply. Which customers worry you most, and what would you expect the bank to have done?",
+     "trigger": {
+      "always": true
+     }
+    }
+   ],
+   "redFlags": [
+    "Only talks about sampling files, no risk-based scoping",
+    "Treats premium financing as a pure credit product and ignores conduct and disclosure",
+    "No view on customer outcomes"
+   ],
+   "rubric": {
+    "1": "Generic audit steps; no premium-financing risks",
+    "3": "Covers suitability and disclosure but thin on data, tenor or reporting",
+    "5": "Lifecycle scope, cites the HKMA/IA expectations precisely, data-led testing, clear AC reporting and customer remediation"
+   },
+   "modelAnswer": "I would start from the risks to customers and to the bank. Scope covers origination and the affordability assessment, which should cover the upfront unfinanced premium, every scheduled repayment over the full tenor, and early repayment on demand. Next, disclosure: the facility letter should show all interest-rate building blocks, including any discretion to use the bank's cost of funds, with equal prominence. Then sales practice: financing must be a separate option, not bundled, with a tenor that fits a long-term policy rather than a rolling overdraft. I would run analytics on the whole population to find outliers in LTV, age, income and tenor, then sample and review calls. Findings go to the Audit Committee with root cause, customer impact and a dated remediation plan.",
+   "sources": [
+    {
+     "title": "IA circular: supervisory standards on use of premium financing (1 Apr 2022), via HKMA BRDR",
+     "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20220401-6-EN/20220401-6-EN.pdf",
+     "accessed": "2026-11-26"
+    },
+    {
+     "title": "HKMA circular: Premium Financing Activities for Insurance Policies (16 Oct 2023)",
+     "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20231016-1-EN/20231016-1-EN.pdf",
+     "accessed": "2026-11-26"
+    },
+    {
+     "title": "HKMA circular: Observations from Review on Premium Financing Activities (17 Nov 2025)",
+     "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20251117-1-EN/20251117-1-EN.pdf",
+     "accessed": "2026-11-26"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "unverified_reason": "Demo sample to exercise the app; interview advice not expert-reviewed",
+   "modelAnswerKeyPoints": [
+    "kp1",
+    {
+     "keyPointId": "kp2",
+     "excerpt": "which should cover the upfront unfinanced premium, every scheduled repayment over the full tenor, and early repayment on demand"
+    },
+    {
+     "keyPointId": "kp3",
+     "excerpt": "the facility letter should show all interest-rate building blocks, including any discretion to use the bank's cost of funds, with equal prominence"
+    },
+    {
+     "keyPointId": "kp4",
+     "excerpt": "financing must be a separate option, not bundled, with a tenor that fits a long-term policy rather than a rolling overdraft"
+    },
+    {
+     "keyPointId": "kp5",
+     "excerpt": "I would run analytics on the whole population"
+    },
+    {
+     "keyPointId": "kp6",
+     "excerpt": "Findings go to the Audit Committee with root cause, customer impact and a dated remediation plan"
+    }
+   ],
+   "feedbackGuide": {
+    "strengthSignals": [
+     "Starts from customer and conduct risk, not just credit risk",
+     "Names the affordability test over the full tenor",
+     "Uses full-population data analytics before sampling",
+     "Closes with Audit Committee reporting and remediation"
+    ],
+    "commonGaps": [
+     {
+      "keyPointId": "kp3",
+      "gap": "No test of interest-rate disclosure",
+      "improveTip": "Say you would check the facility letter shows every rate building block, including cost of funds, with equal prominence."
+     },
+     {
+      "keyPointId": "kp4",
+      "gap": "Misses bundling and tenor mismatch",
+      "improveTip": "Add a sales-practice test: was financing offered as a separate option, and does the tenor fit a long-term policy?"
+     },
+     {
+      "keyPointId": "kp6",
+      "gap": "No reporting line",
+      "improveTip": "Finish with how you would rate the issue and report root cause and remediation to the Audit Committee."
+     }
+    ],
+    "rewriteExamples": [
+     {
+      "weak": "We would look at some files and check things are OK.",
+      "improved": "We would test a risk-based sample of 40 facilities against the affordability and disclosure requirements, after running analytics on the full population.",
+      "why": "Specific scope, method and criteria sound senior."
+     },
+     {
+      "weak": "I think maybe the disclosure could be a problem.",
+      "improved": "The key disclosure risk is the bank's discretion to switch to cost of funds; I would test that it is shown with equal prominence.",
+      "why": "States a view without hedging and names the exact risk."
+     }
+    ],
+    "graderInstructions": "Grade as a Head of Audit APAC. Quote up to three candidate sentences, rewrite each more precisely, explain why, and map the answer to rubric 1/3/5. Check coverage of kp1-kp6."
+   }
+  },
+  {
+   "id": "sample-ia-annual-plan",
+   "scenarioId": "sample-bank-ia-dir",
+   "sector": "both",
+   "dept": "IA",
+   "level": [
+    "Director",
+    "MD"
+   ],
+   "category": "Annual cycle",
+   "subcategory": "Audit plan",
+   "tags": [
+    "annual-cycle",
+    "audit-plan",
+    "risk-assessment",
+    "IIA"
+   ],
+   "regulator_tags": [
+    "HKMA"
+   ],
+   "difficulty": 2,
+   "minutes": 3,
+   "type": "technical",
+   "question": "Walk me through how you build the annual audit plan, and how you keep it relevant during the year.",
+   "keyPoints": [
+    {
+     "id": "kp1",
+     "point": "Start from an audit universe and a documented risk assessment (inherent risk, control environment, change)",
+     "keywords": [
+      "audit universe",
+      "risk assessment",
+      "inherent",
+      "universe"
+     ],
+     "weight": 2
+    },
+    {
+     "id": "kp2",
+     "point": "Inputs: strategy, regulatory priorities, incidents, prior findings, second-line views, stakeholder interviews",
+     "keywords": [
+      "strategy",
+      "regulator",
+      "regulatory",
+      "incident",
+      "stakeholder",
+      "second line"
+     ],
+     "weight": 1
+    },
+    {
+     "id": "kp3",
+     "point": "Coverage cycle and mandatory audits balanced against resources and skills (co-source where needed)",
+     "keywords": [
+      "coverage",
+      "cycle",
+      "resource",
+      "skill",
+      "co-source",
+      "mandatory"
+     ],
+     "weight": 1
+    },
+    {
+     "id": "kp4",
+     "point": "Board/Audit Committee approves the plan and resources (HKMA SPM IC-2)",
+     "keywords": [
+      "audit committee",
+      "board",
+      "approv"
+     ],
+     "weight": 2
+    },
+    {
+     "id": "kp5",
+     "point": "Dynamic plan: quarterly refresh, documented changes approved by the AC",
+     "keywords": [
+      "quarterly",
+      "dynamic",
+      "refresh",
+      "change",
+      "agile"
+     ],
+     "weight": 1
+    },
+    {
+     "id": "kp6",
+     "point": "Aligned to the IIA Global Internal Audit Standards (effective 9 Jan 2025)",
+     "keywords": [
+      "iia",
+      "standards",
+      "global internal audit"
+     ],
+     "weight": 1
+    }
+   ],
+   "followUps": [
+    {
+     "id": "fu1",
+     "question": "Mid-year, the business launches a new digital product. What do you drop from the plan?",
+     "trigger": {
+      "always": true
+     }
+    },
+    {
+     "id": "fu2",
+     "question": "Who approves your plan, and what do they challenge you on?",
+     "trigger": {
+      "missingKeyPoint": "kp4"
+     }
+    },
+    {
+     "id": "fu3",
+     "question": "How do you prove your risk assessment is not just last year's plan rolled forward?",
+     "trigger": {
+      "missingKeyPoint": "kp1"
+     }
+    }
+   ],
+   "redFlags": [
+    "Plan is last year's list rolled forward",
+    "No link between risk assessment and resources"
+   ],
+   "rubric": {
+    "1": "Lists audits; no method",
+    "3": "Risk-based method, but static plan or weak governance",
+    "5": "Clear method, inputs, governance, dynamic refresh and trade-offs explained with an example"
+   },
+   "sources": [
+    {
+     "title": "HKMA SPM IC-2 Internal Audit Function (V.2, 31 Oct 2017)",
+     "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20171031-2-EN/IC-2.pdf",
+     "accessed": "2026-11-26"
+    },
+    {
+     "title": "The IIA: Global Internal Audit Standards effective 9 Jan 2025 (press release)",
+     "url": "https://www.theiia.org/en/content/communications/press-releases/2025/january/the-iia-celebrates-the-effective-date-of-the-global-internal-audit-standards/",
+     "accessed": "2026-11-26"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "unverified_reason": "Demo sample to exercise the app; interview advice not expert-reviewed"
+  },
+  {
+   "id": "sample-ia-pushback",
+   "scenarioId": "sample-bank-ia-dir",
+   "sector": "both",
+   "dept": "IA",
+   "level": [
+    "VP",
+    "Director"
+   ],
+   "category": "Stakeholders",
+   "subcategory": "Difficult conversations",
+   "tags": [
+    "stakeholder",
+    "influence",
+    "audit-rating",
+    "behavioural"
+   ],
+   "difficulty": 2,
+   "minutes": 3,
+   "type": "behavioural",
+   "question": "Tell me about a time a senior business head pushed back hard on an audit rating. What did you do?",
+   "starHint": "S: which business, what rating, why it mattered. T: your role and what was at stake. A: evidence, conversations, escalation path you used. R: outcome, numbers, relationship afterwards.",
+   "keyPoints": [
+    {
+     "id": "kp1",
+     "point": "Specific situation with stakes (rating, business, impact)",
+     "keywords": [
+      "rating",
+      "unsatisfactory",
+      "needs improvement",
+      "finding",
+      "impact"
+     ],
+     "weight": 1
+    },
+    {
+     "id": "kp2",
+     "point": "Fact-based: re-checked evidence, separated facts from opinions",
+     "keywords": [
+      "evidence",
+      "fact",
+      "data",
+      "re-check",
+      "validated"
+     ],
+     "weight": 2
+    },
+    {
+     "id": "kp3",
+     "point": "Listened, offered fair process; held the line where justified",
+     "keywords": [
+      "listened",
+      "understand",
+      "hold",
+      "independence",
+      "objective"
+     ],
+     "weight": 1
+    },
+    {
+     "id": "kp4",
+     "point": "Escalation route used properly (CAE, Audit Committee) if needed",
+     "keywords": [
+      "escalat",
+      "audit committee",
+      "chief audit",
+      "cae"
+     ],
+     "weight": 1
+    },
+    {
+     "id": "kp5",
+     "point": "Result with numbers and lasting relationship",
+     "keywords": [
+      "result",
+      "as a result",
+      "%",
+      "reduced",
+      "closed",
+      "relationship"
+     ],
+     "weight": 2
+    }
+   ],
+   "followUps": [
+    {
+     "id": "fu1",
+     "question": "What would you have done if the business head had gone straight to the CEO?",
+     "trigger": {
+      "always": true
+     }
+    },
+    {
+     "id": "fu2",
+     "question": "What was the measurable outcome?",
+     "trigger": {
+      "missingKeyPoint": "kp5"
+     }
+    }
+   ],
+   "redFlags": [
+    "Caves in to keep the relationship",
+    "Talks only about 'we', never what 'I' did",
+    "No outcome"
+   ],
+   "rubric": {
+    "1": "Vague story, no ownership",
+    "3": "Clear story, some evidence, weak result",
+    "5": "Tight STAR, evidence-led, independence kept, measurable result and lesson"
+   },
+   "sources": [],
+   "status": "UNVERIFIED",
+   "unverified_reason": "Demo sample to exercise the app; interview advice not expert-reviewed",
+   "feedbackGuide": {
+    "strengthSignals": [
+     "Owns the action with \"I\", not \"we\"",
+     "Re-checks evidence before holding the rating",
+     "Gives a measurable result"
+    ],
+    "commonGaps": [
+     {
+      "keyPointId": "kp5",
+      "gap": "No outcome",
+      "improveTip": "End with a number: issues closed, days saved, or rating accepted by the committee."
+     }
+    ],
+    "rewriteExamples": [
+     {
+      "weak": "We kind of talked it through and it was fine.",
+      "improved": "I walked the business head through the three failed tests and the customer impact; he accepted the rating and the remediation plan within a week.",
+      "why": "Ownership, evidence and a concrete result."
+     }
+    ]
+   }
+  },
+  {
+   "id": "sample-comp-ins-pf",
+   "scenarioId": "sample-ins-comp",
+   "sector": "insurance",
+   "dept": "IA",
+   "level": [
+    "VP",
+    "Director"
+   ],
+   "category": "Auditing the second line",
+   "subcategory": "Premium financing",
+   "tags": [
+    "premium-financing",
+    "sales-conduct",
+    "training",
+    "insurance"
+   ],
+   "regulator_tags": [
+    "IA"
+   ],
+   "difficulty": 3,
+   "minutes": 4,
+   "type": "technical",
+   "question": "As Director of Internal Audit at a life insurer, how would you audit the sale of policies funded by premium financing?",
+   "keyPoints": [
+    {
+     "id": "kp1",
+     "point": "Ask whether premium financing is used; affordability covers upfront premium, all repayments over the tenor, and early repayment on demand (IA 2022)",
+     "keywords": [
+      "affordability",
+      "source of fund",
+      "repay",
+      "tenor",
+      "ask whether"
+     ],
+     "weight": 2
+    },
+    {
+     "id": "kp2",
+     "point": "Use the IA's Important Facts Statement - Premium Financing (IFS-PF)",
+     "keywords": [
+      "important facts",
+      "ifs",
+      "statement"
+     ],
+     "weight": 1
+    },
+    {
+     "id": "kp3",
+     "point": "Underwriting guards against over-leveraging",
+     "keywords": [
+      "over-leverag",
+      "leverage",
+      "underwriting"
+     ],
+     "weight": 1
+    },
+    {
+     "id": "kp4",
+     "point": "Review sales and training materials: balanced, no emphasis on leverage benefit, clear downside scenarios (IA Aug 2026)",
+     "keywords": [
+      "training",
+      "material",
+      "balanced",
+      "downside",
+      "scenario"
+     ],
+     "weight": 2
+    },
+    {
+     "id": "kp5",
+     "point": "Monitoring: MI, complaints, lapse/surrender patterns, intermediary oversight, thematic reviews",
+     "keywords": [
+      "mi",
+      "complaint",
+      "lapse",
+      "surrender",
+      "intermediar",
+      "thematic",
+      "monitor"
+     ],
+     "weight": 1
+    }
+   ],
+   "followUps": [
+    {
+     "id": "fu1",
+     "question": "A top broker says your new disclosure kills sales. How do you respond?",
+     "trigger": {
+      "always": true
+     }
+    },
+    {
+     "id": "fu2",
+     "question": "What would you look for in the marketing deck before it goes out?",
+     "trigger": {
+      "missingKeyPoint": "kp4"
+     }
+    },
+    {
+     "id": "fu3",
+     "question": "What MI would you put in front of the board each quarter?",
+     "trigger": {
+      "missingKeyPoint": "kp5"
+     }
+    }
+   ],
+   "redFlags": [
+    "Says compliance is the bank's problem because the bank lends",
+    "No view on intermediaries"
+   ],
+   "rubric": {
+    "1": "General compliance words",
+    "3": "Knows affordability and disclosure; weak on monitoring",
+    "5": "Precise on IA expectations, materials, underwriting, MI and intermediary oversight"
+   },
+   "sources": [
+    {
+     "title": "IA circular: supervisory standards on use of premium financing (1 Apr 2022), via HKMA BRDR",
+     "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20220401-6-EN/20220401-6-EN.pdf",
+     "accessed": "2026-11-26"
+    },
+    {
+     "title": "HKMA cover letter on IA circular: observations on premium financing (20 Aug 2026)",
+     "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20260818-1-EN/Circular%20issued%20by%20the%20IA%20on%20Premium%20Financing.pdf",
+     "accessed": "2026-11-26"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "unverified_reason": "Demo sample to exercise the app; interview advice not expert-reviewed"
+  },
+  {
+   "id": "sample-comp-annual-cra",
+   "scenarioId": "sample-ins-comp",
+   "sector": "both",
+   "dept": "IA",
+   "level": [
+    "VP",
+    "Director"
+   ],
+   "category": "Auditing the second line",
+   "subcategory": "Compliance risk assessment",
+   "tags": [
+    "annual-cycle",
+    "compliance-plan",
+    "risk-assessment"
+   ],
+   "difficulty": 2,
+   "minutes": 3,
+   "type": "technical",
+   "question": "How would you audit the compliance function's annual compliance risk assessment and monitoring plan?",
+   "keyPoints": [
+    {
+     "id": "kp1",
+     "point": "Regulatory obligations inventory mapped to businesses and owners",
+     "keywords": [
+      "obligation",
+      "inventory",
+      "register",
+      "mapping",
+      "owner"
+     ],
+     "weight": 2
+    },
+    {
+     "id": "kp2",
+     "point": "Inherent risk x control effectiveness = residual risk, with clear scales",
+     "keywords": [
+      "inherent",
+      "residual",
+      "control effectiveness",
+      "rating"
+     ],
+     "weight": 2
+    },
+    {
+     "id": "kp3",
+     "point": "Plan prioritises high residual risk; testing methods and frequency",
+     "keywords": [
+      "prioriti",
+      "testing",
+      "monitoring plan",
+      "frequency"
+     ],
+     "weight": 1
+    },
+    {
+     "id": "kp4",
+     "point": "Inputs: new rules, regulator findings, complaints, incidents, audit issues",
+     "keywords": [
+      "new rule",
+      "regulator",
+      "complaint",
+      "incident",
+      "audit"
+     ],
+     "weight": 1
+    },
+    {
+     "id": "kp5",
+     "point": "Report to board/committee, track actions, refresh during the year",
+     "keywords": [
+      "board",
+      "committee",
+      "track",
+      "refresh",
+      "quarterly"
+     ],
+     "weight": 1
+    }
+   ],
+   "followUps": [
+    {
+     "id": "fu1",
+     "question": "Your plan has more high risks than testers. What do you do?",
+     "trigger": {
+      "always": true
+     }
+    },
+    {
+     "id": "fu2",
+     "question": "How do you know your control ratings are not just self-assessed optimism?",
+     "trigger": {
+      "missingKeyPoint": "kp2"
+     }
+    }
+   ],
+   "redFlags": [
+    "Copies last year's plan",
+    "No link from risk to testing"
+   ],
+   "rubric": {
+    "1": "No method",
+    "3": "Method present, weak prioritisation",
+    "5": "Clear method, prioritised plan, governance and refresh"
+   },
+   "sources": [],
+   "status": "UNVERIFIED",
+   "unverified_reason": "Demo sample to exercise the app; interview advice not expert-reviewed"
+  },
+  {
+   "id": "sample-risk-opres",
+   "scenarioId": "sample-bank-risk",
+   "sector": "bank",
+   "dept": "IA",
+   "level": [
+    "Director",
+    "MD"
+   ],
+   "category": "Auditing risk & capital",
+   "subcategory": "Operational resilience",
+   "tags": [
+    "operational-resilience",
+    "OR-2",
+    "third-party",
+    "BCP"
+   ],
+   "regulator_tags": [
+    "HKMA"
+   ],
+   "difficulty": 3,
+   "minutes": 4,
+   "type": "technical",
+   "question": "The OR-2 deadline has passed. As the auditor, how would you test that operational resilience is now truly 'business as usual'?",
+   "keyPoints": [
+    {
+     "id": "kp1",
+     "point": "Tone from the top; move from project team to BAU ownership",
+     "keywords": [
+      "tone",
+      "board",
+      "senior management",
+      "bau",
+      "business as usual",
+      "ownership"
+     ],
+     "weight": 1
+    },
+    {
+     "id": "kp2",
+     "point": "Regularly review critical operations, tolerances for disruption and severe but plausible scenarios",
+     "keywords": [
+      "critical operation",
+      "tolerance",
+      "severe but plausible",
+      "scenario"
+     ],
+     "weight": 2
+    },
+    {
+     "id": "kp3",
+     "point": "Refine mapping (granularity, automation) and scenario testing",
+     "keywords": [
+      "mapping",
+      "scenario testing",
+      "automat",
+      "granular"
+     ],
+     "weight": 2
+    },
+    {
+     "id": "kp4",
+     "point": "Third-party dependency, ICT/cyber and BCP integrated",
+     "keywords": [
+      "third party",
+      "third-party",
+      "vendor",
+      "cyber",
+      "bcp",
+      "ict"
+     ],
+     "weight": 1
+    },
+    {
+     "id": "kp5",
+     "point": "MI to the board: breaches of tolerance, test results, remediation",
+     "keywords": [
+      "mi",
+      "report",
+      "board",
+      "remediation",
+      "kri"
+     ],
+     "weight": 1
+    }
+   ],
+   "followUps": [
+    {
+     "id": "fu1",
+     "question": "A key cloud vendor has an outage. Walk me through the first four hours.",
+     "trigger": {
+      "always": true
+     }
+    },
+    {
+     "id": "fu2",
+     "question": "How often would you revisit tolerances for disruption, and what would make you tighten one?",
+     "trigger": {
+      "missingKeyPoint": "kp2"
+     }
+    }
+   ],
+   "redFlags": [
+    "Thinks resilience = BCP only",
+    "No mention of third parties"
+   ],
+   "rubric": {
+    "1": "BCP talk only",
+    "3": "Knows the building blocks; little on sustaining",
+    "5": "BAU model, parameters review, mapping/testing uplift, third parties, board MI"
+   },
+   "sources": [
+    {
+     "title": "HKMA: Operational Resilience: Sustaining and Uplifting (1 Jun 2026)",
+     "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20260529-5-EN/20260529-5-EN.pdf",
+     "accessed": "2026-11-26"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "unverified_reason": "Demo sample to exercise the app; interview advice not expert-reviewed"
+  },
+  {
+   "id": "sample-risk-credit-conc",
+   "scenarioId": "sample-bank-risk",
+   "sector": "bank",
+   "dept": "IA",
+   "level": [
+    "VP",
+    "Director"
+   ],
+   "category": "Auditing risk & capital",
+   "subcategory": "Concentration",
+   "tags": [
+    "credit-risk",
+    "concentration",
+    "stress-testing"
+   ],
+   "difficulty": 2,
+   "minutes": 3,
+   "type": "case",
+   "question": "Collateral values in one sector have fallen sharply. How would you audit the way the bank identifies and manages credit concentration risk?",
+   "keyPoints": [
+    {
+     "id": "kp1",
+     "point": "Size exposures: sector, single name, connected groups, collateral type",
+     "keywords": [
+      "exposure",
+      "single name",
+      "connected",
+      "sector",
+      "collateral"
+     ],
+     "weight": 2
+    },
+    {
+     "id": "kp2",
+     "point": "Stress test LTV, DSCR, refinancing risk; identify watch-list names",
+     "keywords": [
+      "stress",
+      "ltv",
+      "dscr",
+      "refinanc",
+      "watch"
+     ],
+     "weight": 2
+    },
+    {
+     "id": "kp3",
+     "point": "Actions: limits, early engagement, restructuring, provisions",
+     "keywords": [
+      "limit",
+      "restructur",
+      "provision",
+      "ecl",
+      "engage"
+     ],
+     "weight": 1
+    },
+    {
+     "id": "kp4",
+     "point": "Governance: risk appetite, escalation to credit committee and board",
+     "keywords": [
+      "appetite",
+      "committee",
+      "board",
+      "escalat"
+     ],
+     "weight": 1
+    }
+   ],
+   "followUps": [
+    {
+     "id": "fu1",
+     "question": "The business says the clients are strong and wants to keep lending. How do you push back?",
+     "trigger": {
+      "always": true
+     }
+    },
+    {
+     "id": "fu2",
+     "question": "Which numbers would you show the board on one page?",
+     "trigger": {
+      "missingKeyPoint": "kp4"
+     }
+    }
+   ],
+   "redFlags": [
+    "No numbers or thresholds",
+    "Only talks about collateral, not cash flow"
+   ],
+   "rubric": {
+    "1": "Generic",
+    "3": "Sizing and stress, weak actions",
+    "5": "Sizing, stress, actions, appetite and governance"
+   },
+   "sources": [],
+   "status": "UNVERIFIED",
+   "unverified_reason": "Demo sample to exercise the app; interview advice not expert-reviewed"
+  },
+  {
+   "id": "sample-risk-liquidity",
+   "sector": "bank",
+   "dept": "IA",
+   "level": [
+    "Director",
+    "MD"
+   ],
+   "category": "Auditing risk & capital",
+   "subcategory": "Stress testing",
+   "tags": [
+    "liquidity",
+    "market-risk",
+    "stress-testing"
+   ],
+   "difficulty": 3,
+   "minutes": 3,
+   "type": "technical",
+   "question": "How would you audit the assumptions in the bank's liquidity stress test?",
+   "keyPoints": [
+    {
+     "id": "kp1",
+     "point": "Deposit run-off by segment and channel (digital speed)",
+     "keywords": [
+      "run-off",
+      "outflow",
+      "deposit",
+      "digital"
+     ],
+     "weight": 2
+    },
+    {
+     "id": "kp2",
+     "point": "Liquidity value of HQLA and collateral haircuts under stress",
+     "keywords": [
+      "hqla",
+      "haircut",
+      "collateral",
+      "buffer"
+     ],
+     "weight": 1
+    },
+    {
+     "id": "kp3",
+     "point": "Back-testing against real events and peers",
+     "keywords": [
+      "back-test",
+      "backtest",
+      "historical",
+      "peer"
+     ],
+     "weight": 1
+    },
+    {
+     "id": "kp4",
+     "point": "Governance: independent validation, board-approved appetite, contingency funding plan",
+     "keywords": [
+      "validation",
+      "appetite",
+      "contingency funding",
+      "cfp"
+     ],
+     "weight": 2
+    }
+   ],
+   "followUps": [
+    {
+     "id": "fu1",
+     "question": "Recent bank failures showed very fast outflows. How would that change your assumptions?",
+     "trigger": {
+      "always": true
+     }
+    }
+   ],
+   "redFlags": [
+    "Accepts model outputs without challenge"
+   ],
+   "rubric": {
+    "1": "No challenge",
+    "3": "Some assumptions challenged",
+    "5": "Structured challenge with evidence and governance"
+   },
+   "sources": [],
+   "status": "UNVERIFIED",
+   "unverified_reason": "Demo sample to exercise the app; interview advice not expert-reviewed"
+  },
+  {
+   "id": "sample-aml-sanctions",
+   "scenarioId": "sample-bank-aml",
+   "sector": "both",
+   "dept": "IA",
+   "level": [
+    "VP",
+    "Director"
+   ],
+   "category": "Auditing the second line",
+   "subcategory": "Sanctions screening",
+   "tags": [
+    "aml",
+    "sanctions",
+    "screening",
+    "backlog"
+   ],
+   "difficulty": 2,
+   "minutes": 3,
+   "type": "case",
+   "question": "You find a large backlog of sanctions screening alerts during an audit. What do you test and how do you rate it?",
+   "keyPoints": [
+    {
+     "id": "kp1",
+     "point": "Triage by risk: true-match likelihood, payment vs customer screening, ageing",
+     "keywords": [
+      "triage",
+      "risk-based",
+      "ageing",
+      "priorit"
+     ],
+     "weight": 2
+    },
+    {
+     "id": "kp2",
+     "point": "Contain: extra resources, clear SLAs, quality checks",
+     "keywords": [
+      "resource",
+      "sla",
+      "quality",
+      "qa"
+     ],
+     "weight": 1
+    },
+    {
+     "id": "kp3",
+     "point": "Root cause: list changes, fuzzy-matching thresholds, data quality",
+     "keywords": [
+      "root cause",
+      "threshold",
+      "tuning",
+      "data quality",
+      "fuzzy"
+     ],
+     "weight": 2
+    },
+    {
+     "id": "kp4",
+     "point": "Tell senior management early; consider regulatory notification",
+     "keywords": [
+      "escalat",
+      "senior management",
+      "regulator",
+      "notify"
+     ],
+     "weight": 1
+    }
+   ],
+   "followUps": [
+    {
+     "id": "fu1",
+     "question": "Would you change the matching thresholds to cut alerts? What evidence would you need?",
+     "trigger": {
+      "anyKeyword": [
+       "threshold",
+       "tuning"
+      ]
+     }
+    },
+    {
+     "id": "fu2",
+     "question": "When would you tell the regulator?",
+     "trigger": {
+      "missingKeyPoint": "kp4"
+     }
+    }
+   ],
+   "redFlags": [
+    "Bulk-closes alerts to clear the backlog"
+   ],
+   "rubric": {
+    "1": "Bulk-close or no plan",
+    "3": "Triage and resource, weak root cause",
+    "5": "Triage, contain, fix root cause, escalate with judgement"
+   },
+   "sources": [],
+   "status": "UNVERIFIED",
+   "unverified_reason": "Demo sample to exercise the app; interview advice not expert-reviewed"
+  },
+  {
+   "id": "sample-conduct-genai",
+   "sector": "bank",
+   "dept": "IA",
+   "level": [
+    "VP",
+    "Director",
+    "MD"
+   ],
+   "category": "Auditing the second line",
+   "subcategory": "GenAI",
+   "tags": [
+    "genai",
+    "conduct",
+    "consumer-protection",
+    "hot-topic"
+   ],
+   "regulator_tags": [
+    "HKMA"
+   ],
+   "difficulty": 2,
+   "minutes": 3,
+   "type": "technical",
+   "question": "The bank is launching a customer-facing GenAI assistant. What would your pre-implementation audit review cover?",
+   "keyPoints": [
+    {
+     "id": "kp1",
+     "point": "Governance and accountability: board/senior management oversight, defined scope",
+     "keywords": [
+      "governance",
+      "accountab",
+      "board",
+      "scope"
+     ],
+     "weight": 1
+    },
+    {
+     "id": "kp2",
+     "point": "Human-in-the-loop on outputs; testing for accuracy and hallucination",
+     "keywords": [
+      "human-in-the-loop",
+      "human in the loop",
+      "hallucinat",
+      "accuracy",
+      "validation"
+     ],
+     "weight": 2
+    },
+    {
+     "id": "kp3",
+     "point": "Fairness: no unfair bias; option to opt out and ask for a human, where practicable",
+     "keywords": [
+      "fair",
+      "bias",
+      "opt out",
+      "opt-out",
+      "human"
+     ],
+     "weight": 2
+    },
+    {
+     "id": "kp4",
+     "point": "Transparency: tell customers it is GenAI; data privacy and protection",
+     "keywords": [
+      "disclos",
+      "transparen",
+      "privacy",
+      "personal data"
+     ],
+     "weight": 1
+    }
+   ],
+   "followUps": [
+    {
+     "id": "fu1",
+     "question": "The assistant gives a customer a wrong fee figure. What happens next?",
+     "trigger": {
+      "always": true
+     }
+    },
+    {
+     "id": "fu2",
+     "question": "Can a customer refuse to use it?",
+     "trigger": {
+      "missingKeyPoint": "kp3"
+     }
+    }
+   ],
+   "redFlags": [
+    "Only talks about tech, not customer outcomes"
+   ],
+   "rubric": {
+    "1": "Tech-only",
+    "3": "Some controls, misses fairness or disclosure",
+    "5": "Covers the four HKMA areas with practical tests"
+   },
+   "sources": [
+    {
+     "title": "HKMA circular: Consumer Protection in respect of Use of Generative AI (19 Aug 2024)",
+     "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20241107-1-EN/20241107-1-EN.pdf",
+     "accessed": "2026-11-26"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "unverified_reason": "Demo sample to exercise the app; interview advice not expert-reviewed"
+  },
+  {
+   "id": "sample-ins-rbc-hkfrs17",
+   "scenarioId": "sample-ins-comp",
+   "sector": "insurance",
+   "dept": "IA",
+   "level": [
+    "Director",
+    "MD"
+   ],
+   "category": "Auditing finance & reporting",
+   "subcategory": "RBC and HKFRS 17",
+   "tags": [
+    "RBC",
+    "HKFRS-17",
+    "capital",
+    "insurance"
+   ],
+   "regulator_tags": [
+    "IA"
+   ],
+   "difficulty": 3,
+   "minutes": 4,
+   "type": "technical",
+   "question": "HKFRS 17 and the Hong Kong RBC regime are both live. Which areas would you put in the insurer's audit plan first, and why?",
+   "keyPoints": [
+    {
+     "id": "kp1",
+     "point": "Dates: HKFRS 17 for periods from 1 Jan 2023; RBC regime from 1 Jul 2024",
+     "keywords": [
+      "2023",
+      "2024",
+      "effective",
+      "commenc"
+     ],
+     "weight": 1
+    },
+    {
+     "id": "kp2",
+     "point": "HKFRS 17 judgement areas: contractual service margin, assumptions, data and models",
+     "keywords": [
+      "contractual service margin",
+      "csm",
+      "assumption",
+      "model",
+      "actuarial"
+     ],
+     "weight": 2
+    },
+    {
+     "id": "kp3",
+     "point": "RBC: capital adequacy, risk sensitivity, governance of new reporting",
+     "keywords": [
+      "capital",
+      "solvency",
+      "risk-based",
+      "reporting"
+     ],
+     "weight": 2
+    },
+    {
+     "id": "kp4",
+     "point": "Controls over data lineage between actuarial, finance and risk",
+     "keywords": [
+      "data",
+      "lineage",
+      "reconcil",
+      "control"
+     ],
+     "weight": 1
+    }
+   ],
+   "followUps": [
+    {
+     "id": "fu1",
+     "question": "Finance and actuarial disagree on an assumption change. How do you get to an answer?",
+     "trigger": {
+      "always": true
+     }
+    }
+   ],
+   "redFlags": [
+    "Mixes up the accounting standard and the capital regime"
+   ],
+   "rubric": {
+    "1": "Confused",
+    "3": "Correct basics",
+    "5": "Clear on both, practical risks, data and governance"
+   },
+   "sources": [
+    {
+     "title": "HKICPA: HKFRS 17 Insurance Contracts",
+     "url": "https://www.hkicpa.org.hk/en/Standards-setting/Standards/New-and-major-standards/New-and-Major-Standards/HKFRS-17-Insurance-Contracts",
+     "accessed": "2026-11-26"
+    },
+    {
+     "title": "HKSAR Gov press release: RBC regime commencement 1 July 2024 (3 May 2024)",
+     "url": "https://www.info.gov.hk/gia/general/202405/03/P2024050300187.htm",
+     "accessed": "2026-11-26"
+    }
+   ],
+   "status": "UNVERIFIED",
+   "unverified_reason": "Demo sample to exercise the app; interview advice not expert-reviewed"
+  },
+  {
+   "id": "sample-lead-why",
+   "scenarioId": "sample-mixed-lead",
+   "sector": "both",
+   "dept": "IA",
+   "level": [
+    "VP",
+    "Director",
+    "MD"
+   ],
+   "category": "Leadership",
+   "subcategory": "Why this role",
+   "tags": [
+    "motivation",
+    "career",
+    "leadership"
+   ],
+   "difficulty": 1,
+   "minutes": 2,
+   "type": "motivation",
+   "question": "Why this move, and why are you ready for a bigger role now?",
+   "keyPoints": [
+    {
+     "id": "kp1",
+     "point": "Specific reason linked to the firm's scale or platform (no flattery)",
+     "keywords": [
+      "scale",
+      "platform",
+      "global",
+      "regional",
+      "franchise"
+     ],
+     "weight": 1
+    },
+    {
+     "id": "kp2",
+     "point": "Evidence you already operate at the next level (team size, scope, board exposure)",
+     "keywords": [
+      "team",
+      "scope",
+      "board",
+      "committee",
+      "led"
+     ],
+     "weight": 2
+    },
+    {
+     "id": "kp3",
+     "point": "What you will deliver in the first 90 days",
+     "keywords": [
+      "90 days",
+      "first",
+      "deliver",
+      "priorit"
+     ],
+     "weight": 1
+    }
+   ],
+   "followUps": [
+    {
+     "id": "fu1",
+     "question": "What would your current boss say is your biggest development area?",
+     "trigger": {
+      "always": true
+     }
+    }
+   ],
+   "redFlags": [
+    "Talks about money or escaping the current job"
+   ],
+   "rubric": {
+    "1": "Generic",
+    "3": "Some evidence",
+    "5": "Specific, evidence-backed, forward-looking"
+   },
+   "sources": [],
+   "status": "UNVERIFIED",
+   "unverified_reason": "Demo sample to exercise the app; interview advice not expert-reviewed"
+  },
+  {
+   "id": "sample-lead-crossborder",
+   "scenarioId": "sample-mixed-lead",
+   "sector": "both",
+   "dept": "IA",
+   "level": [
+    "Director",
+    "MD"
+   ],
+   "category": "Leadership",
+   "subcategory": "Cross-border teams",
+   "tags": [
+    "leadership",
+    "cross-border",
+    "culture",
+    "behavioural"
+   ],
+   "difficulty": 2,
+   "minutes": 3,
+   "type": "leadership",
+   "question": "Tell me how you have led a team across Hong Kong and other locations with different ways of working.",
+   "starHint": "S: team, locations, the friction. T: what you owned. A: rhythms, standards, people moves. R: measurable improvement.",
+   "keyPoints": [
+    {
+     "id": "kp1",
+     "point": "Clear common standards and methodology",
+     "keywords": [
+      "standard",
+      "methodology",
+      "consistent",
+      "framework"
+     ],
+     "weight": 1
+    },
+    {
+     "id": "kp2",
+     "point": "Communication rhythm across locations and languages",
+     "keywords": [
+      "rhythm",
+      "weekly",
+      "communication",
+      "language",
+      "time zone"
+     ],
+     "weight": 1
+    },
+    {
+     "id": "kp3",
+     "point": "Develop people; succession",
+     "keywords": [
+      "develop",
+      "coach",
+      "succession",
+      "promot"
+     ],
+     "weight": 1
+    },
+    {
+     "id": "kp4",
+     "point": "Measurable result",
+     "keywords": [
+      "result",
+      "%",
+      "reduced",
+      "improved",
+      "delivered"
+     ],
+     "weight": 2
+    }
+   ],
+   "followUps": [
+    {
+     "id": "fu1",
+     "question": "Tell me about someone you had to move out of the team.",
+     "trigger": {
+      "always": true
+     }
+    }
+   ],
+   "redFlags": [
+    "No people examples"
+   ],
+   "rubric": {
+    "1": "Vague",
+    "3": "Some actions",
+    "5": "Concrete STAR with numbers and people development"
+   },
+   "sources": [],
+   "status": "UNVERIFIED",
+   "unverified_reason": "Demo sample to exercise the app; interview advice not expert-reviewed"
+  }
+ ]
+}

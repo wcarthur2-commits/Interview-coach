@@ -1,0 +1,160 @@
+{
+ "updated": "2026-11-27",
+ "sample": true,
+ "topics": [
+  {
+   "id": "ht-pf-ia-2026",
+   "title": "IA: observations on premium financing business",
+   "summary": "The IA reminded insurers about premium-financed business. It expects insurers to review sales and training materials, keep them balanced without stressing the leverage benefit, and clearly disclose potential significant losses and key downside risks. HKMA forwarded it to banks on 20 Aug 2026.",
+   "date": "2026-08-20",
+   "sector": "both",
+   "tags": [
+    "premium-financing",
+    "insurance",
+    "conduct"
+   ],
+   "sources": [
+    {
+     "title": "HKMA cover letter on IA circular: observations on premium financing (20 Aug 2026)",
+     "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20260818-1-EN/Circular%20issued%20by%20the%20IA%20on%20Premium%20Financing.pdf",
+     "accessed": "2026-11-26"
+    }
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "ht-pf-hkma-2025",
+   "title": "HKMA: premium financing review findings",
+   "summary": "HKMA shared findings on handling customers in financial distress, and expected standards: financing shown as a separate option and not bundled, balanced risk disclosure, and tenors that fit long-term policies. Applies to new facilities from 1 Jan 2026.",
+   "date": "2025-11-17",
+   "sector": "bank",
+   "tags": [
+    "premium-financing",
+    "conduct",
+    "disclosure"
+   ],
+   "sources": [
+    {
+     "title": "HKMA circular: Observations from Review on Premium Financing Activities (17 Nov 2025)",
+     "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20251117-1-EN/20251117-1-EN.pdf",
+     "accessed": "2026-11-26"
+    }
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "ht-or2-bau",
+   "title": "Operational resilience is now business as usual",
+   "summary": "HKMA says all AIs achieved operational resilience by end-May 2026 under SPM OR-2. Focus now: tone from the top, regular review of critical operations, tolerances and scenarios, and better mapping and scenario testing.",
+   "date": "2026-06-01",
+   "sector": "bank",
+   "tags": [
+    "operational-resilience",
+    "OR-2"
+   ],
+   "sources": [
+    {
+     "title": "HKMA: Operational Resilience: Sustaining and Uplifting (1 Jun 2026)",
+     "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20260529-5-EN/20260529-5-EN.pdf",
+     "accessed": "2026-11-26"
+    }
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "ht-iia-gias",
+   "title": "IIA Global Internal Audit Standards in force",
+   "summary": "The IIA's Global Internal Audit Standards became effective on 9 January 2025; internal audit functions are expected to conform from then.",
+   "date": "2025-01-09",
+   "sector": "both",
+   "tags": [
+    "internal-audit",
+    "IIA"
+   ],
+   "sources": [
+    {
+     "title": "The IIA: Global Internal Audit Standards effective 9 Jan 2025 (press release)",
+     "url": "https://www.theiia.org/en/content/communications/press-releases/2025/january/the-iia-celebrates-the-effective-date-of-the-global-internal-audit-standards/",
+     "accessed": "2026-11-26"
+    }
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "ht-rbc",
+   "title": "Hong Kong insurance RBC regime",
+   "summary": "The risk-based capital regime under the Insurance (Amendment) Ordinance 2023 came into operation on 1 July 2024.",
+   "date": "2024-07-01",
+   "sector": "insurance",
+   "tags": [
+    "RBC",
+    "capital"
+   ],
+   "sources": [
+    {
+     "title": "HKSAR Gov press release: RBC regime commencement 1 July 2024 (3 May 2024)",
+     "url": "https://www.info.gov.hk/gia/general/202405/03/P2024050300187.htm",
+     "accessed": "2026-11-26"
+    }
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "ht-hkfrs17",
+   "title": "HKFRS 17 Insurance Contracts",
+   "summary": "HKFRS 17 applies to annual reporting periods beginning on or after 1 January 2023.",
+   "date": "2023-01-01",
+   "sector": "insurance",
+   "tags": [
+    "HKFRS-17",
+    "accounting"
+   ],
+   "sources": [
+    {
+     "title": "HKICPA: HKFRS 17 Insurance Contracts",
+     "url": "https://www.hkicpa.org.hk/en/Standards-setting/Standards/New-and-major-standards/New-and-Major-Standards/HKFRS-17-Insurance-Contracts",
+     "accessed": "2026-11-26"
+    }
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "ht-stablecoin",
+   "title": "Stablecoin issuer regime",
+   "summary": "HKMA's regulatory regime for stablecoin issuers under the Stablecoins Ordinance took effect on 1 August 2025.",
+   "date": "2025-08-01",
+   "sector": "bank",
+   "tags": [
+    "stablecoin",
+    "digital-assets"
+   ],
+   "sources": [
+    {
+     "title": "HKMA press release: Implementation of regulatory regime for stablecoin issuers (29 Jul 2025)",
+     "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2025/07/20250729-4/",
+     "accessed": "2026-11-26"
+    }
+   ],
+   "status": "verified"
+  },
+  {
+   "id": "ht-genai",
+   "title": "HKMA: GenAI consumer protection",
+   "summary": "HKMA extended its 2019 BDAI principles to customer-facing GenAI: governance and accountability, fairness (incl. opt-out and human intervention where practicable), transparency and disclosure, and data privacy. Human-in-the-loop is expected.",
+   "date": "2024-08-19",
+   "sector": "bank",
+   "tags": [
+    "genai",
+    "consumer-protection"
+   ],
+   "sources": [
+    {
+     "title": "HKMA circular: Consumer Protection in respect of Use of Generative AI (19 Aug 2024)",
+     "url": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20241107-1-EN/20241107-1-EN.pdf",
+     "accessed": "2026-11-26"
+    }
+   ],
+   "status": "verified"
+  }
+ ]
+}
