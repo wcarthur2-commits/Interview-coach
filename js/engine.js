@@ -88,15 +88,18 @@ function countList(text, list) {
 export function fillerCounts(text) { const out = []; for (const [k, re] of FILLERS) { const n = (String(text || '').match(re) || []).length; if (n) out.push([k, n]); } return out; }
 
 // ans: {text, ms, mode:'speech'|'dictation'|'typed'|'record', gaps:[ms...]}
+export const isSpoken = (ans) => !!ans && ans.mode === 'speech' && (ans.srEvents > 0 || (ans.ms > 0 && Array.isArray(ans.gaps)));
 export function fluency(ans) {
   const w = words(ans.text);
-  const spoken = ans.mode !== 'typed';
+  // Fluency only exists for answers that came from speech recognition (recognizer events + timing).
+  // Typed, pasted or keyboard-dictated text has no reliable timing: no WPM, pauses, fillers or score.
+  const spoken = isSpoken(ans);
   const min = Math.max(ans.ms || 0, 1) / 60000;
   const wpm = w && spoken && ans.ms > 4000 ? Math.round(w / min) : null;
-  const fil = fillerCounts(ans.text);
+  const fil = spoken ? fillerCounts(ans.text) : [];
   const fillerN = fil.reduce((a, [, n]) => a + n, 0);
   const per100 = w ? (100 * fillerN) / w : 0;
-  const pauses = (ans.gaps || []).filter((g) => g >= 3000).length;
+  const pauses = spoken ? (ans.gaps || []).filter((g) => g >= 3000).length : 0;
   let score = null;
   if (spoken && w >= 5) {
     score = 100;
@@ -148,7 +151,8 @@ export function scoreItem(item) {
   const final = item.selfScore ? item.selfScore * 20 : auto100;
   const agg = fl.reduce((a, f) => ({ words: a.words + f.words, fillerN: a.fillerN + f.fillerN, pauses: a.pauses + f.pauses }), { words: 0, fillerN: 0, pauses: 0 });
   const wpms = fl.filter((f) => f.wpm != null).map((f) => f.wpm);
-  return { auto, hits, structure: st, wording: wd, fluency: { score: flScore, ...agg, wpm: wpms.length ? Math.round(wpms.reduce((a, b) => a + b, 0) / wpms.length) : null, fillers: mergeCounts(fl.map((f) => f.fillers)) }, auto100, final, suggested: Math.max(1, Math.min(5, Math.round(st.coverage / 20) || 1)) };
+  const weights = flScore != null ? 'structure 50% · word choice 25% · fluency 25%' : 'structure 67% · word choice 33% (no spoken data, fluency left out)';
+  return { weights, auto, hits, structure: st, wording: wd, fluency: { score: flScore, ...agg, wpm: wpms.length ? Math.round(wpms.reduce((a, b) => a + b, 0) / wpms.length) : null, fillers: mergeCounts(fl.map((f) => f.fillers)) }, auto100, final, suggested: Math.max(1, Math.min(5, Math.round(st.coverage / 20) || 1)) };
 }
 function mergeCounts(lists) { const m = {}; for (const l of lists) for (const [k, n] of l) m[k] = (m[k] || 0) + n; return Object.entries(m).sort((a, b) => b[1] - a[1]); }
 // Detect keyboard dictation: most text arrived in multi-character chunks. Heuristic, untested on iOS.

@@ -1,12 +1,12 @@
 // Mock interview (rule-based follow-ups) and feedback.
-import { h, icon, btn, ring, bar, reveal, toast, sheet, closeSheets, fmtTime } from './ui.js?v=v2-202611270059';
-import { t, lang } from './i18n.js?v=v2-202611270059';
-import { C } from './content.js?v=v2-202611270059';
-import { ST, save, review, markDay, audioPut, audioGet, dueIds, deleteRecording } from './store.js?v=v2-202611270059';
-import * as GR from './grading.js?v=v2-202611270059';
-import { caps, speak, stopSpeaking, createRecognizer, startRecorder, unlockTTS } from './voice.js?v=v2-202611270059';
-import * as E from './engine.js?v=v2-202611270059';
-import { header, statusBadge, sourcesList, rubricView, modelAnswerView, SECTOR_ICON, go } from './screens.js?v=v2-202611270059';
+import { h, icon, btn, ring, bar, reveal, toast, sheet, closeSheets, fmtTime } from './ui.js?v=v2-202611270103';
+import { t, lang } from './i18n.js?v=v2-202611270103';
+import { C } from './content.js?v=v2-202611270103';
+import { ST, save, review, markDay, audioPut, audioGet, dueIds, deleteRecording } from './store.js?v=v2-202611270103';
+import * as GR from './grading.js?v=v2-202611270103';
+import { caps, speak, stopSpeaking, createRecognizer, startRecorder, unlockTTS } from './voice.js?v=v2-202611270103';
+import * as E from './engine.js?v=v2-202611270103';
+import { header, statusBadge, sourcesList, rubricView, modelAnswerView, SECTOR_ICON, go } from './screens.js?v=v2-202611270103';
 
 const L = (zh, en) => (lang() === 'zh' ? zh : en);
 let S = null; // live session
@@ -56,7 +56,7 @@ export function renderInterview(v) {
   if (cp.sr) {
     recog = createRecognizer({
       lang: ST.settings.voice && /en-GB/.test(ST.settings.voice) ? 'en-GB' : 'en-US',
-      onText: (fin, inter) => { ta.value = fin; lastLen = fin.length; interim.textContent = inter; A.srUsed = true; },
+      onText: (fin, inter) => { ta.value = fin; lastLen = fin.length; interim.textContent = inter; A.srUsed = true; A.srEvents = (A.srEvents || 0) + 1; },
       onError: (code) => { setMic(false); srBroken = true; paintMode(); toast(code === 'not-allowed' || code === 'service-not-allowed' ? t('micDenied') : t('srFail')); },
       onState: (on) => setMic(on),
     });
@@ -149,13 +149,13 @@ export function renderInterview(v) {
     if (!skip && !text) { toast(L('未有答案。可以講、打字，或者撳「跳過」。', 'No answer yet. Speak, type, or tap Skip.')); return; }
     const now = performance.now();
     let ms, gaps, amode;
-    if (srStats && srStats.ms) { ms = srStats.ms; gaps = srStats.gaps; amode = 'speech'; }
+    if (srStats && srStats.ms && A.srEvents > 0) { ms = srStats.ms; gaps = srStats.gaps; amode = 'speech'; }
     else {
       amode = E.inputMode(A.chunks);
       ms = A.firstInput ? now - A.firstInput : 0;
       gaps = A.inputTimes.slice(1).map((x, i) => x - A.inputTimes[i]);
     }
-    const ans = { text: skip ? '' : text, ms: Math.round(ms), gaps: gaps.map(Math.round), mode: amode, kind: S.prompt.kind, fuId: S.prompt.fuId || null, prompt: S.prompt.text, skipped: !!skip };
+    const ans = { text: skip ? '' : text, ms: Math.round(ms), gaps: gaps.map(Math.round), mode: amode, srEvents: amode === 'speech' ? A.srEvents : 0, kind: S.prompt.kind, fuId: S.prompt.fuId || null, prompt: S.prompt.text, skipped: !!skip };
     // the follow-up decision and speech must stay synchronous inside this tap (iOS speech rule)
     let next = null;
     if (!skip && item.asked.length < S.maxFU) {
@@ -213,7 +213,7 @@ export function renderFeedback(v, id) {
   const fillers = ok.reduce((a, x) => a + x.r.fluency.fillerN, 0), pauses = ok.reduce((a, x) => a + x.r.fluency.pauses, 0);
   const gauge = (ic, label, val, line, color) => h('div', { class: 'gauge' }, ring(val == null ? 0 : val, 64, val == null ? 'n/a' : String(val), color), h('b', null, icon(ic, 14), ' ', label), h('small', null, line));
   v.replaceChildren(header(t('feedback'), { backIcon: 'home', onBack: () => go('#/home') }),
-    h('div', { class: 'fb-top' }, ring(sess.score, 108, String(sess.score), 'var(--acc)'), h('div', null, h('b', { class: 'big' }, t('overall')), h('small', null, `${sess.items.length} ${t('perQ')} · ${new Date(sess.at).toLocaleString()}`), reveal(L('分數點計？', 'How is this scored?'), h('p', null, t('aboutScore'), ' ', L('流暢度只計講嘅答案；打字答案顯示 n/a。語音轉文字通常會刪走 um/uh，所以口頭禪數字可能偏低。', 'Fluency only counts spoken answers; typed answers show n/a. Speech-to-text often drops um/uh, so filler counts may be low.')), false, 'info'))),
+    h('div', { class: 'fb-top' }, ring(sess.score, 108, String(sess.score), 'var(--acc)'), h('div', null, h('b', { class: 'big' }, t('overall')), h('small', null, `${sess.items.length} ${t('perQ')} · ${new Date(sess.at).toLocaleString()}`), h('small', { class: 'wts' }, fl == null ? L('冇語音數據：總分 = 結構 67% + 用詞 33%（唔計流暢度）', 'No spoken data: overall = structure 67% + word choice 33% (fluency left out)') : L('總分 = 結構 50% + 用詞 25% + 流暢度 25%', 'Overall = structure 50% + word choice 25% + fluency 25%')), reveal(L('分數點計？', 'How is this scored?'), h('p', null, t('aboutScore'), ' ', L('流暢度只計講嘅答案；打字答案顯示 n/a。語音轉文字通常會刪走 um/uh，所以口頭禪數字可能偏低。', 'Fluency only counts spoken answers; typed answers show n/a. Speech-to-text often drops um/uh, so filler counts may be low.')), false, 'info'))),
     h('div', { class: 'btn-row' }, readBtn(() => [`Overall score ${sess.score}.`, fl != null ? `Fluency ${fl}.` : 'Fluency not measured for typed answers.', `Structure ${stc}.`, `Word choice ${wd}.`].join(' '), L('讀出總結', 'Read summary')),
       readBtn(() => [`Overall score ${sess.score}.`, ...scored.map(itemSpeech)].join(' '), L('讀出全部反饋', 'Read all feedback')), h('button', { type: 'button', class: 'btn sm', onclick: () => stopSpeaking() }, icon('stop', 14), ' ', L('停', 'Stop'))),
     h('div', { class: 'gauges' },
@@ -243,7 +243,7 @@ function itemCard(sess, { it, q, r }, i, v, id) {
           tips.map((g) => h('p', { class: 'gap-tip', lang: 'en' }, icon('bolt', 14), ' ', h('b', null, g.gap ? g.gap + ' — ' : ''), g.improveTip || ''))); })),
       rewrites(q, all),
       h('div', { class: 'mini3' },
-        h('div', null, h('b', null, t('fluency')), fl.score == null ? h('small', null, L('打字答案：n/a', 'Typed: n/a')) : h('small', null, `${fl.wpm ?? '–'} wpm`), h('small', null, `${t('fillers')}: ${fl.fillers.map(([k, n]) => `${k}×${n}`).join(', ') || 0}`), h('small', null, `${t('pauses')} (≥3s): ${fl.pauses}`)),
+        h('div', null, h('b', null, t('fluency')), ...(fl.score == null ? [h('small', { class: 'nospk' }, L('冇語音數據（打字／貼上）', 'No spoken data (typed / pasted)'))] : [h('small', null, `${fl.wpm ?? '–'} wpm`), h('small', null, `${t('fillers')}: ${fl.fillers.map(([k, n]) => `${k}×${n}`).join(', ') || 0}`), h('small', null, `${t('pauses')} (≥3s): ${fl.pauses}`)])),
         h('div', null, h('b', null, t('structure')), h('small', null, `${t('coverage')} ${st.coverage}%`), st.useStar ? h('div', { class: 'starrow' }, ['S', 'T', 'A', 'R'].map((k) => h('span', { class: st.star[k] ? 'on' : '' }, k))) : h('small', null, `${L('分點詞', 'Signposts')}: ${st.signposts}`)),
         h('div', null, h('b', null, t('wording')), h('small', null, `${t('senior')}: ${wd.senior.length}`), h('small', null, `${t('numbers')}: ${wd.numbers}`), h('small', null, `${t('iwe')}: ${wd.I}/${wd.we}`))),
       wd.tips.length || wd.hedges.length ? reveal(L('用詞建議', 'Wording tips'), h('ul', { class: 'tips', lang: 'en' }, wd.tips.map((x) => h('li', null, x)), wd.hedges.length ? h('li', null, `Hedges: ${wd.hedges.map(([w, n]) => `"${w}"×${n}`).join(', ')} → state your view, then the condition.`) : null, wd.I < wd.we && st.useStar ? h('li', null, 'More "we" than "I": say what YOU did.') : null), true, 'book') : null,

@@ -76,7 +76,7 @@ export function ring(pct, size = 64, label = null, color = 'var(--acc)') {
   return h('div', { class: 'ring', style: `width:${size}px;height:${size}px` },
     s('svg', { viewBox: `0 0 ${size} ${size}`, width: size, height: size, 'aria-hidden': 'true' },
       s('circle', { cx: size / 2, cy: size / 2, r, fill: 'none', stroke: 'var(--track)', 'stroke-width': 7 }),
-      s('circle', { cx: size / 2, cy: size / 2, r, fill: 'none', stroke: color, 'stroke-width': 7, 'stroke-linecap': 'round', 'stroke-dasharray': `${(c * v) / 100} ${c}`, transform: `rotate(-90 ${size / 2} ${size / 2})` })),
+      v <= 0 ? null : s('circle', { cx: size / 2, cy: size / 2, r, fill: 'none', stroke: color, 'stroke-width': 7, 'stroke-linecap': 'round', 'stroke-dasharray': `${(c * v) / 100} ${c}`, transform: `rotate(-90 ${size / 2} ${size / 2})` })),
     h('span', { class: 'ring-l' }, label == null ? String(Math.round(v)) : label));
 }
 export function bar(pct, color = 'var(--acc)') {

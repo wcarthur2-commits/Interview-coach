@@ -1,13 +1,13 @@
 // Home, setup, bank, question detail, hot topics, stories, prep, progress, settings.
-import { h, icon, btn, ring, bar, chip, reveal, toast, sheet, closeSheets } from './ui.js?v=v2-202611270059';
-import { t, lang, initLang } from './i18n.js?v=v2-202611270059';
-import { C, groupScenarios, groupQuestions } from './content.js?v=v2-202611270059';
-import { ST, save, streak, dueIds, wipePractice, replaceAll, dayKey, recordedAnswers, deleteAllRecordings } from './store.js?v=v2-202611270059';
-import * as GR from './grading.js?v=v2-202611270059';
-import { caps, enVoices, onVoices, speak, unlockTTS } from './voice.js?v=v2-202611270059';
-import { CHECKLIST, ASK_THEM, PAY, STORY_TAGS } from './guide.js?v=v2-202611270059';
-import { startSession } from './interview.js?v=v2-202611270059';
-import { words, highlightSegments } from './engine.js?v=v2-202611270059';
+import { h, icon, btn, ring, bar, chip, reveal, toast, sheet, closeSheets } from './ui.js?v=v2-202611270103';
+import { t, lang, initLang } from './i18n.js?v=v2-202611270103';
+import { C, groupScenarios, groupQuestions } from './content.js?v=v2-202611270103';
+import { ST, save, streak, dueIds, wipePractice, replaceAll, dayKey, recordedAnswers, deleteAllRecordings } from './store.js?v=v2-202611270103';
+import * as GR from './grading.js?v=v2-202611270103';
+import { caps, enVoices, onVoices, speak, unlockTTS } from './voice.js?v=v2-202611270103';
+import { CHECKLIST, ASK_THEM, PAY, STORY_TAGS } from './guide.js?v=v2-202611270103';
+import { startSession } from './interview.js?v=v2-202611270103';
+import { words, highlightSegments } from './engine.js?v=v2-202611270103';
 
 export const DEPT_ICON = { IA: 'search', Compliance: 'scale', Risk: 'chart', AML: 'flag', Conduct: 'handshake', Finance: 'coin', Leadership: 'people', other: 'dot' };
 export const SECTOR_ICON = { bank: 'bank', insurance: 'shield', both: 'both' };
